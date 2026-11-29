@@ -32,13 +32,13 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/catering</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -50,13 +50,13 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/catering</loc>
-    <lastmod>2026-11-23T00:46:43Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -68,13 +68,13 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/catering</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -86,13 +86,13 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/catering</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -764,7 +764,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/private-chef</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -806,7 +806,7 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/private-chef</loc>
-    <lastmod>2026-11-24T01:00:17Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -848,7 +848,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/private-chef</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -890,7 +890,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/private-chef</loc>
-    <lastmod>2026-11-10T00:53:48Z</lastmod>
+    <lastmod>2026-11-29T23:14:06Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1700,7 +1700,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/ko-olina-restaurants-dining-guide</loc>
-    <lastmod>2026-11-22T23:16:21Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -1910,7 +1910,7 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-11-23T23:17:04Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1976,7 +1976,7 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-11-23T23:17:04Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2654,7 +2654,7 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/blog/maui-grocery-stores-villa-guide</loc>
-    <lastmod>2026-11-22T23:16:21Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -2714,13 +2714,19 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/blog/maui-family-vacation-guide</loc>
-    <lastmod>2026-11-22T23:16:21Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/blog/maui-sunset-dinner-guide</loc>
     <lastmod>2026-11-23T23:17:04Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://maui.mychef-hawaii.com/blog/maui-villa-rental-guide</loc>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -3590,7 +3596,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/new-years-eve-kauai-dinner-guide</loc>
-    <lastmod>2026-11-15T23:17:28Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -3692,7 +3698,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-11-23T23:17:04Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3758,7 +3764,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-11-23T23:17:04Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4436,7 +4442,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog/waikoloa-restaurants-dining-guide</loc>
-    <lastmod>2026-11-19T23:15:26Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -4448,7 +4454,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog/mauna-lani-restaurants-dining-guide</loc>
-    <lastmod>2026-11-19T23:15:26Z</lastmod>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -4533,6 +4539,12 @@
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog/big-island-family-vacation-guide</loc>
     <lastmod>2026-11-23T23:17:04Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://bigisland.mychef-hawaii.com/blog/kohala-coast-restaurants-guide</loc>
+    <lastmod>2026-11-24T23:16:34Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>

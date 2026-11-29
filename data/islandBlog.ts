@@ -43,7 +43,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogMaui',
     body: [
       'Short posts from Wailea, Kīhei and West Maui kitchens: breakfast and lunch in the villa, cleanup, groceries at cost, and what goes on the written quote. The longer notes, including the Maui price guide, live in the journal.',
-      'New this month: [the Maui sunset dinner guide](/blog/maui-sunset-dinner-guide) — which coasts face the sunset, sunset times by month, Haleakalā at sunset, beach permit rules and a [personal chef Maui](/private-chef) table on your lānai. Recently: [the Maui family vacation guide](/blog/maui-family-vacation-guide), [Maui in December](/blog/maui-in-december-guide) and [the Maui brunch guide](/blog/maui-brunch-guide).',
+      'New this month: [the Maui villa rental guide](/blog/maui-villa-rental-guide) — which rentals are legal, the Bill 9 condo phase-out dates, lodging taxes, West or South Maui, what to check in the kitchen and a [personal chef Maui](/private-chef) dinner at the house. Recently: [the Maui sunset dinner guide](/blog/maui-sunset-dinner-guide), [the Maui family vacation guide](/blog/maui-family-vacation-guide) and [Maui in December](/blog/maui-in-december-guide).',
     ],
   },
   kauai: {
@@ -71,7 +71,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogBigisland',
     body: [
       'West-side kitchens and Kohala travel show up in the shorter posts; the journal keeps the longer notes.',
-      'New this month: [the Big Island family vacation guide](/blog/big-island-family-vacation-guide) — Kona, Kohala or Hilo with kids, volcano fees, the Maunakea age rule, beach fees and a [private chef Kona](/private-chef) dinner at the villa. Recently: [the Big Island in December](/blog/big-island-in-december-guide), [the Big Island golf trip guide](/blog/big-island-golf-trip-guide) and [the Kona brunch guide](/blog/kona-brunch-guide).',
+      'New this month: [the Kohala Coast restaurants guide](/blog/kohala-coast-restaurants-guide) — the dining pockets from Waikoloa to Kawaihae, sunset timing, the dark drive back and a [private chef Kona](/private-chef) dinner at the villa. Recently: [the Big Island family vacation guide](/blog/big-island-family-vacation-guide), [the Big Island in December](/blog/big-island-in-december-guide) and [the Big Island golf trip guide](/blog/big-island-golf-trip-guide).',
       'Looking to book rather than read? Dinner prices, dinners from $165 a guest and signature dinners and Stay Chef days are on the [private chef Big Island](/) page, and staffed villa parties for ten to seventy-five are [Big Island catering](/catering).',
     ],
   },

@@ -253,12 +253,12 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       slug: 'ko-olina-restaurants-dining-guide',
       keyword: 'ko olina restaurants',
       datePublished: '2026-10-16',
-      dateModified: '2026-11-09',
+      dateModified: '2026-11-30',
       name: 'Ko Olina restaurants dining guide',
       h1: 'Ko Olina restaurants — resort tables, marina nights and when to cook at the villa.',
       title: 'Ko Olina Restaurants & Resort Dining Guide | myCHEF',
       description:
-        'Ko Olina restaurants and resort dining for a villa week: hotel rooms, marina tables, reservations and when a chef night at the house is the better plan.',
+        'Ko Olina restaurants and resort dining: tables by time of day, sunset timing, the holiday weeks, reservations and when a chef night at the villa is better.',
       lede:
         'Ko Olina restaurants sit inside a compact west-side resort pocket: hotel dining rooms, marina-facing tables and a short loop of walkable options. This guide is for villa and condo guests who want to know when to book a table and when dinner at the house makes more sense.',
       photo: 'dinKoOlina',
@@ -283,6 +283,27 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
           paras: [
             'For sit-down Ko Olina restaurants, reserve as soon as your villa dates are firm. Same-week tables still appear, but sunset slots and weekend dinners go first. If you are flying in the same day, plan a lighter first night at the house and save the reservation for a rested evening.',
             'Going into town for Honolulu restaurants is a real choice, not a quick hop. Afternoon traffic on H-1 westbound on the return can stretch a dinner downtown into a late night for kids. Many villa weeks keep weeknights at Ko Olina and treat Honolulu as a planned day trip with lunch, not a last-minute dinner run.',
+          ],
+        },
+        {
+          heading: 'Ko Olina resort dining by time of day',
+          paras: [
+            'Breakfast is the easiest meal at Ko Olina. Hotel dining rooms and casual counters open early, and many villa guests eat at the house anyway. Lunch is usually casual and close to the lagoons, so nobody has to change out of beach clothes. Dinner is when the resort rooms fill, and the sunset hour is the hardest table of the day to get.',
+            'Late evening is quiet. Ko Olina is a resort pocket rather than a town, so do not count on many kitchens staying open late, especially midweek. If your group eats late after a day in Honolulu or on the North Shore, check closing times when you book, or plan that night at the house.',
+          ],
+        },
+        {
+          heading: 'Sunset timing at Ko Olina',
+          paras: [
+            'The lagoons face west, which is why sunset is the busiest dinner slot. The US Naval Observatory puts Honolulu sunset at about 5:48 p.m. on 1 December, 5:55 p.m. at the winter solstice and about 6:11 p.m. in mid-January; Ko Olina is a little further west, so it is about a minute later. Civil twilight adds roughly another 24 minutes of usable light.',
+            'For a winter sunset table, aim to be seated thirty to forty-five minutes before the sun goes down. At the villa, that means drinks on the lānai around five and the first course as the light fades. Our [Oʻahu sunset dinner guide](/blog/oahu-sunset-dinner-guide) covers the rest of the island’s sunset coasts.',
+          ],
+        },
+        {
+          heading: 'Ko Olina dining over Christmas and New Year',
+          paras: [
+            'The two weeks from Christmas to New Year are the busiest of the year at Ko Olina. Resort restaurants often run set holiday menus, and tables for Christmas Eve, Christmas Day and New Year’s Eve go early. Book as soon as your dates are firm, and confirm whether the price is a fixed menu.',
+            'For families, a holiday dinner at the house avoids the scramble for a large table. Our [Christmas in Honolulu guide](/blog/christmas-in-honolulu-dinner) and [New Year’s Eve in Honolulu guide](/blog/new-years-eve-honolulu-dinner) explain how those nights work with us, and the [Oʻahu in December guide](/blog/oahu-in-december-guide) covers the rest of the month.',
           ],
         },
         {
@@ -349,8 +370,17 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
           q: 'What does a Ko Olina villa chef dinner cost?',
           a: 'The published Oʻahu CORE band is $195–$290 a guest with groceries included. Stay Chef days start from $1,250 a day. Full details are on the pricing page.',
         },
+        {
+          q: 'What time is sunset at Ko Olina in December?',
+          a: 'About 5:49 p.m. at the start of December and about 5:56 p.m. around the winter solstice, roughly a minute after the US Naval Observatory times for Honolulu.',
+        },
+        {
+          q: 'Can a private chef cook Christmas or New Year’s Eve dinner at a Ko Olina villa?',
+          a: 'Yes. Holiday nights book early, so ask as soon as your dates are set. Signature dinners are $195–$290 a guest with groceries included in the published Oʻahu band.',
+        },
       ],
       related: [
+        { path: '/blog/oahu-in-december-guide', label: 'Oʻahu in December guide' },
         { path: '/blog/oahu-sunset-dinner-guide', label: 'Oʻahu sunset dinner guide' },
         { path: '/blog/oahu-elopement-planning-guide', label: 'Oʻahu elopement guide' },
         { path: '/blog/kapolei-restaurants-dining-guide', label: 'Kapolei restaurants guide' },
@@ -3772,6 +3802,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/maui-villa-rental-guide', label: 'Maui villa rental guide' },
         { path: '/blog/maui-family-vacation-guide', label: 'Maui family vacation guide' },
         { path: '/blog/kahului-restaurants-central-maui-guide', label: 'Kahului restaurants guide' },
         { path: '/blog/paia-restaurants-north-shore-maui-guide', label: 'Pāʻia restaurants guide' },
@@ -4922,6 +4953,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/maui-villa-rental-guide', label: 'Maui villa rental guide' },
         { path: '/blog/maui-whale-watching-season-guide', label: 'Maui whale watching season guide' },
         { path: '/blog/maui-grocery-stores-villa-guide', label: 'Grocery stores Maui guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
@@ -5050,6 +5082,136 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         { path: '/catering', label: 'Maui catering' },
         { path: '/pricing', label: 'Maui private chef cost' },
         { path: '/', label: 'Private chef Maui' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'maui-villa-rental-guide',
+      keyword: 'maui villa rental',
+      datePublished: '2026-11-30',
+      name: 'Maui villa rental guide',
+      h1: 'Maui villa rental — the rules, the coasts and the kitchen before you book.',
+      title: 'Maui Villa Rental Guide: Rules, Areas & Kitchens | myCHEF',
+      description:
+        'Maui villa rental guide: which rentals are legal, the Bill 9 condo phase-out, taxes, which coast to pick and what to check in the kitchen before you book.',
+      lede:
+        'A Maui villa rental can be the best part of the trip or the source of most of its stress. The difference is usually decided before you pay the deposit: whether the rental is legal, which side of the island it sits on, how many people the house really sleeps and seats, and whether the kitchen can feed the group. This guide walks through the County rules in plain language, the 2029 and 2031 condo phase-out dates, the taxes on a stay, how the coasts differ, and how meals at the house are planned and priced with us. We do not rent, list or manage villas and we have no rental partners, so nothing here is a recommendation of a property.',
+      photo: 'jnlVacweekMaui',
+      body: [],
+      sections: [
+        {
+          heading: 'Which Maui rentals are legal?',
+          paras: [
+            'Maui County allows short-term stays of less than 180 days only in certain places. Most legal vacation rentals sit in hotel-zoned districts, which cover much of the resort areas, or in apartment-zoned condominium buildings that the County has long allowed to rent short term. That second group is known locally as the Minatoya list. The County says more than 16,000 units can operate as short-term rentals this way without a separate permit.',
+            'A house outside those districts needs its own County permit, either a short-term rental home (STRH) permit or a bed and breakfast permit. Under the County code, every advertisement for a short-term rental home must show the valid permit number and the property’s tax map key, unless the booking site blocks the tax map key, in which case the permit number alone is required. If a stand-alone house listing shows neither, ask the host why before you pay.',
+          ],
+        },
+        {
+          heading: 'Bill 9 and the condo phase-out dates',
+          paras: [
+            'In December 2025 the County Council passed Bill 9, now Ordinance 5909. It ends vacation rental use in the apartment districts on fixed dates: on 1 January 2029 in West Maui and on 1 January 2031 everywhere else, including Kīhei, Wailea and Mākena. Hotel-zoned condominiums, permitted short-term rental homes, bed and breakfasts, timeshares and properties operating under a variance are outside the phase-out.',
+            'A separate 2026 law created new hotel districts that some apartment-zoned buildings can be rezoned into, so they can keep renting. That is happening property by property, and in November 2026 the Council was still working through the list. For a stay in 2026, 2027 or 2028 the phase-out does not change anything. If you are booking a condo for a date after the deadline in its area, ask the manager in writing whether the building is hotel-zoned or has been rezoned.',
+          ],
+        },
+        {
+          heading: 'Short-term rental home rules guests notice',
+          paras: [
+            'Permitted houses come with operating conditions that shape your week. The County list notes that every short-term rental home must have a designated manager who can be reached by phone at all times and can be on site within an hour, that all parking must be on the property rather than on the street, and that a permit covers no more than six bedrooms across at most two dwellings. Hosts must also publish house policies, usually covering quiet hours, occupancy and events.',
+            'Those rules matter for a group. If eight cars are coming, ask where they park. If you want a party, a wedding-week dinner or outside guests, ask before you book whether the house rules allow it; many do not. A seated family dinner cooked in the kitchen is rarely a problem, but a 60-guest reception at a residential rental is a different request.',
+          ],
+        },
+        {
+          heading: 'Taxes on a Maui villa rental',
+          paras: [
+            'Lodging in Maui County carries three separate taxes. The State transient accommodations tax rose to 11 percent on 1 January 2026, the County adds its own 3 percent transient accommodations tax, and general excise tax applies on top, with 4.712 percent the most a business may visibly pass on. Some listings show these in the nightly rate and some add them at checkout, so compare the final total rather than the headline price.',
+            'Cleaning fees, resort fees at some condominium properties and refundable damage deposits are separate again. Read the cancellation terms closely for holiday weeks, which usually have the strictest rules.',
+          ],
+        },
+        {
+          heading: 'West Maui, South Maui or Upcountry?',
+          paras: [
+            'West Maui, from Kāʻanapali through Honokōwai and Nāpili to Kapalua, faces the sunset across the channel to Lānaʻi and Molokaʻi. Kapalua at the north end is greener and wetter than Kāʻanapali. Lahaina is still rebuilding after the August 2023 fire, so expect construction and plan respectfully. Our [West Maui](/west-maui) page shows how dinners run on that side.',
+            'South Maui is the drier, sunnier coast. Kīhei is mostly condominiums and houses, Wailea has resort villas and residences, and Mākena is quieter at the end of the road. It also faces west for sunsets toward Kahoʻolawe and Molokini. See [Wailea](/wailea) for how a villa evening works there. Upcountry, around Makawao and Kula, is cooler and greener with views back over the island, and Pāʻia on the north shore is closer to the windsurfing beaches. Both are a longer drive to the sunset coasts.',
+          ],
+        },
+        {
+          heading: 'What to check in the villa kitchen before you book',
+          paras: [
+            'Listing photos show the view, not the kitchen. Before you commit, ask for a photo of the range and oven, and ask whether the cooktop is gas or electric, how many burners and ovens there are, whether there is an outdoor grill and whether it has fuel. Ask about the fridge and freezer space, the dishwasher and whether there are enough plates, glasses and cutlery for the whole group, not just the bedroom count.',
+            'Then ask about the table. A house that sleeps twelve does not always seat twelve. Check the indoor and outdoor dining tables, the lānai lighting for evenings and whether the outdoor space is sheltered from the trade winds. Condo kitchens are often compact and fine for breakfast; large villas usually have the space for a cooked dinner for the whole party.',
+          ],
+        },
+        {
+          heading: 'Groceries and the first night',
+          paras: [
+            'Most flights land at Kahului, close to the island’s largest supermarkets and warehouse stores, so many groups shop once on the way from the airport. West Maui and Upcountry are a long drive from those aisles, which makes that first shop matter. Our [grocery stores Maui guide](/blog/maui-grocery-stores-villa-guide) explains what to buy where, and the [Maui farmers market guide](/blog/maui-farmers-market-villa-week) covers local produce.',
+            'The first night is often the hardest meal of the trip: a long flight, a late check-in and an unfamiliar kitchen. That is a good night for a chef to have dinner ready when you arrive, or for a simple meal you can put together in twenty minutes.',
+          ],
+        },
+        {
+          heading: 'Planning meals across a villa week',
+          paras: [
+            'A pattern that works for many groups: breakfast and lunch at the house from your own shop, two or three nights out at restaurants you book well ahead, and two or three nights cooked at the villa, usually the arrival night, a celebration night and the last night. Sunset nights on the west and south coasts are popular for a table at home, and our [Maui sunset dinner guide](/blog/maui-sunset-dinner-guide) covers the timing.',
+            'If you want a cook for most of the stay, a vacation chef covers several days and meals. Our [Maui vacation chef](/vacation-chef) page explains how a multi-day booking runs, and the [personal chef Maui](/private-chef) page covers single dinners at the house.',
+          ],
+        },
+        {
+          heading: 'Big groups, reunions and celebrations',
+          paras: [
+            'When the guest list is larger than one dinner table, or you want servers and a bar, the evening becomes a staffed event rather than a chef dinner. [Maui catering](/catering) is that version: a chef, cooks and servers, with load-in, quiet hours and parking agreed with the host first. Rentals such as tables, linens and tents are quoted separately only if you need them.',
+            'Before you book a house for a reunion or a wedding week, ask the host in writing whether outside guests and staffed events are allowed, and how many people may be on the property.',
+          ],
+        },
+        {
+          heading: 'What meals at a Maui villa cost with us',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two starts from $750. A vacation chef starts from $350 a person a day, and Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums.',
+            'Upcountry addresses carry a published travel line from $75, and Pāʻia and the north shore are quoted with the menu. A 20% service charge and Hawaiʻi GET of up to 4.712% are added as their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'How to plan meals for your rental',
+          paras: [
+            'Once the villa is booked, send us the address, your dates, the guest count, any allergies and the nights you want cooked through the quote form, or message us on WhatsApp at +1 808-468-7748. A photo of the kitchen helps. We reply in writing with a menu direction and a total. For the overview of dinners at the house anywhere on the island, start with [private chef Maui](/).',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Are vacation rentals legal on Maui?',
+          a: 'Yes, in the right places. Most legal rentals are in hotel-zoned areas or approved apartment-zoned condo buildings; houses elsewhere need a County short-term rental home or bed and breakfast permit.',
+        },
+        {
+          q: 'When does the Maui condo vacation rental phase-out start?',
+          a: 'Under Ordinance 5909 (Bill 9), vacation rental use in apartment districts must end on 1 January 2029 in West Maui and 1 January 2031 elsewhere. Hotel-zoned condos and permitted homes are not affected.',
+        },
+        {
+          q: 'What taxes apply to a Maui villa rental?',
+          a: 'The State transient accommodations tax of 11% from 2026, Maui County’s 3% transient accommodations tax and general excise tax, plus any cleaning or resort fees the listing charges.',
+        },
+        {
+          q: 'How do I check that a Maui rental house is permitted?',
+          a: 'A permitted short-term rental home must show its County permit number, and normally its tax map key, in every advertisement. Ask the host if a house listing shows neither.',
+        },
+        {
+          q: 'Can a private chef cook at a Maui villa rental?',
+          a: 'Yes. We cook in the villa kitchen, bring what the kitchen lacks for the menu and clean before we leave. Ask the host first if you plan a large staffed event.',
+        },
+        {
+          q: 'How much is a private chef dinner at a Maui villa?',
+          a: 'Signature dinners are $225–$375 a guest with groceries included, minimum six, and a dinner for two starts from $750, plus a 20% service charge and Hawaiʻi GET up to 4.712%.',
+        },
+      ],
+      related: [
+        { path: '/blog/maui-grocery-stores-villa-guide', label: 'Grocery stores Maui guide' },
+        { path: '/blog/maui-family-vacation-guide', label: 'Maui family vacation guide' },
+        { path: '/blog/maui-sunset-dinner-guide', label: 'Maui sunset dinner guide' },
+        { path: '/blog/wailea-restaurants-dining-guide', label: 'Wailea restaurants guide' },
+        { path: '/', label: 'Private chef Maui' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/vacation-chef', label: 'Maui vacation chef' },
       ],
     },
   ],
@@ -6902,11 +7064,12 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       slug: 'new-years-eve-kauai-dinner-guide',
       keyword: 'new years eve kauai',
       datePublished: '2026-11-16',
+      dateModified: '2026-11-30',
       name: 'New Year’s Eve on Kauaʻi',
       h1: 'New Year’s Eve on Kauaʻi — dinner, fireworks rules and a quiet midnight.',
       title: 'New Year’s Eve Kauai 2026 — Dinner & Fireworks | myCHEF',
       description:
-        'New Year’s Eve on Kauaʻi in 2026: what the night is like, county fireworks and permit rules, Japanese New Year food, booking early and dinner at home.',
+        'New Year’s Eve on Kauaʻi 2026: the night’s timeline, sunset time, county fireworks rules, New Year food, New Year’s Day plans and dinner at your rental.',
       lede:
         'New Year’s Eve on Kauaʻi is not a big-city countdown. There is no skyline show, the island goes quiet early, and most of the noise comes from neighborhoods setting off firecrackers at midnight. For many families that is the point. In 2026, New Year’s Eve falls on a Thursday, at the end of the busiest week of the year on the island. This guide covers what the night is really like on each shore, the county fireworks and permit rules, the local New Year food traditions, and how to plan a dinner at the house, with what it costs with us. We do not sell tickets or resort packages and have no venue partners.',
       photo: 'fineCelebrationKauai',
@@ -6938,6 +7101,20 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
           paras: [
             'Hawaiʻi’s New Year traditions draw heavily on its Japanese, Chinese and Okinawan communities. Many families eat sashimi and sushi on New Year’s Eve and ozoni, a soup with mochi, on New Year’s Day. Fresh mochi is pounded and sold in the last days of December, and firecrackers at midnight come from the Chinese tradition of chasing away bad luck.',
             'A good island New Year’s Eve menu borrows from that. Think a sashimi course built on the ahi or other fish we actually buy that week, a fish or beef main for the table, local citrus and fruit in the desserts, and a pot of ozoni for the morning after. Fish is named on the menu as the species we bought, never as something we hope to find.',
+          ],
+        },
+        {
+          heading: 'A New Year’s Eve 2026 timeline on Kauaʻi',
+          paras: [
+            'New Year’s Eve 2026 falls on a Thursday. The US Naval Observatory puts sunset at Līhuʻe at 6:05 p.m. on 31 December, with civil twilight ending at about 6:30 p.m., so the evening starts early. A relaxed plan at the house: drinks on the lānai from about 5:30, the first course as the light goes, the main course by around 7:30 and dessert before the children’s bedtime.',
+            'Under county rules, fireworks on private property are allowed only from 9 p.m., so the noise usually starts after dinner and builds toward midnight. If you have small children or a nervous dog, close the windows early and plan something quiet indoors for the last hours of the year.',
+          ],
+        },
+        {
+          heading: 'New Year’s Day on Kauaʻi',
+          paras: [
+            'New Year’s Day 2027 is a Friday, and it is one of the quietest mornings of the year. Many businesses close or open late, and some restaurants are shut for the day, so check hours before you plan a meal out. Shop for New Year’s Day before 31 December, when stores are busy and some close early.',
+            'A late brunch at the house is the easy answer: ozoni for anyone who wants the island tradition, fruit, eggs and fish from the day before. Our [Kauaʻi brunch guide](/blog/kauai-brunch-guide) covers brunch at the house, and a Stay Chef booking can cover both the New Year’s Eve dinner and the morning after.',
           ],
         },
         {
@@ -6998,8 +7175,18 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
           q: 'How much is a New Year’s Eve private chef dinner on Kauaʻi?',
           a: 'Signature dinners are $225–$375 a guest with groceries included, minimum six, and a dinner for two is $975–$1,425. Service charge and GET are separate lines.',
         },
+        {
+          q: 'What time is sunset on New Year’s Eve on Kauaʻi?',
+          a: 'About 6:05 p.m. at Līhuʻe on 31 December 2026, with usable twilight until about 6:30 p.m., according to the US Naval Observatory.',
+        },
+        {
+          q: 'Is anything open on New Year’s Day on Kauaʻi?',
+          a: 'Some places open, but many businesses close or shorten hours on 1 January. Check hours ahead, shop before New Year’s Eve, or plan a brunch at the house.',
+        },
       ],
       related: [
+        { path: '/blog/kauai-brunch-guide', label: 'Kauaʻi brunch guide' },
+        { path: '/blog/kauai-in-december-guide', label: 'Kauaʻi in December guide' },
         { path: '/blog/christmas-in-kauai-holiday-dinners', label: 'Christmas in Kauai guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
@@ -7933,6 +8120,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kohala-coast-restaurants-guide', label: 'Kohala Coast restaurants guide' },
         { path: '/blog/big-island-golf-trip-guide', label: 'Big Island golf trip guide' },
         { path: '/blog/kona-manta-ray-night-snorkel-guide', label: 'Kona manta ray night snorkel guide' },
         { path: '/blog/mauna-lani-restaurants-dining-guide', label: 'Mauna Lani restaurants guide' },
@@ -8178,6 +8366,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kohala-coast-restaurants-guide', label: 'Kohala Coast restaurants guide' },
         { path: '/blog/big-island-golf-trip-guide', label: 'Big Island golf trip guide' },
         { path: '/blog/waimea-big-island-restaurants-guide', label: 'Waimea restaurants guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
@@ -9829,6 +10018,128 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         { path: '/catering', label: 'Big Island catering' },
         { path: '/pricing', label: 'Big Island private chef cost' },
         { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'kohala-coast-restaurants-guide',
+      keyword: 'kohala coast restaurants',
+      datePublished: '2026-11-30',
+      name: 'Kohala Coast restaurants guide',
+      h1: 'Kohala Coast restaurants — from Waikoloa to Kawaihae, and dinner at the villa.',
+      title: 'Kohala Coast Restaurants: Resorts to Kawaihae | myCHEF',
+      description:
+        'Kohala Coast restaurants from Waikoloa to Mauna Lani, Mauna Kea and Kawaihae: what each area is like, sunset timing, driving after dark and villa dinners.',
+      lede:
+        'The Kohala Coast is the dry, sunny stretch of the Big Island’s west side north of the Kona airport, where black lava fields run down to resort beaches. Its restaurants are spread along one highway in a handful of separate pockets: the Waikoloa Beach Resort, Mauna Lani, the Mauna Kea resort area and the harbor town of Kawaihae, with Waimea and Hāwī a drive inland or north. This guide explains how those areas differ, how to time a sunset dinner, what the drive is like after dark and when a dinner at your villa or condo is the easier night. We do not rank restaurants, and we have no restaurant or resort partners.',
+      photo: 'cellMaunaKea',
+      body: [],
+      sections: [
+        {
+          heading: 'Where is the Kohala Coast?',
+          paras: [
+            'The Kohala Coast usually means the South Kohala shoreline along Queen Kaʻahumanu Highway, from around Waikoloa north to Kawaihae. Most of the land between the highway and the sea is old lava, so the resorts and residential pockets sit like islands of green along the shore, each with its own access road down from the highway. There is no continuous town and no strip of restaurants you can walk between.',
+            'That shapes how you eat. Each area has its own cluster of tables, and moving between them means getting back in the car. Kailua-Kona, with the island’s west-side supermarkets and its own restaurant scene, is south past the airport, and our [Kona restaurants guide](/blog/kona-restaurants-dining-guide) covers that town.',
+          ],
+        },
+        {
+          heading: 'The dining areas from south to north',
+          paras: [
+            'The Waikoloa Beach Resort is the largest pocket, with hotel dining rooms, golf clubhouses and two shopping centers with casual and sit-down restaurants. Waikoloa Village, up the hill, is a residential town with everyday local food. Our [Waikoloa restaurants guide](/blog/waikoloa-restaurants-dining-guide) covers both.',
+            'Mauna Lani is quieter, with hotel restaurants, a shopping village and residences around the golf courses; see the [Mauna Lani restaurants guide](/blog/mauna-lani-restaurants-dining-guide). Further north the Mauna Kea resort area around Kaunaʻoa and Hāpuna is smaller still, with dining mostly inside the hotels. Kawaihae, at the north end where the highway turns uphill toward Waimea, is a working harbor with casual, local places rather than resort rooms.',
+          ],
+        },
+        {
+          heading: 'What kind of food to expect',
+          paras: [
+            'Resort dining rooms lean toward fish, steak and island produce, often with an ocean or sunset view and a price to match. The shopping centers add more casual options for lunch and family dinners. Kawaihae and Waimea are where many people go for plate lunches, poke and a more local feel, and Waimea’s ranch-country restaurants are covered in our [Waimea restaurants guide](/blog/waimea-big-island-restaurants-guide).',
+            'We do not name favorite restaurants or invent ratings. For any sit-down room on the coast, book directly, ask about the dress code and children’s menus, and confirm the hours for your night, because some resort rooms do not open every night and many change their hours on holidays.',
+          ],
+        },
+        {
+          heading: 'Sunset tables on the Kohala Coast',
+          paras: [
+            'This coast faces west, so most resort restaurants and many villas look straight at the sunset. The US Naval Observatory puts sunset for the Kona side at about 5:44 p.m. on 1 December, 5:51 p.m. at the winter solstice and about 6:06 p.m. in mid-January, moving to about 6:35 p.m. at the March equinox and about 7:05 p.m. at the June solstice. The Kohala Coast is within a minute or two of those times.',
+            'Sunset-hour tables are the first to go at resort restaurants, especially from mid-December through March. Book them as soon as your dates are firm, or plan the sunset at the house with drinks on the lānai and dinner served as the light goes.',
+          ],
+        },
+        {
+          heading: 'Driving after dark',
+          paras: [
+            'Queen Kaʻahumanu Highway crosses long stretches of lava with few streetlights, and the access roads into the resorts are dark too. After a long beach day, a late dinner at a resort two pockets away can mean a dark drive back with tired children. Most guests keep dinners close to where they stay and plan one or two nights further afield.',
+            'The trip up to Waimea climbs into cooler, often misty country, and the road north to Hāwī runs along a windy coast. Both are lovely by day and slower at night, which is worth remembering before you book a table there.',
+          ],
+        },
+        {
+          heading: 'Beach days and dinner timing',
+          paras: [
+            'The Kohala Coast has some of the island’s best-known white-sand beaches, and many visitors spend the whole afternoon on them. At Hāpuna Beach State Recreation Area, the state charges non-residents $5 a person, with children three and under free, and $10 for parking, payable by card only, and the park is open from 7 a.m. to 7:30 p.m.',
+            'A long beach afternoon is the classic reason to eat at the house that night: you come back salty and sunburnt, shower, and dinner is already under way. For family weeks on this coast, our [Big Island family vacation guide](/blog/big-island-family-vacation-guide) has more.',
+          ],
+        },
+        {
+          heading: 'When a chef night at the villa beats eating out',
+          paras: [
+            'A dinner at the house makes sense when the group is larger than a normal restaurant table, when you have mixed diets or young children, when nobody wants to drive in the dark or when the view from your own lānai is better than any dining room. A [private chef Kona](/private-chef) evening is planned with you before the trip, shopped that day, cooked and served in your kitchen, and cleaned up before we leave.',
+            'Many Kohala villas and residences have generous kitchens and outdoor grills, while condominium kitchens can be compact. A photo of the kitchen helps us plan the menu and anything we need to bring. Our [Waikoloa](/waikoloa), [Mauna Lani](/mauna-lani) and [Puakō](/puako) pages explain how evenings run in each pocket.',
+          ],
+        },
+        {
+          heading: 'Groups, reunions and celebrations',
+          paras: [
+            'Family reunions, golf groups and wedding weeks often outgrow a restaurant reservation. When you want servers, a bar or a sit-down dinner for a big party, [Big Island catering](/catering) is the staffed version, with servers at $80 an hour and a sous-chef at $105 an hour on four- to five-hour minimums. Our mobile bar on the Big Island starts from $1,100 for four hours, with spirits billed at cost or brought by you.',
+            'Ask your host first whether the house allows outside guests and events. Tables, linens and tents are only quoted if you need them.',
+          ],
+        },
+        {
+          heading: 'What a Kohala Coast villa dinner costs with us',
+          paras: [
+            'Signature dinners on the Big Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825. A vacation chef starts from $300 a person a day, and Stay Chef starts from $1,450 a day for a chef and an assistant cooking one meal, with groceries billed at cost.',
+            'The Kohala Coast is inside our Kona–Kohala base zone; addresses outside that corridor carry a published travel line from $75, and the east side is quoted case by case. A 20% service charge and Hawaiʻi GET of up to 4.712% are added as their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'How to plan your Kohala Coast nights',
+          paras: [
+            'Hold one or two restaurant tables for the nights you most want out, keep the rest flexible, and decide which nights to cook at the house. Then send us the address, dates, guest count, allergies and the nights you want through the quote form, or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total. For the island overview, start with [private chef Big Island](/).',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Where are the restaurants on the Kohala Coast?',
+          a: 'In separate pockets along Queen Kaʻahumanu Highway: the Waikoloa Beach Resort, Mauna Lani, the Mauna Kea resort area and Kawaihae harbor, with Waimea and Hāwī inland or to the north.',
+        },
+        {
+          q: 'Do I need reservations at Kohala Coast restaurants?',
+          a: 'For sit-down resort rooms, yes, especially at sunset and from mid-December through March. Casual places at the shopping centers and in Kawaihae are more flexible.',
+        },
+        {
+          q: 'What time is sunset on the Kohala Coast in winter?',
+          a: 'About 5:44 p.m. on 1 December and about 5:51 p.m. around 21 December, based on US Naval Observatory times for the Kona side.',
+        },
+        {
+          q: 'Is the Kohala Coast far from Kona?',
+          a: 'The resort areas are north of the Kona airport along one highway, so Kailua-Kona is a drive rather than a short hop, and the road is dark at night.',
+        },
+        {
+          q: 'Can a private chef cook at a Kohala Coast villa or condo?',
+          a: 'Yes. The Kohala Coast is inside our Kona–Kohala base zone. We cook in your kitchen, serve and clean up, and bring what the kitchen lacks for the menu.',
+        },
+        {
+          q: 'How much is a private chef dinner on the Kohala Coast?',
+          a: 'Signature dinners are $210–$325 a guest with groceries included, minimum six, and a dinner for two starts from $825, plus a 20% service charge and Hawaiʻi GET up to 4.712%.',
+        },
+      ],
+      related: [
+        { path: '/blog/waikoloa-restaurants-dining-guide', label: 'Waikoloa restaurants guide' },
+        { path: '/blog/mauna-lani-restaurants-dining-guide', label: 'Mauna Lani restaurants guide' },
+        { path: '/blog/hawi-restaurants-north-kohala-guide', label: 'Hāwī restaurants guide' },
+        { path: '/blog/waimea-big-island-restaurants-guide', label: 'Waimea restaurants guide' },
+        { path: '/', label: 'Private chef Big Island' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
       ],
     },
   ],

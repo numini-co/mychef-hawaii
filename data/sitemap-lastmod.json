@@ -1,7 +1,7 @@
 {
  "https://bigisland.mychef-hawaii.com/": {
-  "hash": "db4bf7b9fd785b777c8e",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "6497f94adc7b4bd90f62",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://bigisland.mychef-hawaii.com/about": {
   "hash": "2bc332284751f9d00def",
@@ -16,8 +16,8 @@
   "lastmod": "2026-11-13T01:21:19Z"
  },
  "https://bigisland.mychef-hawaii.com/blog": {
-  "hash": "2671a7f8fa1befc8b15c",
-  "lastmod": "2026-11-23T23:17:04Z"
+  "hash": "491cd0df8340a781611a",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/anniversary-dinners": {
   "hash": "d769a4aab2019ca28a7a",
@@ -163,6 +163,10 @@
   "hash": "5a74595ee62ee7914c0e",
   "lastmod": "2026-10-09T19:32:00Z"
  },
+ "https://bigisland.mychef-hawaii.com/blog/kohala-coast-restaurants-guide": {
+  "hash": "7b60d43641f17f0b9ea9",
+  "lastmod": "2026-11-24T23:16:34Z"
+ },
  "https://bigisland.mychef-hawaii.com/blog/kona-beach-party-catering-guide": {
   "hash": "e34d3a63dbbf02fc147e",
   "lastmod": "2026-10-27T23:21:34Z"
@@ -200,8 +204,8 @@
   "lastmod": "2026-11-22T23:16:21Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/mauna-lani-restaurants-dining-guide": {
-  "hash": "8880ed91d26a01add910",
-  "lastmod": "2026-11-19T23:15:26Z"
+  "hash": "24078e6da5f56a3021dd",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/named-farms": {
   "hash": "2f44b26634be8de42421",
@@ -252,8 +256,8 @@
   "lastmod": "2026-11-08T23:17:48Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/waikoloa-restaurants-dining-guide": {
-  "hash": "b039910c077603d2ec97",
-  "lastmod": "2026-11-19T23:15:26Z"
+  "hash": "6446741552c81989d75e",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/waimea-big-island-restaurants-guide": {
   "hash": "dc0f598aab60dd9a3ed5",
@@ -272,8 +276,8 @@
   "lastmod": "2026-10-09T19:32:00Z"
  },
  "https://bigisland.mychef-hawaii.com/catering": {
-  "hash": "345ba4319844a1961199",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "096de547dbb41c5054c3",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://bigisland.mychef-hawaii.com/catering/bbq": {
   "hash": "cb4e4dab60ff7ace106e",
@@ -584,8 +588,8 @@
   "lastmod": "2026-10-28T00:54:41Z"
  },
  "https://bigisland.mychef-hawaii.com/private-chef": {
-  "hash": "82e3a5b8c8bdece1aa22",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "f3c0f665132722323c4c",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://bigisland.mychef-hawaii.com/private-chef-cost": {
   "hash": "c1f4afec8d1d8dd35e4f",
@@ -612,8 +616,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://bigisland.mychef-hawaii.com/sitemap": {
-  "hash": "188e0c346a9006e2d31f",
-  "lastmod": "2026-11-23T23:17:04Z"
+  "hash": "f8776e01fc3f1a905705",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://bigisland.mychef-hawaii.com/staffing": {
   "hash": "a491ecddb98545b63505",
@@ -660,8 +664,8 @@
   "lastmod": "2026-10-23T01:26:52Z"
  },
  "https://kauai.mychef-hawaii.com/": {
-  "hash": "d5d5afa95caccb13b536",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "b733e1df5816e86a7017",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://kauai.mychef-hawaii.com/about": {
   "hash": "71dc1f85a06749fbd458",
@@ -848,8 +852,8 @@
   "lastmod": "2026-10-09T19:32:00Z"
  },
  "https://kauai.mychef-hawaii.com/blog/new-years-eve-kauai-dinner-guide": {
-  "hash": "df4d30307dc1bceb2e0a",
-  "lastmod": "2026-11-15T23:17:28Z"
+  "hash": "8b7a1c19f65d4701639a",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://kauai.mychef-hawaii.com/blog/no-fake-reviews": {
   "hash": "101bc179a47a4a2cac5d",
@@ -912,8 +916,8 @@
   "lastmod": "2026-10-09T19:32:00Z"
  },
  "https://kauai.mychef-hawaii.com/catering": {
-  "hash": "b7b68c57f3abe142822c",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "ab35afa2954dfc3c67f2",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://kauai.mychef-hawaii.com/catering/bbq": {
   "hash": "679e1e9547e0b0167494",
@@ -1216,8 +1220,8 @@
   "lastmod": "2026-11-10T00:53:48Z"
  },
  "https://kauai.mychef-hawaii.com/private-chef": {
-  "hash": "31ed0978e64a47715c89",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "16260fa3ef9f6100eeb3",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://kauai.mychef-hawaii.com/private-chef-cost": {
   "hash": "a045a7e6e4d857b5d39f",
@@ -1288,8 +1292,8 @@
   "lastmod": "2026-10-23T01:26:52Z"
  },
  "https://maui.mychef-hawaii.com/": {
-  "hash": "0f1d01e7087ee4de562d",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "da3fe128654fbd3ac142",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://maui.mychef-hawaii.com/about": {
   "hash": "39c2291ec61361716a9c",
@@ -1304,8 +1308,8 @@
   "lastmod": "2026-11-13T01:21:19Z"
  },
  "https://maui.mychef-hawaii.com/blog": {
-  "hash": "4c4eaf9755835e0b6f1f",
-  "lastmod": "2026-11-23T23:17:04Z"
+  "hash": "9dfb6d279b720906dfd2",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://maui.mychef-hawaii.com/blog/anniversary-dinners": {
   "hash": "e73788c275aa24e7a8c2",
@@ -1448,16 +1452,16 @@
   "lastmod": "2026-11-16T23:19:21Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-family-vacation-guide": {
-  "hash": "b7418160b7b2aa116840",
-  "lastmod": "2026-11-22T23:16:21Z"
+  "hash": "286346dc14388395ddb3",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-farmers-market-villa-week": {
   "hash": "3afe12648ae6752c05b5",
   "lastmod": "2026-10-27T23:21:34Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-grocery-stores-villa-guide": {
-  "hash": "4d7b09eeb4ab14ba2109",
-  "lastmod": "2026-11-22T23:16:21Z"
+  "hash": "ce39d7b290e781665733",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-in-december-guide": {
   "hash": "73920dcf2c23998a9887",
@@ -1474,6 +1478,10 @@
  "https://maui.mychef-hawaii.com/blog/maui-sunset-dinner-guide": {
   "hash": "7ee9cb22b59d2b11ea98",
   "lastmod": "2026-11-23T23:17:04Z"
+ },
+ "https://maui.mychef-hawaii.com/blog/maui-villa-rental-guide": {
+  "hash": "827cc1b9579d090846bf",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-wedding-venues-guide": {
   "hash": "c1a87d9ce6072e210f39",
@@ -1556,8 +1564,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://maui.mychef-hawaii.com/catering": {
-  "hash": "610c16e32b5a6b9c4b8b",
-  "lastmod": "2026-11-23T00:46:43Z"
+  "hash": "51103f0b20ce94c9d140",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://maui.mychef-hawaii.com/catering/bbq": {
   "hash": "6bcf858d641bda03ff46",
@@ -1852,8 +1860,8 @@
   "lastmod": "2026-11-11T00:54:51Z"
  },
  "https://maui.mychef-hawaii.com/private-chef": {
-  "hash": "1a452de1ed6b33e789f9",
-  "lastmod": "2026-11-24T01:00:17Z"
+  "hash": "276e043253a9a4a534f3",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://maui.mychef-hawaii.com/private-chef-cost": {
   "hash": "ba90307123b42455ef69",
@@ -1876,8 +1884,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://maui.mychef-hawaii.com/sitemap": {
-  "hash": "ee7ba13a0fc060ba298a",
-  "lastmod": "2026-11-23T23:17:04Z"
+  "hash": "a1d95ff82bfc767ad696",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://maui.mychef-hawaii.com/south-maui": {
   "hash": "60362960206ad63f80ec",
@@ -2376,8 +2384,8 @@
   "lastmod": "2026-11-02T01:30:07Z"
  },
  "https://oahu.mychef-hawaii.com/": {
-  "hash": "fa352ba15682407e8387",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "9a963653a641c79acc34",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://oahu.mychef-hawaii.com/about": {
   "hash": "a553262f79d242cc7297",
@@ -2532,8 +2540,8 @@
   "lastmod": "2026-10-09T19:32:00Z"
  },
  "https://oahu.mychef-hawaii.com/blog/ko-olina-restaurants-dining-guide": {
-  "hash": "e0e109db2538c293cad3",
-  "lastmod": "2026-11-22T23:16:21Z"
+  "hash": "b84ec2de4e2ea1a4c7f6",
+  "lastmod": "2026-11-24T23:16:34Z"
  },
  "https://oahu.mychef-hawaii.com/blog/lunch-service": {
   "hash": "fb05594db3fbb2dcf659",
@@ -2640,8 +2648,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://oahu.mychef-hawaii.com/catering": {
-  "hash": "62059c28db08b15d755b",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "530c0cd05f08ee93d5b3",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://oahu.mychef-hawaii.com/catering/bbq": {
   "hash": "501684b0fc358c72ac44",
@@ -2956,8 +2964,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://oahu.mychef-hawaii.com/private-chef": {
-  "hash": "847a363b1843f47e966a",
-  "lastmod": "2026-11-10T00:53:48Z"
+  "hash": "828eff4ff4ca5981080a",
+  "lastmod": "2026-11-29T23:14:06Z"
  },
  "https://oahu.mychef-hawaii.com/private-chef-cost": {
   "hash": "4e67dce70801a6b366de",
