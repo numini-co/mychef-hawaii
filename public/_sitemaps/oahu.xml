@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-11-22T23:16:21Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-11-22T23:16:21Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/oahu-in-december-guide</loc>
-    <lastmod>2026-11-17T23:17:05Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -968,7 +968,13 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/oahu-sunset-dinner-guide</loc>
-    <lastmod>2026-11-22T23:16:21Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://oahu.mychef-hawaii.com/blog/oahu-whale-watching-guide</loc>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
