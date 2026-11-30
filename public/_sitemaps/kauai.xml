@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-11-17T23:16:51Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-11-17T23:16:51Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -848,7 +848,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/poipu-restaurants-dining-guide</loc>
-    <lastmod>2026-11-16T23:19:21Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -908,7 +908,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-vacation-rentals-kitchen-guide</loc>
-    <lastmod>2026-11-18T23:16:54Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -932,13 +932,19 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-in-december-guide</loc>
-    <lastmod>2026-11-19T23:15:26Z</lastmod>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-brunch-guide</loc>
     <lastmod>2026-11-17T23:18:16Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://kauai.mychef-hawaii.com/blog/kauai-golf-trip-guide</loc>
+    <lastmod>2026-11-30T23:28:03Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>

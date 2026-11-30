@@ -29,7 +29,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogOahu',
     body: [
       'For the longer notes — Gold Coast counters, convention weeks, short-stay villas — read the journal.',
-      'New this month: [the Oʻahu sunset dinner guide](/blog/oahu-sunset-dinner-guide) — which coasts face the sunset, sunset times by month, why we cook at the house rather than on a public beach, and a [private chef Honolulu](/private-chef) table on your lānai. Recently: [the Oʻahu grocery delivery guide](/blog/oahu-grocery-delivery-villa-guide), [the Oʻahu bachelorette party guide](/blog/oahu-bachelorette-party-guide) and [the Kahala restaurants guide](/blog/kahala-diamond-head-restaurants-guide).',
+      'New this month: [the Oʻahu whale watching guide](/blog/oahu-whale-watching-guide) — the winter season and its January–March peak, the southeast and North Shore lookouts, choosing a boat, the 100-yard rule and a [private chef Honolulu](/private-chef) dinner after a day on the water. Recently: [the Oʻahu sunset dinner guide](/blog/oahu-sunset-dinner-guide), [the Ko Olina restaurants guide](/blog/ko-olina-restaurants-dining-guide) and [the Oʻahu grocery delivery guide](/blog/oahu-grocery-delivery-villa-guide).',
     ],
   },
   maui: {
@@ -43,7 +43,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogMaui',
     body: [
       'Short posts from Wailea, Kīhei and West Maui kitchens: breakfast and lunch in the villa, cleanup, groceries at cost, and what goes on the written quote. The longer notes, including the Maui price guide, live in the journal.',
-      'New this month: [the Maui villa rental guide](/blog/maui-villa-rental-guide) — which rentals are legal, the Bill 9 condo phase-out dates, lodging taxes, West or South Maui, what to check in the kitchen and a [personal chef Maui](/private-chef) dinner at the house. Recently: [the Maui sunset dinner guide](/blog/maui-sunset-dinner-guide), [the Maui family vacation guide](/blog/maui-family-vacation-guide) and [Maui in December](/blog/maui-in-december-guide).',
+      'New this month: [the Maui golf trip guide](/blog/maui-golf-trip-guide) — Kapalua, Kāʻanapali, Wailea and Central Maui, the trade winds, tee times, where to base a group and a [personal chef Maui](/private-chef) dinner after the round. Recently: [the Maui villa rental guide](/blog/maui-villa-rental-guide), [the Maui sunset dinner guide](/blog/maui-sunset-dinner-guide) and [the Maui family vacation guide](/blog/maui-family-vacation-guide).',
     ],
   },
   kauai: {
@@ -57,7 +57,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogKauai',
     body: [
       'If you need the Hanalei-bridge weather note at length, the journal is the better page.',
-      'New this month: [New Year’s Eve on Kauaʻi](/blog/new-years-eve-kauai-dinner-guide) — what the night is like on each shore, county fireworks and permit rules, local New Year food and booking a [personal chef Kauai](/private-chef) dinner at the house. Recently: [the Kōloa restaurants guide](/blog/koloa-restaurants-south-shore-kauai-guide), [the Kauaʻi family vacation guide](/blog/kauai-family-vacation-planning-guide) and [the Kauaʻi vacation rentals guide](/blog/kauai-vacation-rentals-kitchen-guide).',
+      'New this month: [the Kauaʻi golf trip guide](/blog/kauai-golf-trip-guide) — Poʻipū, Līhuʻe, Wailua and Princeville, North Shore rain, the one-road drive, where to base a group and a [personal chef Kauai](/private-chef) dinner after the round. Recently: [New Year’s Eve on Kauaʻi](/blog/new-years-eve-kauai-dinner-guide), [the Kōloa restaurants guide](/blog/koloa-restaurants-south-shore-kauai-guide) and [the Kauaʻi vacation rentals guide](/blog/kauai-vacation-rentals-kitchen-guide).',
     ],
   },
   bigisland: {
@@ -71,7 +71,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogBigisland',
     body: [
       'West-side kitchens and Kohala travel show up in the shorter posts; the journal keeps the longer notes.',
-      'New this month: [the Kohala Coast restaurants guide](/blog/kohala-coast-restaurants-guide) — the dining pockets from Waikoloa to Kawaihae, sunset timing, the dark drive back and a [private chef Kona](/private-chef) dinner at the villa. Recently: [the Big Island family vacation guide](/blog/big-island-family-vacation-guide), [the Big Island in December](/blog/big-island-in-december-guide) and [the Big Island golf trip guide](/blog/big-island-golf-trip-guide).',
+      'New this month: [the Big Island whale watching guide](/blog/big-island-whale-watching-guide) — the winter season, the Kohala lookouts near Kawaihae, boats from Kona and Kawaihae, the whale and dolphin distance rules and a [private chef Kona](/private-chef) dinner at the villa. Recently: [the Kohala Coast restaurants guide](/blog/kohala-coast-restaurants-guide), [the Big Island family vacation guide](/blog/big-island-family-vacation-guide) and [the Big Island in December](/blog/big-island-in-december-guide).',
       'Looking to book rather than read? Dinner prices, dinners from $165 a guest and signature dinners and Stay Chef days are on the [private chef Big Island](/) page, and staffed villa parties for ten to seventy-five are [Big Island catering](/catering).',
     ],
   },
