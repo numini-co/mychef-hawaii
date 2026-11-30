@@ -4407,9 +4407,9 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       datePublished: '2026-11-17',
       name: 'Maui private dining guide',
       h1: 'Maui private dining — private rooms, buyouts and a dinner at your own table.',
-      title: 'Maui Private Dining — Rooms, Buyouts, Villas | myCHEF',
+      title: 'Maui Private Dining — Private Rooms & Buyouts | myCHEF',
       description:
-        'Maui private dining explained: restaurant private rooms, buyouts, resort set-ups and dinner at your villa, with minimums, timing and what to ask first.',
+        'Maui private dining: restaurant private rooms and buyouts in Wailea, Kāʻanapali and Kapalua, with minimums, deposits, what to ask, or dinner at your villa.',
       lede:
         'Maui private dining can mean very different evenings. Some people want a private room in a restaurant, some want the whole place to themselves, and some want a chef to cook at the house they are already staying in. This guide explains how each option usually works on Maui, what to ask before you commit, which occasions suit which format, and what a private dinner at your villa costs with us. We do not name or rank restaurants or resorts, take commissions or have venue partners.',
       photo: 'fineChefsEveMaui',
@@ -4738,9 +4738,9 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       datePublished: '2026-11-20',
       name: 'Maui in December',
       h1: 'Maui in December — weather, whales, Haleakalā and dinners at the villa.',
-      title: 'Maui in December 2026 — Weather, Whales & Dinners | myCHEF',
+      title: 'Maui in December 2026: Weather by Coast & Whales | myCHEF',
       description:
-        'Maui in December 2026: weather by coast, cold Haleakalā sunrises, whale season, winter surf, holiday-week booking tips and dinners at your villa.',
+        'Maui weather in December 2026: 83°F highs, 66°F lows and 2.8 in of rain at Kahului (NOAA), sunny Wailea vs wetter Hāna side, freezing Haleakalā, whales.',
       lede:
         'Maui in December is warm by day, cooler at night and busier as the month goes on. It is the start of whale season, the wettest month of the year on average at Kahului, a cold month at the summit of Haleakalā and the run-up to the island’s peak holiday weeks. This guide covers what the weather is really like on each side of the island, what to plan for the big days out, how to handle the Christmas and New Year rush, and how dinners at the house fit in, with what they cost with us. We do not sell tours or tickets and have no venue partners.',
       photo: 'blogPeakMaui',
@@ -7202,9 +7202,9 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       dateModified: '2026-11-20',
       name: 'Kauaʻi in December',
       h1: 'Kauaʻi in December — weather, whales, holiday events and dinners at the house.',
-      title: 'Kauai in December 2026 — Weather, Events & Dinners | myCHEF',
+      title: 'Kauai in December 2026: Weather by Shore & Whales | myCHEF',
       description:
-        'Kauaʻi in December 2026: weather by the numbers and by shore, whale season, the Lights on Rice Parade, holiday booking tips and dinners at your rental.',
+        'Kauaʻi weather in December 2026: 79°F highs, 69°F lows and 4.6 in of rain at Līhuʻe (NOAA), wet North Shore vs drier Poʻipū, whales and holiday events.',
       lede:
         'Kauaʻi in December is green, busy at the end and quieter at the start. It is the wettest time of year on the North Shore, the start of whale season and the run-up to the island’s peak holiday weeks. This guide covers what the weather is really like on each shore, what is on during December 2026, how to plan around the Christmas and New Year rush, and how dinners at the house fit in, with what they cost with us. We do not sell tours or tickets and have no venue partners.',
       photo: 'kauaiNorth',
