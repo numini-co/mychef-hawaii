@@ -43,6 +43,7 @@ const oahuSections: CopySection[] = [
     paras: [
       'Every menu is written for the event, but a typical evening might open with ahi poke, local crudités and mango, move to kanpachi crudo or a chilled cucumber-crab first course, and land on wood-grilled catch with coconut rice and island greens — with a meat or vegetable main alongside, so the whole table isn’t eating fish. Lilikoi cheesecake or coconut haupia closes the night.',
       'We buy fish the morning of the event and cook it that afternoon. Allergies and dietary needs — vegan, gluten-free, nut-aware, children’s plates — are planned into the menu from the start instead of being swapped at the last minute. You can edit the draft until it feels like yours.',
+      'The catering menu also follows the format. A buffet for twenty to fifty guests is built from dishes that hold well on a station — ahi poke, wood-grilled catch, coconut rice and island greens. A plated night at a Kahala dining table is paced like a [three-course dinner](/menus/three-course), one course leaving the kitchen at a time. Family-style for ten to twenty sends shared platters down the table, the way our [family-style menu](/menus/family-style-menu) is laid out. Sample courses, breakfast and lunch menus are on [Oahu menus](/menus); your catering menu is still written for your house and your guest list.',
     ],
   },
   {
