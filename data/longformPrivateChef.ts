@@ -251,7 +251,7 @@ export const privateChefLongform: Record<IslandId, { sections: CopySection[]; fa
         paras: [
           'Menu designed with you, shopped west-side the day of service, cooked in the Kohala or Kona kitchen you have, served, left clean. Signature dinners are $210–$325 USD a guest. Dinners from $165 a guest fit when the table and the kitchen are simpler. Stay Chef from $1,450 a day, groceries at cost with receipts. West-side quotes add 20% service and GET up to 4.712% once, never as a hospitality fold-in. Fifty percent locks the date. Gratuity is voluntary.',
           'You book myCHEF Hawaii. We staff the house. West-side first: Kohala Coast, Waikoloa, the Mauna Kea belt, Kailua-Kona, Keauhou. We do not sell chef names or invent reviews. A Kohala estate week — welcome through recovery brunch, from $225 a guest plus staffing — is on the weddings page.',
-          'Hilo and Volcano are quote-only: two-and-a-half to three hours, dedicated staffing, never squeezed into a west-side day — not a same-day signature dinner. Waimea and Hāmākua are a surcharge. Kaʻū and the south are an extended surcharge with notice. The zone line is on the quote. Proof is the pricing page and the written total on the quote form. Call (808) 468-7748. No street office.',
+          'Hilo and Volcano are quote-only: two-and-a-half to three hours, dedicated staffing, never squeezed into a west-side day — not a same-day signature dinner. Waimea and Hāmākua are a surcharge. Kaʻū and the south are an extended surcharge with notice. The zone line is on the quote. Proof is the published card on [Big Island private chef cost](/pricing) and the written total on the quote form. Call (808) 468-7748. No street office.',
         ],
       },
       {
