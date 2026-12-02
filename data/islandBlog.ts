@@ -29,7 +29,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogOahu',
     body: [
       'For the longer notes — Gold Coast counters, convention weeks, short-stay villas — read the journal.',
-      'New this month: [the Oʻahu golf courses guide](/blog/oahu-golf-courses-guide) — the leeward, North Shore, windward and town courses, the six city-run courses, wind, traffic and a [private chef Honolulu](/private-chef) dinner after the round. Recently: [the Oʻahu whale watching guide](/blog/oahu-whale-watching-guide), [the Oʻahu sunset dinner guide](/blog/oahu-sunset-dinner-guide) and [the Ko Olina restaurants guide](/blog/ko-olina-restaurants-dining-guide).',
+      'New this month: [the Oʻahu family vacation guide](/blog/oahu-family-vacation-guide) — where families stay, Hanauma Bay, Diamond Head and Pearl Harbor bookings, beaches by season and a [private chef Honolulu](/private-chef) dinner with kids’ plates at the rental. Recently: [the Oʻahu golf courses guide](/blog/oahu-golf-courses-guide), [the Oʻahu whale watching guide](/blog/oahu-whale-watching-guide) and [the Oʻahu sunset dinner guide](/blog/oahu-sunset-dinner-guide).',
     ],
   },
   maui: {
@@ -43,7 +43,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogMaui',
     body: [
       'Short posts from Wailea, Kīhei and West Maui kitchens: breakfast and lunch in the villa, cleanup, groceries at cost, and what goes on the written quote. The longer notes, including the Maui price guide, live in the journal.',
-      'New this month: [Maui in January](/blog/maui-in-january-guide) — NOAA weather normals, rain by coast, winter surf, peak whale season, the post-holiday lull and a [personal chef Maui](/private-chef) dinner at the villa. Recently: [the Maui golf trip guide](/blog/maui-golf-trip-guide), [the Maui villa rental guide](/blog/maui-villa-rental-guide) and [the Maui sunset dinner guide](/blog/maui-sunset-dinner-guide).',
+      'New this month: [the Maui snorkeling guide](/blog/maui-snorkeling-guide) — Molokini by boat, Honolua Bay, Kāʻanapali, Mākena and ʻĀhihi-Kīnaʻu, winter surf, mineral sunscreen and a [personal chef Maui](/private-chef) dinner after the reef. Recently: [Maui in January](/blog/maui-in-january-guide), [the Maui golf trip guide](/blog/maui-golf-trip-guide) and [the Maui villa rental guide](/blog/maui-villa-rental-guide).',
     ],
   },
   kauai: {
@@ -57,7 +57,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogKauai',
     body: [
       'If you need the Hanalei-bridge weather note at length, the journal is the better page.',
-      'New this month: [the Kauaʻi whale watching guide](/blog/kauai-whale-watching-guide) — the January–March peak, Kīlauea Point reservations, east and south shore lookouts, west-side boats, the distance rules and a [personal chef Kauai](/private-chef) dinner at the house. Recently: [the Kauaʻi golf trip guide](/blog/kauai-golf-trip-guide), [New Year’s Eve on Kauaʻi](/blog/new-years-eve-kauai-dinner-guide) and [the Kōloa restaurants guide](/blog/koloa-restaurants-south-shore-kauai-guide).',
+      'New this month: [Kauaʻi in January](/blog/kauai-in-january-guide) — NOAA weather normals, North Shore rain and surf, sunny Poʻipū, peak whales, Hāʻena and Waimea Canyon bookings and a [personal chef Kauai](/private-chef) dinner at the house. Recently: [the Kauaʻi whale watching guide](/blog/kauai-whale-watching-guide), [the Kauaʻi golf trip guide](/blog/kauai-golf-trip-guide) and [New Year’s Eve on Kauaʻi](/blog/new-years-eve-kauai-dinner-guide).',
     ],
   },
   bigisland: {
@@ -71,7 +71,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogBigisland',
     body: [
       'West-side kitchens and Kohala travel show up in the shorter posts; the journal keeps the longer notes.',
-      'New this month: [the Big Island snorkeling guide](/blog/big-island-snorkeling-guide) — Kahaluʻu, Two Step, Kealakekua Bay and the Kohala bays, permits, reef-safe sunscreen, turtle rules and a [private chef Kona](/private-chef) dinner at the villa. Recently: [the Big Island whale watching guide](/blog/big-island-whale-watching-guide), [the Kohala Coast restaurants guide](/blog/kohala-coast-restaurants-guide) and [the Big Island family vacation guide](/blog/big-island-family-vacation-guide).',
+      'New this month: [the Big Island itinerary guide](/blog/big-island-itinerary-guide) — 5, 7 and 10 day plans, where to base, Kona to Hilo drive times, the volcano and Maunakea, and a [private chef Kona](/private-chef) dinner after the long days. Recently: [the Big Island snorkeling guide](/blog/big-island-snorkeling-guide), [the Big Island whale watching guide](/blog/big-island-whale-watching-guide) and [the Kohala Coast restaurants guide](/blog/kohala-coast-restaurants-guide).',
       'Looking to book rather than read? Dinner prices, dinners from $165 a guest and signature dinners and Stay Chef days are on the [private chef Big Island](/) page, and staffed villa parties for ten to seventy-five are [Big Island catering](/catering).',
     ],
   },

@@ -1617,6 +1617,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/oahu-family-vacation-guide', label: 'Oʻahu family vacation guide' },
         { path: '/blog/oahu-sunset-dinner-guide', label: 'Oʻahu sunset dinner guide' },
         { path: '/blog/kahala-diamond-head-restaurants-guide', label: 'Kahala restaurants guide' },
         { path: '/blog/honolulu-restaurants-neighborhood-guide', label: 'Honolulu restaurants guide' },
@@ -2392,6 +2393,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/oahu-family-vacation-guide', label: 'Oʻahu family vacation guide' },
         { path: '/blog/oahu-farmers-market-villa-week', label: 'Oahu farmers market guide' },
         { path: '/blog/grocery-at-cost', label: 'Groceries billed at cost' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
@@ -2758,6 +2760,121 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         { path: '/', label: 'Private chef Oahu' },
       ],
     },
+    {
+      feature: true,
+      slug: 'oahu-family-vacation-guide',
+      keyword: 'oahu family vacation',
+      datePublished: '2026-12-03',
+      name: 'Oahu family vacation guide',
+      h1: 'Oahu family vacation — where to stay, what to book and how to eat well with kids.',
+      title: 'Oahu Family Vacation: Where to Stay & What to Book | myCHEF',
+      description:
+        'Oahu family vacation planning: Waikīkī, Ko Olina, Kailua or the North Shore, Hanauma Bay, Diamond Head and Pearl Harbor bookings, beaches and easy dinners.',
+      lede:
+        'An Oʻahu family vacation can be almost anything: a walkable week in Waikīkī, calm lagoons at Ko Olina, a beach house in Kailua or a summer rental on the North Shore. The island is busy and the drives are real, so the trips that go best are the ones planned around a good base, a few booked mornings and easy evenings. This guide covers where families stay, which attractions need a reservation and when to book them, how the seasons change the beaches, how to handle traffic with children in the car, and how dinner at the rental can take the hardest part of the day off your hands.',
+      photo: 'svcKidsOahu',
+      body: [],
+      sections: [
+        {
+          heading: 'Pick the base first',
+          paras: [
+            'Oʻahu is small on the map but slow on the road, so where you sleep decides most of the week. Waikīkī is the easiest base for a first family trip. You can walk to the beach, to dinner and to the Diamond Head end of Kalākaua Avenue, where the Honolulu Zoo sits in Kapiʻolani Park and the Waikīkī Aquarium is on the shore just beyond it. Rooms and condos are smaller, but you rarely need the car.',
+            'Ko Olina, on the leeward coast, is built around four man-made lagoons with gentle water, which is why so many families with young children choose it. It is drier and sunnier than town and has resort hotels and villa rentals, but it is a freeway drive from almost everything else. Kailua and Lanikai on the windward side give you houses with yards, a long soft-sand beach and a small-town feel, with more passing showers. The North Shore suits families who want space and a slower pace, especially in summer. Our [Ko Olina restaurants guide](/blog/ko-olina-restaurants-dining-guide) covers what there is to eat on the west side.',
+          ],
+        },
+        {
+          heading: 'Beaches by season',
+          paras: [
+            'The season matters more on Oʻahu than most families expect. In winter, roughly from November through March, big swells hit the North Shore and the beaches there can be dangerous even for strong adult swimmers. The same months are usually calmer on the south shore around Waikīkī and Ala Moana. In summer the pattern flips: the North Shore is often glassy and the south shore gets the surf.',
+            'With small children, choose lifeguarded beaches, read the warning signs at the tower and ask the lifeguard before anyone goes in. Ko Olina’s lagoons, the inner reef at Waikīkī and Kailua Beach on a calm day are the usual first swims. Pack rash guards, hats and mineral sunscreen, because Hawaiʻi bans the sale of sunscreens containing oxybenzone and octinoxate.',
+          ],
+        },
+        {
+          heading: 'The mornings that need a reservation',
+          paras: [
+            'Three of the most popular family outings on the island are booked ahead, and the booking windows catch people out.',
+            'Hanauma Bay Nature Preserve, on the east side past Hawaiʻi Kai, is open Wednesday to Sunday and closed every Monday and Tuesday. Entry runs from 6:45 a.m. to 1:30 p.m., everyone leaves by 4 p.m., non-residents aged 13 and over pay $25, and reservations open online at 7 a.m. Hawaiʻi time two days before your visit. Our [Hawaiʻi Kai restaurants guide](/blog/hawaii-kai-restaurants-east-honolulu-guide) covers breakfast and lunch nearby.',
+            'Diamond Head State Monument needs a reservation for non-residents, booked online up to 30 days ahead. The state lists entry at $5 a person, children three and under free, and parking at $10 a vehicle; the park is open 6 a.m. to 6 p.m. The trail climbs steadily to the crater rim, so go early, bring water and carry small children in a carrier rather than a stroller.',
+            'At Pearl Harbor National Memorial, the USS Arizona Memorial program is booked on Recreation.gov. Tickets are released eight weeks ahead and again the day before, at 3 p.m. Hawaiʻi time, and there is a $1 non-refundable fee per ticket. Everyone in the group needs a ticket. Bags that can conceal items are not allowed, so bring only a wallet, phone, camera and water bottle, or use the paid bag storage near the entrance.',
+          ],
+        },
+        {
+          heading: 'Traffic, car seats and the shape of a day',
+          paras: [
+            'Plan each day around one area. Honolulu rush hours are heavy on the H-1 in both directions, and a drive that takes 40 minutes at midday can take far longer at 7 a.m. or 5 p.m. A day on the east side for Hanauma Bay and the coast, a day in town for Pearl Harbor and lunch, and a day on the North Shore work much better than zigzagging.',
+            'If you rent a car, check the car seat and booster rules for your children’s ages and sizes before you fly, and decide whether to bring your own seats or rent them. Many families travel with jet-lagged children who wake at dawn for the first few days, which is perfect for early reservations at Hanauma Bay or Diamond Head and an afternoon nap back at the rental.',
+          ],
+        },
+        {
+          heading: 'A sample week',
+          paras: [
+            'Here is one way a family staying in Waikīkī or Kailua might shape seven days. Day one: arrive, shop or have groceries delivered, and eat at the house. Day two: beach morning close to home and the zoo or aquarium in the afternoon. Day three: Diamond Head at opening time, then a slow afternoon. Day four: Pearl Harbor with an advance ticket, lunch in town. Day five: Hanauma Bay on a reserved early slot. Day six: the North Shore in summer, or a windward drive and a beach day in winter. Day seven: an easy last morning and a celebration dinner.',
+            'Leave at least one day with nothing booked. Children get tired of the car, the weather changes, and the day without plans often turns out to be the favorite. Our [Oʻahu grocery delivery guide](/blog/oahu-grocery-delivery-villa-guide) covers stocking the kitchen before you land.',
+          ],
+        },
+        {
+          heading: 'Why families eat at the house',
+          paras: [
+            'Dinner out is the hardest meal of a family vacation: tired children, a long wait for a table and a drive back in the dark. A [private chef Honolulu](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Adults can sit down while the children eat early, or everyone can eat together.',
+            'Children’s plates are simpler food from the same menu, served at an earlier hour if you want. They count in the headcount, and there is no separate kids’ price; the details are on our [kids’ menus page](/kids-menus). Allergies and picky eaters are planned before the shop, not discovered at the table. For dinners anywhere on the island, start with [private chef Oahu](/).',
+          ],
+        },
+        {
+          heading: 'Reunions and multi-family groups',
+          paras: [
+            'Several families sharing a big house is one of the most common Oʻahu trips we cook for. For a birthday, a reunion dinner or a group of ten or more, [Oahu catering](/catering) adds servers and a sous-chef, with a family-style table, a grill on the lānai or a buffet. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. Tables, linens and rentals are not included unless you ask, and then they are quoted separately.',
+            'For a longer stay, a vacation chef cooks several meals across the trip, starting from $275 a person a day on Oʻahu, and weekly meal prep starts from $450 a week with groceries at cost.',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Oʻahu are published at $195–$290 a guest with groceries included, for a minimum party of six, and a simpler menu for eight or more runs $145–$195 a guest. Stay Chef days start from $1,250 for a chef and an assistant cooking one meal, with groceries billed at cost. North Shore and Turtle Bay addresses carry a published travel line from $75.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Oahu private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, how many adults and children, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Where is the best place to stay on Oahu with kids?',
+          a: 'Waikīkī is the easiest for walking to the beach, zoo and aquarium. Ko Olina has calm lagoons, Kailua has houses and a long beach, and the North Shore suits summer stays.',
+        },
+        {
+          q: 'Do you need reservations for Hanauma Bay?',
+          a: 'Yes. Reservations open online at 7 a.m. Hawaiʻi time two days before your visit. The bay is closed Mondays and Tuesdays, and non-residents 13 and over pay $25.',
+        },
+        {
+          q: 'Is the North Shore safe for kids in winter?',
+          a: 'Often not in the water. Big winter swells make many North Shore beaches dangerous from about November to March, so swim on the south shore or at Ko Olina instead.',
+        },
+        {
+          q: 'Do children need a ticket for the USS Arizona Memorial?',
+          a: 'Yes, everyone in the group needs a ticket, booked on Recreation.gov with a $1 non-refundable fee per ticket.',
+        },
+        {
+          q: 'Can a private chef cook for kids on Oahu?',
+          a: 'Yes. Children’s plates are simpler food from the same menu, served earlier if you like. They count in the headcount, with no separate kids’ price.',
+        },
+        {
+          q: 'How much is a private chef dinner for a family on Oahu?',
+          a: 'Signature dinners are $195–$290 a guest with groceries included, minimum six. Service charge and GET are separate lines on the written quote.',
+        },
+      ],
+      related: [
+        { path: '/blog/hawaii-kai-restaurants-east-honolulu-guide', label: 'Hawaiʻi Kai restaurants guide' },
+        { path: '/blog/oahu-grocery-delivery-villa-guide', label: 'Oʻahu grocery delivery guide' },
+        { path: '/private-chef', label: 'Private chef Honolulu' },
+        { path: '/catering', label: 'Oahu catering' },
+        { path: '/pricing', label: 'Oahu private chef cost' },
+        { path: '/', label: 'Private chef Oahu' },
+      ],
+    },
   ],
   maui: [
     {
@@ -2976,6 +3093,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/maui-snorkeling-guide', label: 'Maui snorkeling guide' },
         { path: '/blog/maui-brunch-guide', label: 'Maui brunch guide' },
         { path: '/blog/maui-private-dining-guide', label: 'Maui private dining guide' },
         { path: '/blog/maui-elopement-dinner-guide', label: 'Maui elopement guide' },
@@ -5201,6 +5319,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/maui-snorkeling-guide', label: 'Maui snorkeling guide' },
         { path: '/blog/maui-villa-rental-guide', label: 'Maui villa rental guide' },
         { path: '/blog/maui-whale-watching-season-guide', label: 'Maui whale watching season guide' },
         { path: '/blog/maui-grocery-stores-villa-guide', label: 'Grocery stores Maui guide' },
@@ -5703,6 +5822,126 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/maui-whale-watching-season-guide', label: 'Maui whale watching season guide' },
         { path: '/blog/maui-in-december-guide', label: 'Maui in December guide' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/', label: 'Private chef Maui' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'maui-snorkeling-guide',
+      keyword: 'maui snorkeling',
+      datePublished: '2026-12-03',
+      name: 'Maui snorkeling guide',
+      h1: 'Maui snorkeling — the best spots by coast, the winter rules and how to plan the day.',
+      title: 'Maui Snorkeling: Best Spots by Coast & Season | myCHEF',
+      description:
+        'Maui snorkeling by coast: Molokini by boat, Honolua Bay, Kāʻanapali, Mākena and ʻĀhihi-Kīnaʻu, winter surf, mineral sunscreen, turtle rules and fees.',
+      lede:
+        'Maui has some of the best snorkeling in Hawaiʻi, from the sunken crater at Molokini to the coral walls of Honolua Bay and the young lava coast of ʻĀhihi-Kīnaʻu. Which spot is best depends on the coast, the season and the time of day more than on any ranking. This guide explains how the South Maui and West Maui spots differ, why winter changes the map, the rules on sunscreen, turtles and protected reefs, what the fees and parking look like, and how to plan a snorkel day that ends with an easy dinner at the villa. We do not sell tours and have no boat partners; we cook dinner.',
+      photo: 'makena',
+      body: [],
+      sections: [
+        {
+          heading: 'How the coasts differ',
+          paras: [
+            'Almost all of Maui’s easy snorkeling is on two coasts. South Maui, from Kīhei through Wailea to Mākena, is the dry, sunny side, with sandy beaches, rocky points and Molokini and Kahoʻolawe offshore. West Maui, from Kāʻanapali through Nāpili and Kapalua to Honolua Bay, faces Lānaʻi and Molokaʻi across the channel, with a string of small bays and reefs.',
+            'The rule of thumb is simple. Go in the morning, when the water is usually calmest and the trade winds have not yet built. By early afternoon many spots get choppy and visibility drops. The north and east coasts, including the road to Hāna, are for looking at, not for casual snorkeling.',
+          ],
+        },
+        {
+          heading: 'Molokini by boat',
+          paras: [
+            'Molokini is a crescent-shaped, partly sunken volcanic crater a few miles off the South Maui coast, and it is protected as a Marine Life Conservation District. You can only reach it by boat, and most trips leave early in the morning from Māʻalaea Harbor or the Kīhei area, when the channel is calmest. Clear, deep water inside the crescent is the reason people come.',
+            'Morning trips often combine Molokini with a second stop closer to shore, where green sea turtles are common. Book once your dates are firm, choose a trip that suits the youngest and least confident swimmer in your group, and expect to be back at the harbor around lunchtime, hungry and salty.',
+          ],
+        },
+        {
+          heading: 'South Maui from the shore',
+          paras: [
+            'In Wailea and Mākena, the rocky points between the beaches hold most of the reef. On a calm morning, the edges of the bays are where you will see reef fish and turtles, and the sand in the middle is mostly sand. Maluaka Beach in Mākena is often called Turtle Town for a reason, though the turtles do not keep a schedule.',
+            'At the end of the road past Big Beach is the ʻĀhihi-Kīnaʻu Natural Area Reserve, a protected coast of young lava and clear coves. The state lists visiting hours for the northern, most visited part of the reserve as 5:30 a.m. to 7:30 p.m. daily. Non-resident vehicles pay a $10 day-use parking fee, card only, the lot is small and closes overnight, and once it is full you need another plan. Our [Wailea restaurants guide](/blog/wailea-restaurants-dining-guide) covers breakfast and lunch nearby, and our [Mākena area page](/makena) covers dinners on that coast.',
+          ],
+        },
+        {
+          heading: 'West Maui and Honolua Bay',
+          paras: [
+            'Honolua Bay, about ten miles north of Lahaina on the Honoapiʻilani Highway, is part of the Honolua–Mokulēʻia Marine Life Conservation District. The state describes dense coral on both sides of the bay in about 10 to 40 feet of water, with the richest coral along the northeastern shore, and murky water near the boat ramp where the stream comes in. There are no lifeguards and no facilities, and parking is only along the highway.',
+            'The catch is winter. The state advises avoiding Honolua and neighboring Mokulēʻia Bay in the winter months, when high surf is common, and enter only when the sea is calm. In summer it is one of the best snorkels on the island. Closer to the resorts, the reef at the north end of Kāʻanapali Beach around Puʻu Kekaʻa, often called Black Rock, and the sheltered bay at Kapalua are popular calm-day swims. Our [West Maui area page](/west-maui) covers villa dinners on that side.',
+          ],
+        },
+        {
+          heading: 'Winter versus summer',
+          paras: [
+            'From roughly November through March, swells from the north and northwest wrap into West Maui, and spots that are glassy in summer can have dangerous surf. South Maui is usually the better winter choice, though south swells can arrive in summer. Check the National Weather Service surf forecast, look at the water before you go in, and if waves are breaking on the reef or the water is surging, make it a beach day instead.',
+            'Winter also brings humpback whales into the channels between Maui, Lānaʻi and Molokaʻi, and many snorkelers hear whale song underwater on winter mornings. Our [Maui whale watching season guide](/blog/maui-whale-watching-season-guide) covers the season and the distance rules.',
+          ],
+        },
+        {
+          heading: 'Sunscreen, reef and turtle rules',
+          paras: [
+            'Maui County allows only mineral sunscreen. Since October 1, 2022, county law bans the sale and use of non-mineral sunscreens without a prescription; zinc oxide and titanium dioxide are the permitted active ingredients. Hawaiʻi also bans the sale of sunscreens containing oxybenzone and octinoxate. Rash guards and hats do much of the work and are kinder to the reef.',
+            'In the conservation districts and the natural area reserve, do not take or disturb fish, coral, shells, sand or rock. Never stand on coral. Give green sea turtles plenty of room, at least 10 feet as NOAA recommends, never touch or feed them, and keep well back from any monk seal resting on the sand.',
+          ],
+        },
+        {
+          heading: 'Gear, children and safety',
+          paras: [
+            'Bring or rent a mask that fits each person, and practice in shallow water before swimming out. Fins make currents much easier to handle. Children and weaker swimmers do best with a flotation vest, an adult beside them and a lifeguarded beach on the first day. Swim with a buddy, agree on an exit point before you go in, and turn back before you are tired.',
+            'Plan the day backwards from the water. Be in by eight or nine, when the sea is usually flattest and the parking lots still have spaces, and be out before the afternoon wind. Pack water, snacks, a dry layer for children who get cold after an hour in the water, and a towel for the car seat. If the first spot is rough, drive to the next coast rather than forcing it; on Maui, South Maui is often calm when West Maui is not, and the other way round in summer.',
+          ],
+        },
+        {
+          heading: 'Dinner after a day in the water',
+          paras: [
+            'A boat trip that leaves at dawn, or a long morning at the reef, ends with a group that is happy and exhausted. Few people want to shower, dress and drive to a 7:30 p.m. table. A [personal chef Maui](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a family group, a reunion or a birthday with ten or more guests, [Maui catering](/catering) adds servers and a sous-chef, with a family-style table, a grill on the lānai or a plated dinner. Servers are $80 an hour and a sous-chef $105 an hour, on four- to five-hour minimums. Tables, linens and rentals are not included unless you ask, and then they are quoted separately. For dinners anywhere on the island, see [private chef Maui](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $350 a person a day. Upcountry addresses carry a published travel line from $75.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Where is the best snorkeling on Maui?',
+          a: 'Molokini by boat, Honolua Bay on calm summer days, the reef at Kāʻanapali’s Black Rock, and the rocky points of Wailea, Mākena and ʻĀhihi-Kīnaʻu are the best-known spots.',
+        },
+        {
+          q: 'Can you snorkel Honolua Bay in winter?',
+          a: 'Often not. The state advises avoiding Honolua and Mokulēʻia in winter, when high surf is common. Go only when the sea is calm, and choose South Maui instead on swell days.',
+        },
+        {
+          q: 'How do you get to Molokini?',
+          a: 'Only by boat. Most trips leave early in the morning from Māʻalaea Harbor or the Kīhei area, when the channel is calmest.',
+        },
+        {
+          q: 'Is there a fee for ʻĀhihi-Kīnaʻu?',
+          a: 'Yes, non-resident vehicles pay a $10 day-use parking fee, card only. The northern area is open 5:30 a.m. to 7:30 p.m. daily.',
+        },
+        {
+          q: 'What sunscreen is allowed on Maui?',
+          a: 'Only mineral sunscreen. Maui County bans the sale and use of non-mineral sunscreens without a prescription; zinc oxide and titanium dioxide are allowed.',
+        },
+        {
+          q: 'How much is a private chef dinner on Maui after a snorkel day?',
+          a: 'Signature dinners are $225–$375 a guest with groceries included, minimum six, with service charge and GET as separate lines.',
+        },
+      ],
+      related: [
+        { path: '/blog/maui-whale-watching-season-guide', label: 'Maui whale watching season guide' },
+        { path: '/blog/wailea-restaurants-dining-guide', label: 'Wailea restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
         { path: '/catering', label: 'Maui catering' },
         { path: '/pricing', label: 'Maui private chef cost' },
@@ -7820,6 +8059,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-in-january-guide', label: 'Kauaʻi in January guide' },
         { path: '/blog/kauai-whale-watching-guide', label: 'Kauaʻi whale watching guide' },
         { path: '/blog/christmas-in-kauai-holiday-dinners', label: 'Christmas in Kauai guide' },
         { path: '/blog/new-years-eve-kauai-dinner-guide', label: 'New Year’s Eve on Kauaʻi guide' },
@@ -8183,8 +8423,129 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-in-january-guide', label: 'Kauaʻi in January guide' },
         { path: '/blog/kauai-in-december-guide', label: 'Kauaʻi in December guide' },
         { path: '/blog/kauai-golf-trip-guide', label: 'Kauaʻi golf trip guide' },
+        { path: '/private-chef', label: 'Personal chef Kauai' },
+        { path: '/catering', label: 'Kauai catering' },
+        { path: '/pricing', label: 'Kauai private chef cost' },
+        { path: '/', label: 'Private chef Kauai' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'kauai-in-january-guide',
+      keyword: 'kauai in january',
+      datePublished: '2026-12-03',
+      name: 'Kauai in January guide',
+      h1: 'Kauaʻi in January — weather, winter surf, whales and how to plan the month.',
+      title: 'Kauai in January: Weather, Surf, Whales & Tips | myCHEF',
+      description:
+        'Kauai in January: NOAA weather for Līhuʻe, North Shore rain and surf, sunny Poʻipū, peak whales, Hāʻena and Waimea Canyon bookings, and villa dinners.',
+      lede:
+        'January on Kauaʻi is green, warm and quieter than the holiday weeks, with humpback whales at their peak offshore. It is also the heart of the island’s wet season and of the North Shore’s winter surf, so where you stay and how you plan each day matter more than in summer. This guide covers the weather in numbers, how the north and south shores differ, what winter surf means for swimming, the parks and lookouts that need a reservation, what is on during January 2027, and how a dinner at the house keeps the evenings easy.',
+      photo: 'kauaiSouth',
+      body: [],
+      sections: [
+        {
+          heading: 'The weather in numbers',
+          paras: [
+            'At Līhuʻe Airport on the east side, NOAA’s 1991–2020 climate normals for January are an average high of 78.6°F and an average low of 66.0°F, with 2.78 inches of rain spread over about twelve days with measurable rain. That is warm enough for the beach almost every day, with cool, comfortable nights and showers that usually pass quickly.',
+            'Averages hide how different the island is from one side to the other. The mountains in the middle of Kauaʻi are among the wettest places on Earth, and the trade winds push most of the rain onto the north and east. The south and west sides sit in the rain shadow and are usually drier and sunnier. Days are short, with about eleven hours of daylight, so plan outdoor time for the morning and early afternoon.',
+          ],
+        },
+        {
+          heading: 'North Shore or South Shore in January',
+          paras: [
+            'Princeville and Hanalei are beautiful in winter, with waterfalls running down the cliffs, but January is also the wettest time there. Heavy rain can close the road beyond Hanalei, and the one-lane bridges add delays. A North Shore stay works best for travelers who are happy with green views, a few indoor afternoons and flexible plans.',
+            'Poʻipū and the South Shore are usually the sunnier choice for a January family trip, with calmer winter water and easy access to the west side. Poʻipū Beach Park has lifeguards on duty daily and a shallow, rock-sheltered area that families call Baby Beach. Kapaʻa and the east side sit in between, with more showers than Poʻipū and shorter drives north. Our [Poʻipū area page](/poipu) covers villa dinners on the South Shore.',
+          ],
+        },
+        {
+          heading: 'Winter surf and safe swimming',
+          paras: [
+            'January is peak season for big north swells, and on large days the North Shore beaches, including Hanalei Bay and the reefs toward Hāʻena, can be dangerous even for strong swimmers. Lifeguards post warnings at the towers, and the National Weather Service issues high surf advisories when swells arrive. Watch the surf from shore on those days rather than going in.',
+            'On most January days the South Shore is calmer, which is why winter visitors swim and snorkel around Poʻipū. Even there, choose a lifeguarded beach, ask the guard about conditions, and never turn your back on the ocean on a rocky shoreline. Mineral sunscreen is the safe choice, because Hawaiʻi bans the sale of sunscreens containing oxybenzone and octinoxate.',
+          ],
+        },
+        {
+          heading: 'Whales at their peak',
+          paras: [
+            'NOAA’s Hawaiian Islands Humpback Whale National Marine Sanctuary says humpbacks are generally in Hawaiian waters from about November to May, with the peak from January through March, so January is one of the best months of the year to see them. Kīlauea Point National Wildlife Refuge on the north coast is the classic lookout; it is open Wednesday to Saturday from 10 a.m. to 4 p.m., and visitors 16 and over need a timed-entry reservation on Recreation.gov.',
+            'The sanctuary’s volunteer Ocean Count is held on the last Saturday of January, February and March, and in 2027 the first count falls on January 30. Our [Kauaʻi whale watching guide](/blog/kauai-whale-watching-guide) covers lookouts, west-side boats and the distance rules in detail.',
+          ],
+        },
+        {
+          heading: 'Parks that need booking',
+          paras: [
+            'Hāʻena State Park at the end of the North Shore road, with Kēʻē Beach and the start of the Kalalau Trail, needs an advance reservation for out-of-state visitors through the Go Hāʻena system, opening 30 days ahead at midnight Hawaiʻi time. Entry is $5 a person, children three and under free, with parking or the shuttle booked as part of the reservation. After Hurricane Lowell, the park reopened on October 15, 2026 with day hikes to Hanakāpīʻai allowed, while the trail beyond the two-mile point and camping stayed closed; check the state parks page before you go.',
+            'On the west side, Waimea Canyon and Kōkeʻe state parks charge non-residents $5 a person, children three and under free, and $10 per vehicle for parking, and a Waimea Canyon parking ticket is valid at both. The lookouts sit high above the coast, so bring a warm layer, and go early before the clouds fill the canyon.',
+          ],
+        },
+        {
+          heading: 'What is on in January 2027',
+          paras: [
+            'New Year’s Day starts the month at the tail end of the holiday peak, and the first days of January are still busy and expensive. After that, January is usually one of the calmer stretches of the winter season, although it is still high season compared with spring or autumn. Martin Luther King Jr. Day falls on Monday, January 18, 2027, and that long weekend brings a small bump in visitors.',
+            'If you are coming over the New Year, our [New Year’s Eve on Kauaʻi guide](/blog/new-years-eve-kauai-dinner-guide) covers that night, and our [Kauaʻi in December guide](/blog/kauai-in-december-guide) covers the weeks before.',
+          ],
+        },
+        {
+          heading: 'Planning around the rain',
+          paras: [
+            'The best January plans have a rain option for every day. Keep the drive to Waimea Canyon or a North Shore beach for a clear morning, and save a rainy afternoon for the shops in Kapaʻa, a museum visit in Līhuʻe or a long lunch. If heavy rain is forecast for the north, spend the day on the South Shore instead; the sun is often out in Poʻipū while Hanalei is under cloud.',
+            'Book whale boats and park reservations once your dates are fixed, but keep at least one day loose for the weather. Pack a light rain jacket, quick-drying clothes, shoes with grip for muddy trails, and a warm layer for the canyon lookouts and evening breezes. Most rain on the coast falls as short showers, so a wet morning often clears by lunch. Keep the car stocked with towels and water, and check the county and state road and park notices before driving to the end of the North Shore after heavy rain.',
+          ],
+        },
+        {
+          heading: 'Dinners at the house',
+          paras: [
+            'Short days, passing showers and a busy winter calendar make January a good month to eat in. A [personal chef Kauai](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai or at the dining table if it is raining, and the kitchen is cleaned before we leave. Winter produce and fish named as the species we actually bought that week shape the menu.',
+            'For a reunion, a birthday or a group of ten or more, [Kauai catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. Tables, linens and rentals are not included unless you ask, and then they are quoted separately. For dinners anywhere on the island, see [private chef Kauai](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Kauaʻi are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two is $975–$1,425 per event. Princeville and Poʻipū add a published travel line of $50–$75, and the far North Shore is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Kauai private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your January dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'What is the weather like on Kauai in January?',
+          a: 'Warm days and mild nights. NOAA normals for Līhuʻe give an average high of 78.6°F, a low of 66.0°F and 2.78 inches of rain over about twelve days.',
+        },
+        {
+          q: 'Is January a good time to visit Kauai?',
+          a: 'Yes for whales, green scenery and fewer crowds after New Year. Expect more rain and big surf on the North Shore.',
+        },
+        {
+          q: 'Which side of Kauai is best in January?',
+          a: 'The South Shore around Poʻipū is usually the sunniest and calmest. The North Shore is wetter and has big winter surf.',
+        },
+        {
+          q: 'Can you swim on Kauai in January?',
+          a: 'Yes, on calm, lifeguarded South Shore beaches. North Shore beaches can be dangerous during winter swells, so follow lifeguard warnings.',
+        },
+        {
+          q: 'Do you need a reservation for Hāʻena State Park?',
+          a: 'Yes, out-of-state visitors book through Go Hāʻena, opening 30 days ahead. Entry is $5 a person, with parking or the shuttle booked as part of the reservation.',
+        },
+        {
+          q: 'How much is a private chef dinner on Kauai in January?',
+          a: 'Signature dinners are $225–$375 a guest with groceries included, minimum six, with service charge and GET as separate lines.',
+        },
+      ],
+      related: [
+        { path: '/blog/kauai-in-december-guide', label: 'Kauaʻi in December guide' },
+        { path: '/blog/kauai-whale-watching-guide', label: 'Kauaʻi whale watching guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -10185,6 +10546,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/big-island-itinerary-guide', label: 'Big Island itinerary guide' },
         { path: '/blog/big-island-in-december-guide', label: 'The Big Island in December' },
         { path: '/blog/waimea-big-island-restaurants-guide', label: 'Waimea restaurants guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
@@ -10767,6 +11129,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/big-island-itinerary-guide', label: 'Big Island itinerary guide' },
         { path: '/blog/big-island-in-december-guide', label: 'The Big Island in December' },
         { path: '/blog/kona-manta-ray-night-snorkel-guide', label: 'Manta ray night snorkel Kona guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
@@ -11145,6 +11508,128 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/kona-manta-ray-night-snorkel-guide', label: 'Kona manta ray night snorkel guide' },
         { path: '/blog/big-island-whale-watching-guide', label: 'Big Island whale watching guide' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
+        { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'big-island-itinerary-guide',
+      keyword: 'big island itinerary',
+      datePublished: '2026-12-03',
+      name: 'Big Island itinerary guide',
+      h1: 'Big Island itinerary — how to plan 5, 7 or 10 days on Hawaiʻi Island.',
+      title: 'Big Island Itinerary: 5, 7 & 10 Day Plans | myCHEF',
+      description:
+        'Big Island itinerary for 5, 7 or 10 days: where to base, Kona and Kohala days, the volcano and Hilo, Mauna Kea, drive times, bookings and villa dinners.',
+      lede:
+        'Hawaiʻi Island is bigger than all the other Hawaiian islands put together, and the hardest part of planning a trip is not choosing what to see but accepting how long it takes to get there. A good Big Island itinerary groups the island into regions, keeps the long drives to a few planned days and leaves the evenings simple. This guide explains where to base, how long the drives really are, what to book ahead, and how to shape a 5-, 7- or 10-day trip, with notes on eating well after the long days.',
+      photo: 'jnlVacweekBigisland',
+      body: [],
+      sections: [
+        {
+          heading: 'Think in regions, not in a list',
+          paras: [
+            'Split the island into four parts. The west side, from Kailua-Kona south to Keauhou and Kealakekua, has the town, coffee country and the calm snorkel bays. The Kohala Coast to the north holds the resorts of Waikoloa and Mauna Lani, the white-sand beaches and the lava fields, with Waimea ranch country and the old towns of North Kohala above them. The east side is Hilo, the waterfalls and the wet, green Hāmākua Coast. The south is Hawaiʻi Volcanoes National Park and the long, empty Kaʻū district.',
+            'Most visitors stay on the dry west side, because that is where the sun, the beaches and the resorts are. The east side is a different world, and it deserves full days rather than a quick detour.',
+          ],
+        },
+        {
+          heading: 'Drive times that shape the plan',
+          paras: [
+            'Distances look short on a map and take longer than you expect. Crossing from the Kona side to Hilo on the Daniel K. Inouye Highway, the old Saddle Road, takes two hours or more each way. Hilo and the national park are around two and a half to three hours from Kona. The Maunakea Access Road leaves Saddle Road at milepost 28, roughly an hour and a half to two hours from the Kona side and the Kohala resorts.',
+            'That is why the best plans either give the east side its own day trips from the west, or split the stay with one or two nights on the Hilo or Volcano side. Driving the long way around the south of the island to the park and back in a single day is possible, but it is a very long day with children.',
+          ],
+        },
+        {
+          heading: 'Where to base',
+          paras: [
+            'For five days, one base on the west side is enough. Kona puts you close to town, coffee farms and the snorkel bays; the Kohala Coast gives you the big beaches and resort calm. For seven days, the same single base works with two long day trips. For ten days or more, consider splitting the stay: most of the week on the west side and two or three nights near Hilo or Volcano, so the east side is not squeezed into drives. Our [Kona area page](/kona) and [Kohala area page](/kohala) cover villa dinners on the west side.',
+          ],
+        },
+        {
+          heading: 'What to book ahead',
+          paras: [
+            'Hawaiʻi Volcanoes National Park charges a $30 private-vehicle entrance fee, valid for seven days, so one pass covers a two-day volcano visit. Eruption activity and open areas change, so check the park’s current conditions before you drive. Sunset and stargazing at the Maunakea Visitor Information Station need no reservation, but the summit road above the station is for four-wheel or all-wheel drive only, and children under 13 should not go higher; our [Mauna Kea stargazing guide](/blog/mauna-kea-stargazing-guide) covers the rules.',
+            'The Kona manta ray night snorkel, whale-watching boats in winter, coffee farm tours and resort golf all book up in busy weeks. State parks such as Hāpuna Beach charge non-residents an entry and parking fee. Book the things that are fixed to a date, then fill in beach days around them.',
+          ],
+        },
+        {
+          heading: 'A 5-day Big Island itinerary',
+          paras: [
+            'Day one: arrive in Kona, shop, and keep the evening easy. Day two: a morning snorkel at Kahaluʻu or Two Step and an afternoon at a coffee farm upslope in Hōlualoa or Kealakekua; our [Big Island snorkeling guide](/blog/big-island-snorkeling-guide) covers the spots. Day three: an early start for the national park, crossing Saddle Road and returning by the southern route or the way you came. Day four: Kohala beaches, then the manta ray night snorkel or a quiet evening. Day five: Waimea and the North Kohala lookouts, then the flight home.',
+          ],
+        },
+        {
+          heading: 'A 7-day Big Island itinerary',
+          paras: [
+            'Add two days to the five-day plan and use them to slow down. Give Hilo its own day: the farmers market, breakfast downtown and the waterfalls on the Hāmākua Coast, with the long drive back in daylight. Add a Maunakea sunset and stargazing evening, with dinner planned before or after rather than on the mountain, and a free beach day on the Kohala Coast with nothing booked. In winter, add a whale-watching morning; our [Big Island whale watching guide](/blog/big-island-whale-watching-guide) covers the season.',
+          ],
+        },
+        {
+          heading: 'A 10-day Big Island itinerary',
+          paras: [
+            'With ten days, split the stay. Spend six or seven nights on the west side, covering the beaches, coffee country, snorkeling, a manta night and North Kohala, then move to the Hilo or Volcano side for two or three nights. From there you can see the national park at different times of day, explore the Hāmākua Coast and Hilo without the long return drive, and take the Saddle Road back west on the last day. Our [Volcano restaurants guide](/blog/volcano-hawaii-restaurants-guide) and [Hilo restaurants guide](/blog/hilo-restaurants-dining-guide) cover eating on the east side.',
+          ],
+        },
+        {
+          heading: 'Weather and packing',
+          paras: [
+            'The west side is dry and sunny most of the year, the east side is wet and green, and the high country is cold. A single day can take you from a hot beach to a cool rainforest to near-freezing air on Maunakea after dark. Pack beach clothes, a rain shell, closed shoes for lava trails, and warm layers for the volcano and the mountain. Hawaiʻi bans the sale of sunscreens containing oxybenzone and octinoxate, so bring mineral sunscreen.',
+          ],
+        },
+        {
+          heading: 'Dinners after the long days',
+          paras: [
+            'Big Island days are long and the drives back are often in the dark, which is exactly when a restaurant reservation becomes a chore. A [private chef Kona](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. On a volcano or Maunakea day, we can plan a late lunch before you leave and a simple supper waiting when you get back. For dinners anywhere on the west side, start with [private chef Big Island](/).',
+            'For a family reunion, a birthday or a group of ten or more, [Big Island catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. Tables, linens and rentals are not included unless you ask, and then they are quoted separately. A vacation chef across several days starts from $300 a person a day.',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Hawaiʻi Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825 per event, and Stay Chef starts from $1,450 a day for a chef and an assistant cooking one meal, with groceries at cost. Addresses outside the Kona–Kohala corridor carry a published travel line from $75, and the east side is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which days are volcano, Hilo or Maunakea days and we will plan the timing around them. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How many days do you need on the Big Island?',
+          a: 'Five days covers the west side and one volcano day. Seven days adds Hilo and Maunakea at an easier pace, and ten days lets you split the stay between west and east.',
+        },
+        {
+          q: 'Should I stay in Kona or Hilo?',
+          a: 'Most visitors base on the dry west side in Kona or on the Kohala Coast. For longer trips, add two or three nights near Hilo or Volcano.',
+        },
+        {
+          q: 'How long is the drive from Kona to Hilo?',
+          a: 'Two hours or more each way on the Daniel K. Inouye Highway (Saddle Road). The national park is around two and a half to three hours from Kona.',
+        },
+        {
+          q: 'How much is entry to Hawaii Volcanoes National Park?',
+          a: 'The private-vehicle entrance fee is $30 and is valid for seven days.',
+        },
+        {
+          q: 'Can you do the volcano as a day trip from Kona?',
+          a: 'Yes, but it is a long day. Leave early, check the park’s conditions first and plan an easy dinner for your return.',
+        },
+        {
+          q: 'How much is a private chef dinner on the Big Island?',
+          a: 'Signature dinners are $210–$325 a guest with groceries included, minimum six. Service charge and GET are separate lines on the written quote.',
+        },
+      ],
+      related: [
+        { path: '/blog/big-island-family-vacation-guide', label: 'Big Island family vacation guide' },
+        { path: '/blog/mauna-kea-stargazing-guide', label: 'Mauna Kea stargazing guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },
         { path: '/pricing', label: 'Big Island private chef cost' },
