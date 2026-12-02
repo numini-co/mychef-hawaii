@@ -116,7 +116,7 @@ const mauiSections: CopySection[] = [
   {
     h2: 'Maui catering at your villa',
     paras: [
-      'myCHEF Hawaii caters private events in Maui villas, estates and vacation homes — Wailea and Makena, Kīhei, and West Maui from Kāʻanapali to Kapalua. Our Maui catering is staffed, not drop-off: we write the menu for your house, shop, cook in the villa kitchen, serve your guests and clean up. Most events are for about a dozen to seventy-five guests — family reunions, milestone birthdays, welcome dinners, rehearsal dinners and retreats.',
+      'myCHEF Hawaii caters private events in Maui villas, estates and vacation homes — Wailea and Makena, Kīhei, and West Maui from Kāʻanapali to Kapalua. Our Maui catering services are staffed, not drop-off: we write the menu for your house, shop, cook in the villa kitchen, serve your guests and clean up. Most events are for about a dozen to seventy-five guests — family reunions, milestone birthdays, welcome dinners, rehearsal dinners and retreats.',
       'You book myCHEF Hawaii as one team, and you get a written menu and a written total before any deposit. A smaller villa gathering is private or personal catering: the same crew, without a reception floor. For two to eight guests, a [private chef on Maui](/) is usually the better fit.',
     ],
   },
@@ -140,6 +140,7 @@ const mauiSections: CopySection[] = [
     h2: 'What’s on a Maui catering menu',
     paras: [
       'A typical Maui evening might start with ahi poke and island crudités, move to kanpachi crudo, and serve wood-grilled catch with coconut rice and island greens alongside a meat or vegetable main. Lilikoi cheesecake or haupia finishes it. Farm names only appear on a menu after we have them confirmed in writing.',
+      'A Hawaiian catering menu on Maui is written for the format. A buffet for a Wailea great room leans on dishes that hold on a station — ahi poke with inamona, ogo and lime, wood-grilled catch, coconut rice and island greens. A plated rehearsal dinner in Kapalua is paced like our [three-course Maui dinner](/menus/three-course): poke first, macadamia-crusted fresh catch with ginger-scallion as the main — mahi, ono or opakapaka, whatever ran that morning — and lilikoi cheesecake with mac-nut brittle to close. Family-style sends the same food down a long lānai table as platters, the way the [family-style menu](/menus/family-style-menu) is laid out. Sample courses, breakfast and lunch are on [Maui menus](/menus); your catering menu is still drafted for your house and your guest list.',
       'Dietary needs are designed into the menu from the first draft. Multi-day retreat shopping is billed at cost with the receipts, so you can see exactly what was bought.',
     ],
   },
