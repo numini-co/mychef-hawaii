@@ -16,8 +16,8 @@
   "lastmod": "2026-11-13T01:21:19Z"
  },
  "https://bigisland.mychef-hawaii.com/blog": {
-  "hash": "d0a83de5a99381b5d421",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "7d4e80ab5646e3b79fa3",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/anniversary-dinners": {
   "hash": "d769a4aab2019ca28a7a",
@@ -32,8 +32,8 @@
   "lastmod": "2026-10-28T23:19:21Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/big-island-family-vacation-guide": {
-  "hash": "01cd02f06ed95748a77f",
-  "lastmod": "2026-11-23T23:17:04Z"
+  "hash": "4843dd7039ed6c9dce6f",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/big-island-golf-trip-guide": {
   "hash": "05df0c4a7d500a158ea4",
@@ -42,6 +42,10 @@
  "https://bigisland.mychef-hawaii.com/blog/big-island-in-december-guide": {
   "hash": "624257dcfd5ef82907be",
   "lastmod": "2026-11-30T23:28:03Z"
+ },
+ "https://bigisland.mychef-hawaii.com/blog/big-island-itinerary-guide": {
+  "hash": "78b762c9ea9c44301887",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/big-island-luau-villa-dinner-guide": {
   "hash": "9dbaacdb87f3d60f16d7",
@@ -208,8 +212,8 @@
   "lastmod": "2026-10-09T19:32:00Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/mauna-kea-stargazing-guide": {
-  "hash": "59ccf27cf6eb661736a8",
-  "lastmod": "2026-11-22T23:16:21Z"
+  "hash": "931c0b688eb99a7fa850",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://bigisland.mychef-hawaii.com/blog/mauna-lani-restaurants-dining-guide": {
   "hash": "24078e6da5f56a3021dd",
@@ -624,8 +628,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://bigisland.mychef-hawaii.com/sitemap": {
-  "hash": "0a941092918b8bd61bc2",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "16b53190bb5794683ac3",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://bigisland.mychef-hawaii.com/staffing": {
   "hash": "a491ecddb98545b63505",
@@ -692,8 +696,8 @@
   "lastmod": "2026-11-13T01:21:19Z"
  },
  "https://kauai.mychef-hawaii.com/blog": {
-  "hash": "9533b9db70c05aff3a3d",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "eb189a949df52af3b04a",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://kauai.mychef-hawaii.com/blog/anniversary-dinners": {
   "hash": "55e4350f8e01fa23cf89",
@@ -828,8 +832,12 @@
   "lastmod": "2026-11-08T23:17:48Z"
  },
  "https://kauai.mychef-hawaii.com/blog/kauai-in-december-guide": {
-  "hash": "1bf8cf63d4a0fcf35672",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "0eea10c1890c81e343be",
+  "lastmod": "2026-12-02T23:19:07Z"
+ },
+ "https://kauai.mychef-hawaii.com/blog/kauai-in-january-guide": {
+  "hash": "3c4676de8f66eafc4ddd",
+  "lastmod": "2026-12-02T23:22:32Z"
  },
  "https://kauai.mychef-hawaii.com/blog/kauai-luau-villa-dinner-guide": {
   "hash": "77b9963b3906fc87bcfe",
@@ -844,8 +852,8 @@
   "lastmod": "2026-11-18T23:15:52Z"
  },
  "https://kauai.mychef-hawaii.com/blog/kauai-whale-watching-guide": {
-  "hash": "10a6fc5f4c42ded9c388",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "50e787cd70f4c247c5a7",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://kauai.mychef-hawaii.com/blog/kids-at-the-table": {
   "hash": "ea8b6a8177867473a2f9",
@@ -1260,8 +1268,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://kauai.mychef-hawaii.com/sitemap": {
-  "hash": "adefaca08dabedadb4a5",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "0d5b91df8b288c92a920",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://kauai.mychef-hawaii.com/south-shore": {
   "hash": "ad1d605af38a21cf90cb",
@@ -1324,8 +1332,8 @@
   "lastmod": "2026-11-13T01:21:19Z"
  },
  "https://maui.mychef-hawaii.com/blog": {
-  "hash": "fe575f610de2b78925b6",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "50decd3a66a0ab53152f",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://maui.mychef-hawaii.com/blog/anniversary-dinners": {
   "hash": "e73788c275aa24e7a8c2",
@@ -1468,8 +1476,8 @@
   "lastmod": "2026-11-16T23:19:21Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-family-vacation-guide": {
-  "hash": "286346dc14388395ddb3",
-  "lastmod": "2026-11-29T23:14:06Z"
+  "hash": "af0f2c173fbfcb66876b",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-farmers-market-villa-week": {
   "hash": "3afe12648ae6752c05b5",
@@ -1498,6 +1506,10 @@
  "https://maui.mychef-hawaii.com/blog/maui-private-dining-guide": {
   "hash": "213f906c10397288be4d",
   "lastmod": "2026-11-30T23:28:03Z"
+ },
+ "https://maui.mychef-hawaii.com/blog/maui-snorkeling-guide": {
+  "hash": "b2a46ff2ae9d9babe9e7",
+  "lastmod": "2026-12-02T23:22:32Z"
  },
  "https://maui.mychef-hawaii.com/blog/maui-sunset-dinner-guide": {
   "hash": "7ee9cb22b59d2b11ea98",
@@ -1572,8 +1584,8 @@
   "lastmod": "2026-11-18T00:49:11Z"
  },
  "https://maui.mychef-hawaii.com/blog/wailea-restaurants-dining-guide": {
-  "hash": "04ff230bd77924562028",
-  "lastmod": "2026-11-18T23:15:52Z"
+  "hash": "a9fbf24bf21ca9bfc0bb",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://maui.mychef-hawaii.com/blog/weather-backup": {
   "hash": "159aca01f1131e87ea46",
@@ -1908,8 +1920,8 @@
   "lastmod": "2026-10-16T01:02:12Z"
  },
  "https://maui.mychef-hawaii.com/sitemap": {
-  "hash": "1d8c24f3fe875c307c40",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "b25f3cf550c93d927fe2",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://maui.mychef-hawaii.com/south-maui": {
   "hash": "60362960206ad63f80ec",
@@ -2424,8 +2436,8 @@
   "lastmod": "2026-11-13T01:21:19Z"
  },
  "https://oahu.mychef-hawaii.com/blog": {
-  "hash": "af6aa47dda96c0d49f0c",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "4783bd9def00bea374d4",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://oahu.mychef-hawaii.com/blog/anniversary-dinners": {
   "hash": "06e1189f1dcf1ba51a67",
@@ -2536,8 +2548,8 @@
   "lastmod": "2026-10-25T23:14:16Z"
  },
  "https://oahu.mychef-hawaii.com/blog/hawaii-kai-restaurants-east-honolulu-guide": {
-  "hash": "fee671e049a561d8b8ba",
-  "lastmod": "2026-11-23T23:17:04Z"
+  "hash": "2e8a6d837b99bb7a1c95",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://oahu.mychef-hawaii.com/blog/honolulu-restaurants-neighborhood-guide": {
   "hash": "542842633a916281aa9e",
@@ -2595,6 +2607,10 @@
   "hash": "ccb64fed9b5b2f76d0ce",
   "lastmod": "2026-11-22T23:16:21Z"
  },
+ "https://oahu.mychef-hawaii.com/blog/oahu-family-vacation-guide": {
+  "hash": "ae01651d5eb99334e2a7",
+  "lastmod": "2026-12-02T23:19:07Z"
+ },
  "https://oahu.mychef-hawaii.com/blog/oahu-farmers-market-villa-week": {
   "hash": "c6e692ce1466ba3ac212",
   "lastmod": "2026-11-19T23:15:26Z"
@@ -2604,8 +2620,8 @@
   "lastmod": "2026-12-01T23:20:39Z"
  },
  "https://oahu.mychef-hawaii.com/blog/oahu-grocery-delivery-villa-guide": {
-  "hash": "dbc7b918d5dbb53c3c89",
-  "lastmod": "2026-11-19T23:15:26Z"
+  "hash": "d7290b18a87545b9acf0",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://oahu.mychef-hawaii.com/blog/oahu-in-december-guide": {
   "hash": "742fb4f3983d72488eaf",
@@ -3024,8 +3040,8 @@
   "lastmod": "2026-11-05T01:27:25Z"
  },
  "https://oahu.mychef-hawaii.com/sitemap": {
-  "hash": "d87d0839d100a8939f04",
-  "lastmod": "2026-12-01T23:20:39Z"
+  "hash": "ae5fee17f0778aa28b32",
+  "lastmod": "2026-12-02T23:19:07Z"
  },
  "https://oahu.mychef-hawaii.com/staffing": {
   "hash": "33b53a7f2b9380a3ddb1",

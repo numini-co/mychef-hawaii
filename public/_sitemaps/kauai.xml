@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-01T23:20:39Z</lastmod>
+    <lastmod>2026-12-02T23:19:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-01T23:20:39Z</lastmod>
+    <lastmod>2026-12-02T23:19:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -932,7 +932,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-in-december-guide</loc>
-    <lastmod>2026-12-01T23:20:39Z</lastmod>
+    <lastmod>2026-12-02T23:19:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -950,7 +950,13 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-whale-watching-guide</loc>
-    <lastmod>2026-12-01T23:20:39Z</lastmod>
+    <lastmod>2026-12-02T23:19:07Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://kauai.mychef-hawaii.com/blog/kauai-in-january-guide</loc>
+    <lastmod>2026-12-02T23:22:32Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
