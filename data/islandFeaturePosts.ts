@@ -10315,9 +10315,9 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       datePublished: '2026-11-19',
       name: 'Kona brunch guide',
       h1: 'Kona brunch — where the west side eats late breakfast, and how to host one at the villa.',
-      title: 'Kona Brunch Guide — Where to Go & Brunch at Home | myCHEF',
+      title: 'Kona Brunch & Breakfast Guide — Aliʻi Drive to Kohala | myCHEF',
       description:
-        'Kona brunch by area: Aliʻi Drive, Keauhou, coffee country and the Kohala Coast, early hours, group tables, and brunch served at your Kona villa.',
+        'Where to brunch in Kona: Aliʻi Drive, Keauhou, coffee country and the Kohala Coast — local breakfast plates, weekend waits, group tables and villa brunch.',
       lede:
         'Kona brunch is an early meal in strong sun. The west side of Hawaiʻi Island is usually at its clearest in the morning, ocean plans start early, and many cafés open early and close by early afternoon. This guide explains what brunch looks like around Kailua-Kona, where it happens from Keauhou to the Kohala Coast, how to time it around snorkelling, night tours and the drive up the mountain, and when it is simpler to have brunch cooked and served at the villa you are staying in. We do not name or rank restaurants, take commissions or have restaurant, farm or tour partners.',
       photo: 'occBrunchBigisland',
