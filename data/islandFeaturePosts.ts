@@ -1103,6 +1103,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/catering', label: 'Oahu catering' },
         { path: '/', label: 'Private chef Oahu' },
@@ -2867,8 +2868,130 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
         { path: '/blog/hawaii-kai-restaurants-east-honolulu-guide', label: 'Hawaiʻi Kai restaurants guide' },
         { path: '/blog/oahu-grocery-delivery-villa-guide', label: 'Oʻahu grocery delivery guide' },
+        { path: '/private-chef', label: 'Private chef Honolulu' },
+        { path: '/catering', label: 'Oahu catering' },
+        { path: '/pricing', label: 'Oahu private chef cost' },
+        { path: '/', label: 'Private chef Oahu' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'oahu-snorkeling-guide',
+      keyword: 'oahu snorkeling',
+      datePublished: '2026-12-04',
+      name: 'Oahu snorkeling guide',
+      h1: 'Oahu snorkeling — the best spots by shore, the seasons and how to plan the morning.',
+      title: 'Oahu Snorkeling: Best Spots by Shore & Season | myCHEF',
+      description:
+        'Oahu snorkeling by shore: Hanauma Bay reservations, the Waikīkī reef, Shark’s Cove in summer, winter surf, reef-safe sunscreen, turtles and safety.',
+      lede:
+        'Oʻahu snorkeling is close to almost every rental on the island, from the protected bay at Hanauma to the reef at the quiet end of Waikīkī and the lava coves of the North Shore. The best spot on a given day depends on the season and the swell far more than on any list. This guide explains how the four shores differ, how Hanauma Bay reservations work, where the conservation districts are, why winter and summer flip the map, the rules on sunscreen, turtles and monk seals, and how to plan a snorkel morning that ends with an easy dinner at the house. We do not sell tours and have no boat partners; we cook dinner.',
+      photo: 'locKahala',
+      body: [],
+      sections: [
+        {
+          heading: 'How the four shores differ',
+          paras: [
+            'Oʻahu has four coasts, and each one behaves differently through the year. The south shore runs from Ala Moana through Waikīkī to Diamond Head and Hawaiʻi Kai. The east side holds Hanauma Bay and the rocky coast past Makapuʻu. The North Shore stretches from Haleʻiwa to Turtle Bay. The west, or leeward, side runs from Ko Olina up the Waiʻanae Coast.',
+            'The rule of thumb is that winter swells hit the north and summer swells hit the south. From roughly November through March, the North Shore can be dangerous even for strong swimmers, while the south shore is usually calmer. From about May through September, the pattern flips. Whatever the season, go in the morning, before the trade winds build and the water turns choppy.',
+          ],
+        },
+        {
+          heading: 'Hanauma Bay',
+          paras: [
+            'Hanauma Bay Nature Preserve, on the east side past Hawaiʻi Kai, is the island’s best-known snorkel and the easiest for beginners, because the reef sits in a sheltered, curved bay. It is run by the City and County of Honolulu with a reservation system to protect the reef.',
+            'The preserve is open Wednesday to Sunday and closed every Monday and Tuesday, as well as on Christmas Day and New Year’s Day. Entry runs from 6:45 a.m. to 1:30 p.m., and everyone has to leave by 4 p.m. Non-residents aged 13 and over pay $25, and reservations open online at 7 a.m. Hawaiʻi time two days before your visit. Set an alarm for that release, because the early slots go fast.',
+            'Plan on the early slot if you can. The water is usually clearest before the wind picks up and the crowds arrive, and you will be back at the house by lunch. Our [Hawaiʻi Kai restaurants guide](/blog/hawaii-kai-restaurants-east-honolulu-guide) covers breakfast and lunch on that side, and our [Hawaiʻi Kai area page](/hawaii-kai) covers dinners there.',
+          ],
+        },
+        {
+          heading: 'Waikīkī and the south shore',
+          paras: [
+            'You do not need a car to snorkel in Waikīkī. The Waikīkī Marine Life Conservation District sits at the Diamond Head end of the beach and runs from the groin at the end of Kapahulu Avenue to the western wall of the Waikīkī War Memorial Natatorium. The state describes a shallow reef flat that extends from the Waikīkī Aquarium seawall to a dredged channel about eight feet deep, with most fish along the channel’s shoreline side, along the Natatorium wall and near the exposed reef beyond the channel.',
+            'Visibility is best when there is little or no wave action, and depths over the reef flat are generally less than three to four feet, so mind your knees and fins. Lifeguards are on duty year round at the Waikīkī end of the district. In summer, south swells can bring high surf to this shoreline, and the outer edge of the reef becomes dangerous. Fishing and taking anything, including sand and coral, is prohibited inside the district.',
+          ],
+        },
+        {
+          heading: 'The North Shore in summer',
+          paras: [
+            'The Pūpūkea Marine Life Conservation District, offshore of Pūpūkea and Waimea Bay beach parks, holds two of the island’s favorite summer snorkels. Shark’s Cove, near the northern end, is fairly shallow, with depths up to about 20 feet at the cove’s mouth and caves around its northwest point. The state notes that sharks are no more common there than anywhere else on the island. Three Tables, at the southern end, is named for the flat sections of reef visible at low tide, with good snorkeling around and just outside them.',
+            'The state is clear about the seasons. From about May through October the water is generally calm, though surges are possible. In winter, current and wave conditions become extremely dangerous throughout the district and in the tide pools. Lifeguards are on duty at Waimea Bay, but not at Three Tables or Shark’s Cove. Our [Haleʻiwa restaurants guide](/blog/haleiwa-restaurants-dining-guide) covers lunch on the North Shore.',
+          ],
+        },
+        {
+          heading: 'Windward and leeward days',
+          paras: [
+            'Kailua and Lanikai on the windward side are better known for soft sand, kayaks and swimming than for coral, and the trade winds often stir up the water there by late morning. On the leeward side, the four man-made lagoons at Ko Olina have gentle water that suits small children practicing with a mask before they try a reef. The Waiʻanae Coast has reefs that local snorkelers swim when it is flat, but currents can be strong, facilities are limited and conditions change quickly, so it is not the place for a first try.',
+            'Boat trips that leave from the south and west shores are another way to reach deeper reefs on calm days. Book once your dates are firm and choose a trip that suits the least confident swimmer in your group.',
+          ],
+        },
+        {
+          heading: 'Sunscreen, turtle and monk seal rules',
+          paras: [
+            'Hawaiʻi bans the sale of sunscreens containing oxybenzone and octinoxate, and mineral sunscreen with zinc oxide or titanium dioxide is the reef-friendly choice. Rash guards and hats do much of the work and mean less sunscreen in the water.',
+            'In the conservation districts and at Hanauma Bay, do not take or disturb fish, coral, shells, sand or rock, and never stand on coral. Give green sea turtles at least 10 feet, as NOAA recommends, and never touch, chase or feed them. Hawaiian monk seals haul out to rest on Oʻahu beaches; NOAA asks people to stay at least 50 feet away and to give mothers with pups much more room.',
+          ],
+        },
+        {
+          heading: 'Gear, children and safety',
+          paras: [
+            'Bring or rent a mask that fits each person and practice in shallow water before swimming out. Fins make currents much easier to handle. Children and weaker swimmers do best with a flotation vest, an adult beside them and a lifeguarded beach on the first day. Swim with a buddy, agree on an exit point before you go in, and turn back before you are tired.',
+            'Plan the morning backwards from the water. Be in by eight or nine, when the sea is usually flattest and the parking still has spaces, and be out before the afternoon wind. Check the National Weather Service surf forecast and read the warning signs at the lifeguard tower. If waves are breaking on the reef or the water is surging, make it a beach day instead.',
+          ],
+        },
+        {
+          heading: 'Dinner after a morning in the water',
+          paras: [
+            'A dawn start at Hanauma Bay or a long morning at Shark’s Cove leaves everyone happy, salty and tired, and nobody wants to dress up and sit in town traffic for a 7:30 p.m. table. A [private chef Honolulu](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a family reunion, a birthday or a group of ten or more sharing a big house, [Oahu catering](/catering) adds servers and a sous-chef, with a family-style table, a grill on the lānai or a buffet. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. Tables, linens and rentals are not included unless you ask, and then they are quoted separately. For dinners anywhere on the island, start with [private chef Oahu](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Oʻahu are published at $195–$290 a guest with groceries included, for a minimum party of six, and a simpler menu for eight or more runs $145–$195 a guest. Stay Chef days start from $1,250 for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $275 a person a day. North Shore and Turtle Bay addresses carry a published travel line from $75.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Oahu private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which mornings are snorkel days and we will plan dinner around them. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Where is the best snorkeling on Oahu?',
+          a: 'Hanauma Bay is the easiest and best known. The Waikīkī reef is walkable from town, and Shark’s Cove and Three Tables on the North Shore are excellent in calm summer conditions.',
+        },
+        {
+          q: 'Do you need a reservation for Hanauma Bay?',
+          a: 'Yes. Reservations open online at 7 a.m. Hawaiʻi time two days before your visit. The bay is closed Mondays and Tuesdays, and non-residents 13 and over pay $25.',
+        },
+        {
+          q: 'Can you snorkel on the North Shore in winter?',
+          a: 'Usually not. The state warns that winter waves and currents are extremely dangerous at Shark’s Cove and Three Tables. Snorkel there from about May through October.',
+        },
+        {
+          q: 'Can you snorkel in Waikīkī?',
+          a: 'Yes. The Waikīkī Marine Life Conservation District at the Diamond Head end of the beach has a shallow reef flat, a channel and the Natatorium wall, with lifeguards at the Waikīkī end.',
+        },
+        {
+          q: 'How close can you get to sea turtles in Hawaii?',
+          a: 'NOAA recommends staying at least 10 feet from green sea turtles and 50 feet from Hawaiian monk seals. Never touch, chase or feed them.',
+        },
+        {
+          q: 'How much is a private chef dinner on Oahu?',
+          a: 'Signature dinners are $195–$290 a guest with groceries included, minimum six. Service charge and GET are separate lines on the written quote.',
+        },
+      ],
+      related: [
+        { path: '/blog/oahu-family-vacation-guide', label: 'Oʻahu family vacation guide' },
+        { path: '/blog/hawaii-kai-restaurants-east-honolulu-guide', label: 'Hawaiʻi Kai restaurants guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/catering', label: 'Oahu catering' },
         { path: '/pricing', label: 'Oahu private chef cost' },
@@ -4756,6 +4879,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/haleakala-sunrise-guide', label: 'Haleakalā sunrise guide' },
         { path: '/blog/maui-brunch-guide', label: 'Maui brunch guide' },
         { path: '/blog/paia-restaurants-north-shore-maui-guide', label: 'Pāʻia restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
@@ -5820,6 +5944,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/haleakala-sunrise-guide', label: 'Haleakalā sunrise guide' },
         { path: '/blog/maui-whale-watching-season-guide', label: 'Maui whale watching season guide' },
         { path: '/blog/maui-in-december-guide', label: 'Maui in December guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
@@ -5942,6 +6067,126 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/maui-whale-watching-season-guide', label: 'Maui whale watching season guide' },
         { path: '/blog/wailea-restaurants-dining-guide', label: 'Wailea restaurants guide' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/', label: 'Private chef Maui' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'haleakala-sunrise-guide',
+      keyword: 'haleakala sunrise',
+      datePublished: '2026-12-04',
+      name: 'Haleakalā sunrise guide',
+      h1: 'Haleakalā sunrise — the reservation, the drive, the cold and the breakfast after.',
+      title: 'Haleakala Sunrise: Reservations, Timing & Tips | myCHEF',
+      description:
+        'Haleakalā sunrise planning: the $1 Recreation.gov reservation, 60-day and 2-day releases, the 3–7 a.m. window, the drive, summit cold and breakfast after.',
+      lede:
+        'Watching the sun come up over the crater at Haleakalā is one of the most memorable mornings on Maui, and one of the most misunderstood. You need a reservation, you leave in the middle of the night, the summit is above 10,000 feet and often below freezing before dawn, and there is nothing to eat or buy inside the park. This guide explains how the sunrise reservation works and when tickets are released, how long the drive takes, what to wear and bring, who should think twice, and how to plan the rest of the day so that everyone comes down the mountain to a proper breakfast and an easy dinner at the villa.',
+      photo: 'cellHaleakala',
+      body: [],
+      sections: [
+        {
+          heading: 'Do you need a reservation?',
+          paras: [
+            'Yes. The National Park Service requires a reservation for each vehicle entering the summit district of Haleakalā National Park between 3 a.m. and 7 a.m. The reservation costs $1, is booked on Recreation.gov, and is only valid for the day you reserve. Calling the park or turning up at the entrance will not get you one, and park staff cannot book for you.',
+            'The reservation is not your entrance fee. You still need a park pass, and a standard private vehicle pass is $30, valid for three days at both the summit and the Kīpahulu districts. The park does not accept cash, so bring a card or buy a digital pass in advance. Fee-free days do not include sunrise reservations or entry between 3 a.m. and 7 a.m.',
+          ],
+        },
+        {
+          heading: 'When tickets are released',
+          paras: [
+            'Sunrise reservations open up to 60 days in advance and are released at 7 a.m. Hawaiʻi time. A portion of the tickets for each day is held back and released two days, or 48 hours, ahead, which is the second chance for anyone whose dates came together late. One person may buy only one sunrise reservation in any three-day period.',
+            'The reservation holder must be in the car with a valid photo ID, the confirmation email and a park pass or a way to buy one. Reservations are not refunded or exchanged because of weather, so a cloudy morning is part of the gamble. If you miss out, a sunset visit or a morning after 7 a.m. does not need a sunrise reservation, and the park’s authorized commercial sunrise tours are another option.',
+          ],
+        },
+        {
+          heading: 'The drive up',
+          paras: [
+            'From the resort coasts in Wailea, Kīhei, Kāʻanapali or Kapalua, plan on around two hours to the summit, so most people set alarms between 2 and 3 a.m. From the entrance station to the summit alone takes about 30 minutes. The road up is steep and winding, with no streetlights and no guard rails, so drive slowly, use low gears on the way down and pull over to let faster cars pass.',
+            'Fill the tank before you climb, because there is no gas, food or clothing for sale anywhere in the park. Parking at the summit and visitor center is only in designated lots, and lots close when they are full. The park suggests the Leleiwi and Kalahaku overlooks for a quieter experience.',
+          ],
+        },
+        {
+          heading: 'What to wear and bring',
+          paras: [
+            'The park describes the weather just before dawn as regularly wet, windy and below freezing. Dress for winter, not for the beach: long trousers, closed shoes, a warm hat, gloves and a proper jacket, with blankets or sleeping bags from the rental for anyone who feels the cold. Children feel it fastest.',
+            'Bring water, a thermos of something hot and breakfast snacks for the car, and a flashlight with a red light if you have one. Keep headlights off once you are parked so you do not dazzle other visitors. Haleakalā is sacred to Native Hawaiians, and if you see cultural practices at the summit, give people space and do not interrupt.',
+          ],
+        },
+        {
+          heading: 'Sunset, or sunrise with children',
+          paras: [
+            'Sunset at the summit needs no sunrise reservation, only the entrance pass, and for many families it is the better choice. You drive up in daylight, see the crater and the cloud line on the way, and watch the sun go down instead of waiting in the dark at 4 a.m. It is just as cold once the sun drops, so pack the same winter layers, and allow for the long drive down the unlit road afterwards.',
+            'If you do take children to sunrise, let them sleep in the car on the way up, bring pillows and blankets, and keep a hot drink and a snack ready for when they wake. Small children rarely last long in the wind at the top, so a viewpoint close to the car is better than a long walk. Older children and teenagers often remember it as the best morning of the trip.',
+          ],
+        },
+        {
+          heading: 'Altitude, health and timing',
+          paras: [
+            'At more than 10,000 feet the air holds noticeably less oxygen. Walk slowly, drink water and come down if anyone develops a bad headache, dizziness or shortness of breath. People who are pregnant or have heart or breathing conditions should talk to a doctor before going. Scuba divers are generally advised not to drive to high altitude within 24 hours of a dive, so do not schedule a dive on the day before, and check with your dive operator; our [Maui snorkeling guide](/blog/maui-snorkeling-guide) covers easier water days.',
+            'Sunrise is earlier in summer and later in winter, so look up the time for your date and plan to be parked well before first light. Winter mornings, from about December through February, are the coldest, while the clear, dry days that make the view so dramatic can come in any month. Our [Maui in January guide](/blog/maui-in-january-guide) covers winter weather on the coasts.',
+          ],
+        },
+        {
+          heading: 'After sunrise: Upcountry and the rest of the day',
+          paras: [
+            'By 7:30 a.m. most groups are cold, hungry and wide awake. Coming down, the slopes of Haleakalā open up into Upcountry Maui: Kula with its farms and gardens, Pukalani and the paniolo town of Makawao. Our [Makawao restaurants guide](/blog/makawao-restaurants-upcountry-maui-guide) covers bakeries, cafes and breakfast spots on the way back down.',
+            'Do not plan anything demanding for the afternoon. Most people sleep after a sunrise morning, and a pool, a nap and an early night are the realistic plan. Some families split the day, with the early risers going up and everyone else meeting them for a late breakfast at the villa.',
+          ],
+        },
+        {
+          heading: 'A breakfast and dinner waiting at the villa',
+          paras: [
+            'The simplest way to end a sunrise morning is to walk back into a house where breakfast is already on the table. A vacation chef can cook a late breakfast for the returning group and dinner that evening, starting from $350 a person a day on Maui. For a single evening, a [personal chef Maui](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave.',
+            'If you are staying Upcountry, in Kula or Makawao, those addresses carry a published travel line from $75, and our [Kula dinners page](/haleakala) covers cooking at elevation, where evenings are cool. For a reunion or birthday with ten or more guests, [Maui catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour, on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Maui](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which meals you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which morning is your sunrise day and we will plan a late breakfast and a lighter dinner around it. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a reservation for Haleakala sunrise?',
+          a: 'Yes. Every vehicle entering the summit district between 3 a.m. and 7 a.m. needs a $1 reservation from Recreation.gov, in addition to the park entrance fee.',
+        },
+        {
+          q: 'When are Haleakala sunrise reservations released?',
+          a: 'Up to 60 days ahead at 7 a.m. Hawaiʻi time, with a portion released two days ahead. One person can book only one sunrise reservation per three-day period.',
+        },
+        {
+          q: 'How cold is Haleakala at sunrise?',
+          a: 'The park says conditions just before dawn are regularly wet, windy and below freezing. Bring winter layers, a hat, gloves and blankets.',
+        },
+        {
+          q: 'How long is the drive to Haleakala summit?',
+          a: 'Plan on about two hours from the resort coasts. From the park entrance to the summit alone takes about 30 minutes.',
+        },
+        {
+          q: 'Is there food at Haleakala National Park?',
+          a: 'No. There is no food, clothing or gas for sale in the park, so fill the tank and bring water and snacks.',
+        },
+        {
+          q: 'Can a private chef cook breakfast after a Haleakala sunrise?',
+          a: 'Yes. A vacation chef can have a late breakfast ready when you return and cook dinner the same day, from $350 a person a day on Maui.',
+        },
+      ],
+      related: [
+        { path: '/blog/makawao-restaurants-upcountry-maui-guide', label: 'Makawao restaurants guide' },
+        { path: '/blog/maui-in-january-guide', label: 'Maui in January guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
         { path: '/catering', label: 'Maui catering' },
         { path: '/pricing', label: 'Maui private chef cost' },
@@ -6279,6 +6524,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-snorkeling-guide', label: 'Kauaʻi snorkeling guide' },
         { path: '/blog/kauai-golf-trip-guide', label: 'Kauaʻi golf trip guide' },
         { path: '/blog/kauai-in-december-guide', label: 'Kauaʻi in December guide' },
         { path: '/blog/koloa-restaurants-south-shore-kauai-guide', label: 'Kōloa restaurants guide' },
@@ -8544,8 +8790,136 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-snorkeling-guide', label: 'Kauaʻi snorkeling guide' },
         { path: '/blog/kauai-in-december-guide', label: 'Kauaʻi in December guide' },
         { path: '/blog/kauai-whale-watching-guide', label: 'Kauaʻi whale watching guide' },
+        { path: '/private-chef', label: 'Personal chef Kauai' },
+        { path: '/catering', label: 'Kauai catering' },
+        { path: '/pricing', label: 'Kauai private chef cost' },
+        { path: '/', label: 'Private chef Kauai' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'kauai-snorkeling-guide',
+      keyword: 'kauai snorkeling',
+      datePublished: '2026-12-04',
+      name: 'Kauaʻi snorkeling guide',
+      h1: 'Kauai snorkeling — the best spots by shore, the winter switch and how to plan the day.',
+      title: 'Kauai Snorkeling: Best Spots by Shore & Season | myCHEF',
+      description:
+        'Kauai snorkeling by shore: Poʻipū, Lāwaʻi and Salt Pond, Lydgate’s pools, Tunnels and Kēʻē in summer, Hāʻena bookings, winter surf, seals and turtles.',
+      lede:
+        'Kauaʻi snorkeling is wilder than on the other islands. There are fewer resort lagoons and more open coastline, and the swell decides which reefs are safe on any given day. In winter the South Shore around Poʻipū does most of the work; in summer the North Shore reefs at Tunnels and Kēʻē become some of the best in Hawaiʻi. This guide explains how the shores differ through the year, the spots families use on each side, the Hāʻena State Park reservation, the rules on sunscreen, turtles and monk seals, and how to plan a snorkel day that ends with an easy dinner at the house. We do not sell tours and have no boat partners; we cook dinner.',
+      photo: 'howKauai',
+      body: [],
+      sections: [
+        {
+          heading: 'How the shores change through the year',
+          paras: [
+            'Kauaʻi is round, and every coast faces a different swell. From roughly November through March, big north and northwest swells reach the North Shore, and on large days the beaches from Hanalei to Hāʻena can be dangerous even for strong swimmers. During those months the South Shore around Poʻipū is usually calmer and sunnier, which is why winter visitors snorkel there. In summer the pattern reverses: the North Shore often turns glassy, and south swells can bring surf to Poʻipū.',
+            'Whatever the season, go in the morning, before the trade winds build, and choose a beach with a lifeguard when you can. The Hawaiʻi Beach Safety site lists Kauaʻi’s guarded beaches with current conditions, including Poʻipū, Salt Pond and Lydgate on the south and east, and Hanalei, Hāʻena and Kēʻē on the north.',
+          ],
+        },
+        {
+          heading: 'Poʻipū and the South Shore',
+          paras: [
+            'Poʻipū Beach Park is the easiest first snorkel on the island. Lifeguards are on duty daily, and a shallow, rock-sheltered area that families call Baby Beach suits small children. On calm mornings the reef on either side of the sandbar has reef fish and, often, green sea turtles. Monk seals regularly haul out on this stretch, so watch for roped-off areas and keep your distance.',
+            'West of the beach park, Lāwaʻi Beach is a small, rocky beach on Lāwaʻi Road where snorkelers swim straight off the sand, and Kōloa Landing, the old harbor, is a rocky entry used by snorkelers and shore divers. Neither is a place to learn; save them for calm days and confident swimmers. Our [Poʻipū restaurants guide](/blog/poipu-restaurants-dining-guide) covers breakfast and lunch nearby, and our [Poʻipū area page](/poipu) covers villa dinners on the South Shore.',
+          ],
+        },
+        {
+          heading: 'West and east: Salt Pond and Lydgate',
+          paras: [
+            'On the west side, Salt Pond Beach Park near Hanapēpē has a rocky reef that shelters part of the beach, which makes it a calm-water option for families on the drive to Waimea Canyon. Water clarity is best on still mornings.',
+            'On the east side in Wailua, Lydgate Beach Park has large rock-walled ponds built to break the surf, so children can float with a mask in protected water even on days when the open coast is rough. It sits between Līhuʻe and Kapaʻa, which makes it an easy stop on an arrival or departure day.',
+          ],
+        },
+        {
+          heading: 'The North Shore in summer: Tunnels, Kēʻē and ʻAnini',
+          paras: [
+            'From late spring into early fall, the North Shore reefs are the reason many snorkelers come to Kauaʻi. Tunnels, also called Makua, has a wide outer reef with ledges and channels. Kēʻē Beach, at the very end of the road, has a reef-protected lagoon that is calm on flat summer days. ʻAnini, between Kīlauea and Princeville, has a long fringing reef with shallow water inside it. Our [Hanalei area page](/hanalei) covers dinners on that side.',
+            'All of them change in winter. Currents through the reef channels can be strong even on days that look calm, so swim with a buddy, stay inside the reef unless you are experienced, and ask the lifeguard before going in. If waves are breaking on the reef, it is a day for watching from the sand.',
+          ],
+        },
+        {
+          heading: 'Hāʻena State Park reservations',
+          paras: [
+            'Kēʻē Beach lies inside Hāʻena State Park, and out-of-state visitors need an advance reservation through the Go Hāʻena system. Bookings open 30 days ahead at midnight Hawaiʻi time. Entry is $5 a person, children three and under are free, and parking or the shuttle is booked as part of the reservation.',
+            'After Hurricane Lowell, the park reopened on October 15, 2026, with day hikes to Hanakāpīʻai allowed, while the Kalalau Trail beyond the two-mile point and camping stayed closed. Check the state parks page before you go, because conditions on the North Shore can change after heavy rain. Our [Kauaʻi in January guide](/blog/kauai-in-january-guide) covers winter bookings and weather.',
+          ],
+        },
+        {
+          heading: 'Sunscreen, turtle and monk seal rules',
+          paras: [
+            'Hawaiʻi bans the sale of sunscreens containing oxybenzone and octinoxate, and mineral sunscreen with zinc oxide or titanium dioxide is the reef-friendly choice. Rash guards and hats do much of the work.',
+            'Never stand on coral or take shells, sand or rock. Give green sea turtles at least 10 feet, as NOAA recommends, and never touch, chase or feed them. Hawaiian monk seals rest on Kauaʻi beaches often, and NOAA asks people to stay at least 50 feet away and to give mothers with pups far more room. Volunteers sometimes rope off a resting seal; stay outside the rope.',
+          ],
+        },
+        {
+          heading: 'Gear, children and safety',
+          paras: [
+            'Bring or rent a mask that fits each person, and practice in shallow water before swimming out. Fins make currents easier to handle. Children and weaker swimmers do best with a flotation vest, an adult beside them and a guarded beach on the first day. Agree on an exit point before you go in, and turn back before you are tired.',
+            'Check the National Weather Service surf forecast and the lifeguard tower signs each morning. If the North Shore is rough, drive south; the sun is often out in Poʻipū when Hanalei is under cloud. Boat trips along the Nā Pali coast from the west side are another way to snorkel deeper water in calm conditions; choose one that suits the least confident swimmer in your group.',
+          ],
+        },
+        {
+          heading: 'A sample snorkel day',
+          paras: [
+            'Here is how a winter snorkel day from a Poʻipū rental might run. Check the surf forecast with breakfast, be at Poʻipū Beach Park by eight while the water is flat and the lot still has spaces, and swim the reef beside the sandbar with the youngest children at Baby Beach. Have an early lunch nearby, rest through the windy afternoon, and leave the evening free.',
+            'In summer from a Princeville or Hanalei house, flip it: an early swim at ʻAnini or, with a Hāʻena reservation, Kēʻē, and a late lunch in Hanalei before the afternoon clouds build. On either shore, one reef a day is plenty. Salt water, sun and wind tire people out more than they expect.',
+          ],
+        },
+        {
+          heading: 'Dinner after a day in the water',
+          paras: [
+            'A long morning at the reef ends with a group that is happy and tired, and Kauaʻi’s restaurants fill early. A [personal chef Kauai](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a reunion, a birthday or a group of ten or more, [Kauai catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. Tables, linens and rentals are not included unless you ask, and then they are quoted separately. For dinners anywhere on the island, see [private chef Kauai](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Kauaʻi are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two is $975–$1,425 per event. Princeville and Poʻipū add a published travel line of $50–$75, and the far North Shore is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Kauai private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which days are beach days and we will plan dinner around them. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Where is the best snorkeling on Kauai?',
+          a: 'In winter, the South Shore around Poʻipū. In calm summer conditions, Tunnels, Kēʻē and ʻAnini on the North Shore are among the best reefs in Hawaiʻi.',
+        },
+        {
+          q: 'Can you snorkel on Kauai in winter?',
+          a: 'Yes, mostly on the South Shore at lifeguarded beaches like Poʻipū Beach Park. North Shore reefs can be dangerous during winter swells.',
+        },
+        {
+          q: 'Where can kids snorkel on Kauai?',
+          a: 'Baby Beach at Poʻipū Beach Park, the rock-walled ponds at Lydgate Beach Park and the sheltered part of Salt Pond Beach Park are the usual calm-water choices.',
+        },
+        {
+          q: 'Do you need a reservation for Kēʻē Beach?',
+          a: 'Yes. Kēʻē is inside Hāʻena State Park, and out-of-state visitors book through Go Hāʻena, opening 30 days ahead. Entry is $5 a person.',
+        },
+        {
+          q: 'How close can you get to monk seals on Kauai?',
+          a: 'NOAA asks people to stay at least 50 feet from Hawaiian monk seals and at least 10 feet from green sea turtles, and much farther from mothers with pups.',
+        },
+        {
+          q: 'How much is a private chef dinner on Kauai?',
+          a: 'Signature dinners are $225–$375 a guest with groceries included, minimum six. Service charge and GET are separate lines on the written quote.',
+        },
+      ],
+      related: [
+        { path: '/blog/kauai-in-january-guide', label: 'Kauaʻi in January guide' },
+        { path: '/blog/poipu-restaurants-dining-guide', label: 'Poʻipū restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -10082,6 +10456,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/hawaii-volcanoes-national-park-guide', label: 'Hawaiʻi Volcanoes National Park guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/volcano', label: 'Private chef Volcano' },
         { path: '/catering', label: 'Big Island catering' },
@@ -11628,8 +12003,129 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/hawaii-volcanoes-national-park-guide', label: 'Hawaiʻi Volcanoes National Park guide' },
         { path: '/blog/big-island-family-vacation-guide', label: 'Big Island family vacation guide' },
         { path: '/blog/mauna-kea-stargazing-guide', label: 'Mauna Kea stargazing guide' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
+        { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'hawaii-volcanoes-national-park-guide',
+      keyword: 'hawaii volcanoes national park',
+      datePublished: '2026-12-04',
+      name: 'Hawaiʻi Volcanoes National Park guide',
+      h1: 'Hawaii Volcanoes National Park — how to plan the day, from Kona or Hilo.',
+      title: 'Hawaii Volcanoes National Park: Visit Guide | myCHEF',
+      description:
+        'Hawaii Volcanoes National Park planning: the $30 pass, drive times from Kona and Hilo, parking, summit weather, vog, Chain of Craters and dinner after.',
+      lede:
+        'Hawaiʻi Volcanoes National Park is the reason many people come to the Big Island, and it is a bigger day than most expect. The park sits at about 4,000 feet on the slopes of Kīlauea, a long drive from the resort coast, with weather that can be cold and wet at the summit and hot and windy at the sea. This guide explains the entrance pass, how long the drive takes from Kona, the Kohala Coast and Hilo, how parking works at the busy lots, what to see along Crater Rim Drive and Chain of Craters Road, how to stay safe around volcanic gas and closures, and how to plan the evening so a long volcano day ends with an easy dinner.',
+      photo: 'cellEastSide',
+      body: [],
+      sections: [
+        {
+          heading: 'The basics: hours, pass and status',
+          paras: [
+            'The park is open 24 hours a day, every day of the year, including holidays. A private vehicle pass is $30 and is valid for seven days, covering everyone in the car. The park is cashless: pay by card at the entrance or buy a digital pass on Recreation.gov ahead of time, and save it as a screenshot, because phone signal inside the park is limited. If you will also visit Haleakalā on Maui or Puʻuhonua o Hōnaunau, the Hawaiʻi Tri-Park Annual Pass is $55 and covers all three.',
+            'Kīlauea’s activity changes, sometimes from week to week, so check the volcano status from the USGS Hawaiian Volcano Observatory and the park’s alerts page the night before. The park is also in the middle of a two-year construction project to repair or remove damaged buildings and infrastructure at the summit, which brings closures and delays. Drones are prohibited throughout the park.',
+          ],
+        },
+        {
+          heading: 'How long the drive takes',
+          paras: [
+            'From Hilo, the park entrance is roughly 45 minutes up the highway, which is why many visitors with a strong interest in the volcano spend a night or two on the east side. From Kailua-Kona, plan on around two and a half to three hours each way via the southern route, and longer from the Kohala Coast resorts. That makes the volcano a very long day trip from the west side, but a doable one if you leave early and keep the day simple.',
+            'There are two ways round from the west side: the southern route on Highway 11 through Kaʻū, which passes the Kahuku Unit, or across the island on the Daniel K. Inouye Highway, also called Saddle Road, to Hilo and up from there. Some visitors go one way and come back the other to make a loop, but it adds time, so keep the loop for long days with an early start.',
+            'Just outside the entrance, the village of Volcano has lodges, rentals and a few places to eat in the rain forest. Our [Volcano restaurants guide](/blog/volcano-hawaii-restaurants-guide) covers breakfast, lunch and dinner there, and our [Big Island itinerary guide](/blog/big-island-itinerary-guide) shows how a volcano day fits into a 5, 7 or 10 day trip.',
+          ],
+        },
+        {
+          heading: 'Parking and crowds',
+          paras: [
+            'The park welcomes about two million people a year, and the National Park Service says parking lots can be full by 10 a.m. Peak months are December, January, June and July. Many lots are small: the lot for Nāhuku, the lava tube, has only 14 spaces, and the Kīlauea Iki Overlook lot is often used for both the Kīlauea Iki Trail and Nāhuku.',
+            'Arrive early, have a backup plan for each stop, and if a lot is full, move to the next stop and come back later. The park posts forecast busy times for each lot, which is worth a look the night before. Park only in marked stalls and the pull-outs along Chain of Craters Road.',
+          ],
+        },
+        {
+          heading: 'Crater Rim Drive and the summit',
+          paras: [
+            'Most first visits start on Crater Rim Drive around the summit caldera. Uēkahuna and Kīlauea Overlook look across the caldera, and the Kīlauea Iki Overlook looks down into a crater that erupted in 1959, with a trail across its floor for those who want a longer walk. Nāhuku is a short loop through a lava tube in the rain forest, and the Devastation Trail and Puʻupuaʻi area show a landscape buried by cinder.',
+            'The summit is rainy and chilly at any time of year, and the park says temperatures there can be 12 to 15 degrees cooler than at sea level. Bring a rain jacket and a warm layer, even if it is hot at your villa. Stop first for current maps, eruption and trail information from park staff, and check which buildings are open during the construction work.',
+          ],
+        },
+        {
+          heading: 'Chain of Craters Road to the sea',
+          paras: [
+            'Chain of Craters Road leaves Crater Rim Drive and winds down past old craters and lava flows to the coast, where the road ends at a lot by the sea. The drive is long and has no gas or food, so fill the tank and pack water and snacks before you go down. The park describes the coastal plain at the end of the road as often hot, dry and windy, with the possibility of passing showers, so the layer you wore at the summit will come off.',
+            'Allow at least half a day for the summit and the road together, and more if you plan to hike. If you are short on time, do the summit area well rather than rushing to the coast and back.',
+          ],
+        },
+        {
+          heading: 'Vog, gas and safety',
+          paras: [
+            'Volcanic gas, mostly sulfur dioxide, and the haze it forms, called vog, can be hazardous to people with asthma or other breathing or heart conditions, to young children and to pregnant visitors. The park publishes air quality readings from a monitoring station at the summit; check them before you go and during the day, and leave an area if you feel unwell.',
+            'Stay on marked trails and behind barriers. Cracks, steaming vents and crater edges can be unstable, and conditions change. Carry more water than you think you need, wear closed shoes, and keep children close at overlooks.',
+          ],
+        },
+        {
+          heading: 'The Kahuku Unit',
+          paras: [
+            'The park has a second, quieter section called the Kahuku Unit, on Highway 11 between mile markers 70 and 71, about 70.5 miles south of Hilo. It is open Thursday to Sunday from 8 a.m. to 4 p.m. and closed Monday to Wednesday. Its ranch roads and trails suit visitors driving the southern route between Kona and the summit who want a stop with fewer people.',
+          ],
+        },
+        {
+          heading: 'Dinner after a volcano day',
+          paras: [
+            'A volcano day from the west side means a dawn start and a long drive home in the dark. A [private chef Kona](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. We can plan a late lunch before you leave and a simple supper waiting when you get back. For dinners anywhere on the west side, start with [private chef Big Island](/).',
+            'If you are staying near the park or in Hilo, east-side dates are quoted case by case, and our [Volcano dinners page](/volcano) and [Hilo dinners page](/hilo) explain how those days work. For a family reunion or a group of ten or more, [Big Island catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line.',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Hawaiʻi Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825 per event, and a vacation chef across several days starts from $300 a person a day. Addresses outside the Kona–Kohala corridor carry a published travel line from $75, and the east side is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day is your volcano day and we will plan the timing around it. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How much does it cost to enter Hawaii Volcanoes National Park?',
+          a: 'A private vehicle pass is $30 and is valid for seven days. The park is cashless, so pay by card or buy a digital pass in advance.',
+        },
+        {
+          q: 'Is Hawaii Volcanoes National Park open 24 hours?',
+          a: 'Yes. The park is open 24 hours a day, every day, including holidays. Check current alerts and closures before you go.',
+        },
+        {
+          q: 'How far is Volcanoes National Park from Kona?',
+          a: 'Plan on around two and a half to three hours each way from Kailua-Kona. From Hilo it is roughly 45 minutes.',
+        },
+        {
+          q: 'When should you arrive to find parking?',
+          a: 'Early. The park says lots can be full by 10 a.m., especially in December, January, June and July.',
+        },
+        {
+          q: 'What should you wear to Volcanoes National Park?',
+          a: 'Layers and a rain jacket. The summit at about 4,000 feet can be 12 to 15 degrees cooler than sea level, while the coast at the end of Chain of Craters Road is often hot and windy.',
+        },
+        {
+          q: 'How much is a private chef dinner on the Big Island?',
+          a: 'Signature dinners are $210–$325 a guest with groceries included, minimum six. Service charge and GET are separate lines on the written quote.',
+        },
+      ],
+      related: [
+        { path: '/blog/volcano-hawaii-restaurants-guide', label: 'Volcano restaurants guide' },
+        { path: '/blog/big-island-itinerary-guide', label: 'Big Island itinerary guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },
         { path: '/pricing', label: 'Big Island private chef cost' },
