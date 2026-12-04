@@ -63,9 +63,9 @@ export const islandLocations: Record<IslandId, IslandLocationsPage> = {
   },
   maui: {
     h1: 'Where we cook on Maui — South Shore, West Maui and the towns between.',
-    title: 'Maui towns we cook in — Wailea to Kapalua | myCHEF',
+    title: 'Maui towns our chefs cook in — Wailea to Kapalua | myCHEF',
     description:
-      'Maui towns: Wailea, Makena, Kīhei, Kāʻanapali, Lahaina, and Kapalua. Saturday West Maui traffic is planned in. Travel prints on the quote.',
+      'Every Maui town our private chefs cook in: Wailea, Makena, Kīhei, Kāʻanapali, Lahaina, Kapalua and Nāpili. Upcountry is a published surcharge on the quote.',
     lede:
       'South Shore and West Maui are both on this list. Lahaina is a town here, not a mystery fee. Saturday traffic changes the arrival, and that arrival is written before the shop.',
     kicker: 'Maui · Locations',
