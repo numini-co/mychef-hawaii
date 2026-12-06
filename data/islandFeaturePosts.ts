@@ -1963,6 +1963,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/oahu-hiking-guide', label: 'Oʻahu hiking guide' },
         { path: '/blog/honolulu-restaurants-neighborhood-guide', label: 'Honolulu restaurants guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/kahala', label: 'Private chef Kahala' },
@@ -2990,8 +2991,129 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/oahu-hiking-guide', label: 'Oʻahu hiking guide' },
         { path: '/blog/oahu-family-vacation-guide', label: 'Oʻahu family vacation guide' },
         { path: '/blog/hawaii-kai-restaurants-east-honolulu-guide', label: 'Hawaiʻi Kai restaurants guide' },
+        { path: '/private-chef', label: 'Private chef Honolulu' },
+        { path: '/catering', label: 'Oahu catering' },
+        { path: '/pricing', label: 'Oahu private chef cost' },
+        { path: '/', label: 'Private chef Oahu' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'oahu-hiking-guide',
+      keyword: 'oahu hiking',
+      datePublished: '2026-12-07',
+      name: 'Oʻahu hiking guide',
+      h1: 'Oahu hiking — the best hikes by side of the island, the rules and how to plan the day.',
+      title: 'Oahu Hiking: Best Hikes, Rules & Planning | myCHEF',
+      description:
+        'Oahu hiking made simple: Diamond Head reservations, Makapuʻu Lighthouse, Mānoa Falls, Kaʻena Point, mud and closures, and an easy dinner after the trail.',
+      lede:
+        'Oʻahu hiking packs a lot into a small island. Within an hour of Waikīkī you can climb a 300,000-year-old crater, walk a paved lighthouse road above whale water, follow a muddy rainforest valley to a waterfall or cross a dry, wild coast to the island’s far western tip. The hard part is not finding a trail but choosing the right one for the weather, your group and the day’s rules. This guide covers how the two sides of the island differ, the classic hikes and what each one asks of you, which trails need reservations, the closures and safety rules that catch visitors out, and how to plan a hiking day that ends with dinner already handled at the house. We do not sell tours or guide hikes; we cook dinner.',
+      photo: 'cellDiamondHead',
+      body: [],
+      sections: [
+        {
+          heading: 'How the two sides of Oʻahu hike',
+          paras: [
+            'Two mountain ranges shape Oʻahu. The Koʻolau Range runs along the windward, eastern side and catches the trade-wind rain, so its valleys and ridges are green, wet and often muddy. The older Waiʻanae Range in the west sits in the rain shadow, and the leeward coast from Ko Olina to Kaʻena is dry, hot and sunny for most of the year. Honolulu sits between the two, which is why a valley hike behind the city can be in drizzle while Diamond Head, a few miles away, is baking in sun.',
+            'That split is the most useful planning rule on the island. After a run of rain, pick a dry leeward or coastal walk and save the ridges and valleys for a clear spell. In heat, go early: most popular trails are busiest and hottest from late morning, and trade winds rarely cool an exposed crater or lava coast as much as you expect. Whatever you choose, check the trail’s status on the morning you go, because the state closes trails after storms, for repairs and for rockfall, often at short notice.',
+          ],
+        },
+        {
+          heading: 'Diamond Head (Lēʻahi)',
+          paras: [
+            'Diamond Head State Monument is Oʻahu’s best-known hike and the easiest to fit into a Waikīkī stay. The trail to the summit was built in 1908 as part of the island’s coastal defence system. The state describes it as 0.8 mile from trailhead to summit, steep and strenuous, gaining 560 feet from the crater floor. A concrete walkway gives way to natural tuff with switchbacks, then steep stairs and a lit 225-foot tunnel bring you up into the old Fire Control Station, with bunkers, a 1917 lighthouse below and a view from Koko Head to Waiʻanae. In winter you may spot humpback whales offshore.',
+            'Non-residents need an entry and parking reservation, booked in advance through the state parks reservation system. Entry is $5 a person for non-residents, children three and under are free, and parking is $10 a vehicle, card only. The park is open 6 a.m. to 6 p.m. daily, the last reservation slot is 4 p.m. with last entry at 4:30 p.m., and it is closed on Christmas Day and New Year’s Day. The state suggests allowing 1.5 to 2 hours, wearing good shoes, a hat and sunscreen and carrying water. The trail is not wheelchair accessible, and the last stretch is all stairs. An early slot is cooler and less crowded, and it leaves the rest of the day free.',
+          ],
+        },
+        {
+          heading: 'Makapuʻu Point Lighthouse Trail',
+          paras: [
+            'On the island’s south-eastern tip, inside Kaiwi State Scenic Shoreline, the Makapuʻu Point Lighthouse Trail is the best easy hike for mixed groups. It follows a paved former access road for about a mile each way, climbing to around 500 feet, with sweeping views of the south-east coast and the lighthouse below. There is no entrance fee. It is hot, dry and windy, with no drinking water or restrooms, so bring more water than feels necessary.',
+            'From November through May, and especially January through March, the lookouts are one of the best places on the island to spot humpback whales from land. The state is clear about one thing: the Makapuʻu tide pools below the trail are a closed area with unpredictable wave surges that have swept people out to sea. Enjoy them from above. The trail pairs well with a morning at Hanauma Bay or a drive along the coast to Waimānalo.',
+          ],
+        },
+        {
+          heading: 'Mānoa Falls',
+          paras: [
+            'Behind Honolulu, at the top of Mānoa Valley, the Mānoa Falls Trail is the classic short rainforest walk: about 1.6 miles round trip under bamboo and tall trees to a tall, thin waterfall. Expect mud, roots and slick rock even on dry days, because the valley is one of the wettest places near the city. Good shoes with grip matter more than fitness here.',
+            'The trail is run by the state’s Nā Ala Hele program, is open sunrise to sunset and has no hiking fee; parking at the trailhead is a private paid lot. It closes for maintenance and after storms, and in recent years it has had repair closures and tree-fall closures, so check Nā Ala Hele or the OuterSpatial app the morning you go. Do not climb above the trail or enter the pool, and do not start late in the afternoon: the valley gets dark early.',
+          ],
+        },
+        {
+          heading: 'Kaʻena Point',
+          paras: [
+            'At the island’s north-western tip, Kaʻena Point State Park leads to the Kaʻena Point Natural Area Reserve. The walk to the point is about 2.5 miles each way from either side, along a wild volcanic coast with sand dunes, a sea arch and nesting seabirds, and it is hot and dry with little shade. There is no drinking water on either side and no restrooms on the Mokulēʻia side.',
+            'Storm damage has affected access in 2026. In the state’s November 2026 update, the Keawaʻula side on the west coast had partly reopened, but the Keawaʻula Trail itself was still closed, so the north-shore Mokulēʻia side was the practical start. Check the park page before you drive. Hawaiian monk seals haul out here: keep 50 feet away on land and in the water, and stay 50 yards from spinner dolphins. Dogs and drones are not permitted.',
+          ],
+        },
+        {
+          heading: 'Ridges, closures and the hikes to skip',
+          paras: [
+            'Oʻahu’s Koʻolau ridge trails are beautiful and unforgiving. Narrow, eroded ridgelines turn to slick clay after rain, and the Honolulu Fire Department carries out hiking rescues across the island every year. If a trail is closed, it is closed for a reason, and closed or off-limits routes such as the Haʻikū Stairs are not an option however many photos you have seen. Trespassing on private or closed land also puts rescuers at risk.',
+            'A few simple rules cover most of the risk. Tell someone your route, start early, turn back when the weather turns, never cross a stream that is rising or brown, and stay on the marked trail. Carry more water than you think, a charged phone and a light layer for wind on the ridges. Leave no valuables in the car at trailheads, and park only in marked spaces.',
+          ],
+        },
+        {
+          heading: 'Planning a hiking day around the house',
+          paras: [
+            'Most groups enjoy one real hike a day at most. A good shape is an early start, a trail before the heat, lunch on the way back and an afternoon at the beach or pool. Families with younger children usually do best with Diamond Head or the Makapuʻu Lighthouse road; a fit group might add Kaʻena Point or a ridge on a dry morning. The windward side, around Kailua and Lanikai, makes an easy base for Makapuʻu and the coast, and Kahala and Diamond Head sit right below Lēʻahi.',
+            'By late afternoon, legs are tired and nobody wants to dress up, drive back into Waikīkī and wait for a table. That is the evening a dinner at the house makes the most sense.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the trail',
+          paras: [
+            'A [private chef Honolulu](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which morning is your hiking day and we will set the time and the menu around it, with plenty of water, something fresh and a proper main course. If you are staying at the foot of the crater, our [Diamond Head dinners](/diamond-head) page covers those homes, and on the windward side the [private chef Kailua](/kailua) page covers Kailua and Lanikai.',
+            'For a reunion, a birthday or a group of ten or more sharing a big house, [Oahu catering](/catering) adds servers and a sous-chef, with a family-style table, a grill on the lānai or a buffet. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. For dinners anywhere on the island, start with [private chef Oahu](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Oʻahu are published at $195–$290 a guest with groceries included, for a minimum party of six, and a simpler menu for eight or more runs $145–$195 a guest. Stay Chef days start from $1,250 for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $275 a person a day.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Oahu private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which days you plan to hike and we will plan an easy, generous dinner for those nights. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a reservation to hike Diamond Head?',
+          a: 'Yes, if you are not a Hawaiʻi resident. Book entry and parking in advance through the state parks reservation system. Entry is $5 a person and parking $10 a vehicle, card only.',
+        },
+        {
+          q: 'How long does the Diamond Head hike take?',
+          a: 'The state suggests 1.5 to 2 hours. The trail is 0.8 mile from trailhead to summit and gains 560 feet, with steep stairs near the top.',
+        },
+        {
+          q: 'What is the easiest hike on Oahu?',
+          a: 'The Makapuʻu Point Lighthouse Trail is the easiest of the classics: a paved road about a mile each way to around 500 feet. It is hot and dry, with no water or restrooms.',
+        },
+        {
+          q: 'Is Manoa Falls open?',
+          a: 'It is normally open sunrise to sunset with no hiking fee, but it closes for repairs and after storms. Check Nā Ala Hele or the OuterSpatial app the morning you go.',
+        },
+        {
+          q: 'Is it safe to hike on Oahu after rain?',
+          a: 'Ridge and valley trails become slick and streams can rise fast. After heavy rain choose a dry coastal walk, and never cross a rising or brown stream.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a hiking day on Oahu?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners are $195–$290 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
+        { path: '/blog/kahala-diamond-head-restaurants-guide', label: 'Kahala and Diamond Head restaurants guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/catering', label: 'Oahu catering' },
         { path: '/pricing', label: 'Oahu private chef cost' },
@@ -4521,6 +4643,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/road-to-hana-guide', label: 'Road to Hāna guide' },
         { path: '/blog/makawao-restaurants-upcountry-maui-guide', label: 'Makawao restaurants guide' },
         { path: '/blog/kahului-restaurants-central-maui-guide', label: 'Kahului restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
@@ -6185,8 +6308,129 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/road-to-hana-guide', label: 'Road to Hāna guide' },
         { path: '/blog/makawao-restaurants-upcountry-maui-guide', label: 'Makawao restaurants guide' },
         { path: '/blog/maui-in-january-guide', label: 'Maui in January guide' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/', label: 'Private chef Maui' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'road-to-hana-guide',
+      keyword: 'road to hana',
+      datePublished: '2026-12-07',
+      name: 'Road to Hāna guide',
+      h1: 'Road to Hana — how to plan the drive, the stops worth making and the evening after.',
+      title: 'Road to Hana: Planning, Stops & Etiquette | myCHEF',
+      description:
+        'Road to Hana planning: the 52 miles from Kahului, Waiʻānapanapa reservations, Kīpahulu and Pīpīwai, road etiquette, rain, timing and an easy dinner after.',
+      lede:
+        'The road to Hāna is Maui’s most famous day out and one of its most misunderstood. On the map it is a short drive along the north-east coast. In practice it is a long, slow, beautiful day of hairpin turns, one-lane bridges, rainforest, waterfalls and black-sand coast, shared with the people who live along it. This guide explains how long the drive really takes, which stops need reservations, what to know about Kīpahulu and the Pools of ʻOheʻo, the road etiquette that keeps everyone safe, how rain changes the day, and how to plan the evening so the drive does not swallow your dinner. We do not sell tours or drive the road for you; we cook dinner when you get back.',
+      photo: 'dinPaia',
+      body: [],
+      sections: [
+        {
+          heading: 'How long the drive really takes',
+          paras: [
+            'The Hawaiʻi Tourism Authority puts Hāna about 52 miles from Kahului, and says the drive alone can take two to four hours because of narrow one-lane bridges and hairpin turns. The Hāna Highway has around 620 curves and 59 bridges. Most visitors also drive out from South or West Maui, which adds time before the road even starts, and almost everyone stops along the way.',
+            'Put together, a road to Hāna day is a full day. Leaving early, turning around at a sensible hour and getting back before dark is the plan that works. The switchbacks and one-lane bridges are much harder in the dark, when the driver is tired. The Hawaiʻi Tourism Authority also encourages visitors to consider a permitted, professionally guided tour, which takes the driving off your hands.',
+          ],
+        },
+        {
+          heading: 'Before you leave',
+          paras: [
+            'Fill the tank before you leave the Kahului and Pāʻia side, and bring water, snacks, a rain jacket, sturdy shoes and a towel. Download offline maps, because phone signal comes and goes in the valleys. Pack motion-sickness tablets if anyone in the car needs them: the curves are relentless for the first hours.',
+            'Book any reservation-only stops before the day, not on the road. Waiʻānapanapa State Park needs an advance reservation for out-of-state visitors, and the park entry for Kīpahulu is paid by card at the gate. Leave nothing valuable visible in the car at any stop.',
+          ],
+        },
+        {
+          heading: 'Stops worth making',
+          paras: [
+            'Pāʻia is the last real town on the way out and a good place for coffee and supplies. After that, the most rewarding stops are the short ones: roadside waterfall pools, bamboo and rainforest walks, lookouts over taro patches and the coast, and fruit stands run by families who live along the road. Stop only where there is a legal pull-off or a marked lot, and keep the stops few and good rather than trying to see everything. The road to Hāna stops people remember most are usually the ones where they had time to get out and walk.',
+            'Waiʻānapanapa State Park, near the Hāna end of the road, is the stop most people plan the day around. Its name means glistening waters, and it is known for Pailoa, the small black-sand beach, along with sea stacks, blowholes, a natural stone arch, native hala forest, a seabird colony and a section of the ancient coastal trail, Ke Ala Loa O Maui, that leads towards Hāna. The ocean here can be rough; swim only on calm days and stay well back from the edge in surf.',
+          ],
+        },
+        {
+          heading: 'Waiʻānapanapa reservations and fees',
+          paras: [
+            'Out-of-state visitors need an advance reservation to enter Waiʻānapanapa, booked through the state parks reservation system, and parking reservations are sold in time slots to spread visitors across the day. Entry is $5 a person for non-residents, children three and under are free, and parking is $10 a vehicle. The park is open daily from 7 a.m. to 6 p.m.',
+            'Choose your time slot around the rest of the day. A late-morning slot gives you time for a few stops on the way, and it leaves room for the drive back while there is still light.',
+          ],
+        },
+        {
+          heading: 'Kīpahulu, Pīpīwai and the Pools of ʻOheʻo',
+          paras: [
+            'The Kīpahulu District of Haleakalā National Park lies about 12 miles past the town of Hāna, according to the National Park Service. It is the coastal end of the same national park as the summit, and the entrance fee is paid by credit card. From the visitor centre, the Pīpīwai Trail climbs past Makahiku Falls and through a bamboo forest towards the 400-foot Waimoku Falls. Allow most of a morning or afternoon for it.',
+            'The Pools of ʻOheʻo are not open for entry because of safety concerns, and the park asks visitors to view them from the Kūloa Point Trail. Flash floods and sudden rockfalls can happen at any time, and the park advises against entering or wading in the streams. There is no food or gas for sale, it is often hot, humid and rainy, and emergency medical help is at least an hour away. Kīpahulu adds real time to an already long day, so decide in advance whether it is part of your plan or a reason to turn around at Hāna.',
+          ],
+        },
+        {
+          heading: 'Road etiquette',
+          paras: [
+            'The road to Hāna is a working road for the communities along it. Pull over in a safe spot to let faster local traffic pass, and do not stop in the road for photos. At one-lane bridges, yield to oncoming cars that are already crossing, and let a few cars go before you take your turn. Park only in marked spaces, never on the shoulder of a blind curve, and respect private property and closed or no-trespassing signs at waterfalls and trails.',
+            'Many of the pools and streams that appear in social posts are on private land or are dangerous after rain. If a spot is closed, skip it. Pack out everything you bring, and keep voices and music low in the small settlements.',
+          ],
+        },
+        {
+          heading: 'Rain, flash floods and timing',
+          paras: [
+            'East Maui is one of the wettest parts of the island, which is why it is so green. Showers can be heavy and sudden, and streams can rise in minutes even when the sky above you looks fine. Never cross a flooded stream or swim below a waterfall during or after heavy rain. If the forecast is for a big rain day, move the drive to another day of the trip.',
+            'Mornings are usually the best time on the road, before traffic builds. Plan your turnaround time before you leave, tell someone in the group to watch the clock and stick to it. A day that ends in daylight is a better day than one that ends with an hour of switchbacks in the dark.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting at the villa',
+          paras: [
+            'After eight or more hours in the car and on trails, the last thing most groups want is to change, drive to a restaurant and wait for a table. A [personal chef Maui](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your Hāna day and we will set a later, relaxed dinner time and a menu that suits tired drivers and hungry children.',
+            'If you are staying on the North Shore, closer to the start of the road, our [private chef in Pāʻia and Haiku](/paia) page covers those homes. For a reunion or birthday with ten or more guests, [Maui catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour, on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Maui](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $350 a person a day.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day you plan to drive to Hāna and we will plan dinner around your return. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How long is the Road to Hana?',
+          a: 'Hāna is about 52 miles from Kahului. The Hawaiʻi Tourism Authority says the drive alone takes two to four hours, and with stops and the drive from your hotel it is a full day.',
+        },
+        {
+          q: 'Do you need a reservation for Waianapanapa State Park?',
+          a: 'Yes, for out-of-state visitors. Book entry and a parking time slot in advance. Entry is $5 a person and parking $10 a vehicle, and the park is open 7 a.m. to 6 p.m.',
+        },
+        {
+          q: 'Can you swim in the Pools of Oheo?',
+          a: 'No. The pools are not open for entry because of safety concerns. You can view them from the Kūloa Point Trail in the Kīpahulu District.',
+        },
+        {
+          q: 'How far is Kipahulu from Hana?',
+          a: 'About 12 miles past the town of Hāna, according to the National Park Service. There is no food or gas for sale in that part of the park.',
+        },
+        {
+          q: 'What time should you start the Road to Hana?',
+          a: 'Start early, set a turnaround time before you leave and aim to be off the switchbacks before dark. Mornings usually have lighter traffic.',
+        },
+        {
+          q: 'Can a private chef cook dinner after the Road to Hana?',
+          a: 'Yes. We plan the menu before the trip and cook at your villa that evening, at a time that fits your return. Signature dinners on Maui are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/paia-restaurants-north-shore-maui-guide', label: 'Pāʻia restaurants guide' },
+        { path: '/blog/haleakala-sunrise-guide', label: 'Haleakalā sunrise guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
         { path: '/catering', label: 'Maui catering' },
         { path: '/pricing', label: 'Maui private chef cost' },
@@ -6292,6 +6536,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-hiking-guide', label: 'Kauaʻi hiking guide' },
         { path: '/', label: 'Private chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -8918,8 +9163,128 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-hiking-guide', label: 'Kauaʻi hiking guide' },
         { path: '/blog/kauai-in-january-guide', label: 'Kauaʻi in January guide' },
         { path: '/blog/poipu-restaurants-dining-guide', label: 'Poʻipū restaurants guide' },
+        { path: '/private-chef', label: 'Personal chef Kauai' },
+        { path: '/catering', label: 'Kauai catering' },
+        { path: '/pricing', label: 'Kauai private chef cost' },
+        { path: '/', label: 'Private chef Kauai' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'kauai-hiking-guide',
+      keyword: 'kauai hiking',
+      datePublished: '2026-12-07',
+      name: 'Kauaʻi hiking guide',
+      h1: 'Kauai hiking — the best trails by region, the permits and how to plan the day.',
+      title: 'Kauai Hiking: Best Trails, Permits & Planning | myCHEF',
+      description:
+        'Kauai hiking by region: Kalalau Trail and Hāʻena bookings, Waimea Canyon and Kōkeʻe trails, fees, mud, flash floods and an easy dinner after the hike.',
+      lede:
+        'Kauaʻi hiking is the reason many people choose the Garden Isle. The oldest of the main islands has had the longest time to erode into knife-edge cliffs, deep red canyons and rainforest valleys, and the best trails reach places no road does. It also has some of the strictest access rules and the most changeable trail conditions in Hawaiʻi. This guide explains how the regions differ, how the Kalalau Trail and Hāʻena reservations work, what Waimea Canyon and Kōkeʻe offer and what they cost, the closures and construction to check for, the safety rules that matter most on Kauaʻi, and how to plan a hiking day that ends with dinner already handled at the house. We do not guide hikes or sell tours; we cook dinner.',
+      photo: 'cellKauaiWaimea',
+      body: [],
+      sections: [
+        {
+          heading: 'How Kauaʻi’s regions hike',
+          paras: [
+            'Kauaʻi is round, and the trails group neatly by region. The North Shore, past Hanalei to Hāʻena, holds the start of the Nāpali Coast and the famous Kalalau Trail. The West Side climbs from Waimea town up Waimea Canyon Drive to Waimea Canyon and Kōkeʻe State Parks, with rim trails and forest trails up to about 4,000 feet. The East Side around Kapaʻa and Līhuʻe has shorter ridge and forest walks, and the South Shore near Poʻipū has easy coastal walking.',
+            'Weather follows the same map. The North Shore and the mountain interior are wet, especially from late autumn through early spring, and trails there turn to red clay mud quickly. The West Side and the South Shore are drier and sunnier. A good rule is to save the north for a run of dry days and to keep the canyon or a coastal walk as your rainy-week option.',
+          ],
+        },
+        {
+          heading: 'The Kalalau Trail and Hanakāpīʻai',
+          paras: [
+            'The Kalalau Trail runs about 11 miles along the Nāpali Coast from its trailhead in Hāʻena State Park, at the end of the road on the North Shore. Most visitors do not hike the whole trail. The popular day hike follows the first section to Hanakāpīʻai Valley, and the full trip to Hanakāpīʻai Falls is about eight miles round trip, with steep, rocky and often muddy footing and stream crossings.',
+            'To hike past Hanakāpīʻai Valley you need a camping permit for Nāpali Coast State Wilderness Park, and those permits are limited. The day hike only needs entry to Hāʻena State Park. The stream at Hanakāpīʻai can rise quickly after rain upstream, even under blue sky, and the beach there is not a swimming beach. If the water is high, muddy or fast, do not cross; wait or turn back.',
+          ],
+        },
+        {
+          heading: 'Hāʻena State Park reservations',
+          paras: [
+            'Out-of-state visitors need advance reservations to enter Hāʻena State Park, which is home to Kēʻē Beach and the Kalalau trailhead. Entry is $5 a person, children three and under are free, and parking is $10 a vehicle; since 2021, non-residents need both entry and parking reservations, or a shuttle reservation instead of parking. Reservations open 30 days ahead, and parking is sold in time slots, so a long hike may need more than one slot.',
+            'Park hours are 7 a.m. to 6:45 p.m. in winter and 7 a.m. to 7:45 p.m. from April 1. Book as soon as your dates are firm, because the daily limits fill, and bring the voucher on your phone or printed, because phone signal at the end of the road is weak.',
+          ],
+        },
+        {
+          heading: 'Waimea Canyon and Kōkeʻe',
+          paras: [
+            'On the West Side, Waimea Canyon State Park and Kōkeʻe State Park sit one after the other along the same road. Waimea Canyon offers lookouts into the deep, coloured gorge and shorter trails such as the Iliau Nature Loop, along with the steep Kukui Trail into the canyon. Higher up, Kōkeʻe looks out over the amphitheatre-headed Kalalau Valley from about 4,000 feet and has a network of trails, including Awaʻawapuhi, Nuʻalolo, Pihea and the Alakaʻi Swamp Trail, through native rainforest and along cliff rims.',
+            'Both parks are open during daylight hours. Non-residents pay $5 a person and $10 a vehicle for parking, and a parking voucher is valid in the lots of both parks, so you pay once for the day. Several Kōkeʻe trails are long, steep and exposed at the cliff end, and the climb back out is the hard half. Start early, because cloud often fills the valleys by late morning and hides the view you came for.',
+          ],
+        },
+        {
+          heading: 'Construction and closures to check',
+          paras: [
+            'The state has been running safety improvements and roadwork in both parks. In July 2025 it closed the Waimea Canyon Lookout for construction until further notice and warned of delays and limited parking along Waimea Canyon Drive and Kōkeʻe Road, with work around the Kalalau Lookout too. The Puʻu o Kila lookout reopened in January 2026. Check the Kōkeʻe and Waimea Canyon park pages for the current state of lookouts and roads the day before you drive up.',
+            'Hawaiʻi’s native ʻōhiʻa trees are threatened by Rapid ʻŌhiʻa Death, a fungal disease. Clean the soil from your shoes and gear before and after forest hikes, do not move ʻōhiʻa wood or flowers, and stay on the trail.',
+          ],
+        },
+        {
+          heading: 'Easier walks on the East and South shores',
+          paras: [
+            'Not every day needs a cliff. On the East Side, there are shorter forest and ridge walks above Kapaʻa and Wailua, which are good for a morning before the beach. On the South Shore, coastal walking east of Poʻipū follows wild shoreline and lithified dunes, with whales offshore in winter and almost no climbing. These are the right choice for families with small children, for a recovery day after a big hike, or when the north and the mountains are under cloud.',
+          ],
+        },
+        {
+          heading: 'Safety rules that matter on Kauaʻi',
+          paras: [
+            'Flash floods are the biggest danger on Kauaʻi trails. Streams can rise in minutes from rain falling far upstream, so never cross a stream that is rising, brown or loud, and never camp or rest in a streambed. Mud is the second: red clay on steep trails is slippery even when dry on top, so wear real shoes with grip and consider trekking poles. Cliff edges on the Nāpali and Kōkeʻe trails crumble; stay well back.',
+            'Tell someone your route, carry more water than you expect to need, start early enough to finish in daylight and turn around when the weather changes. Phone signal is patchy on the North Shore and in Kōkeʻe. Leave no valuables in the car at trailheads.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the trail',
+          paras: [
+            'A big Kauaʻi hike makes for a long day. North Shore trailheads are a drive from the South Shore and Kapaʻa, and Kōkeʻe is a long climb up the canyon road. By the time you are back, showered and on the lānai, a restaurant reservation can feel like one task too many. A [personal chef Kauai](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your hiking day and we will set dinner around your return.',
+            'If you are staying near the North Shore trailheads, our [Hanalei area page](/hanalei) covers those homes, and for a West Side base near the canyon road see [private chef Waimea](/waimea). For a reunion, a birthday or a group of ten or more, [Kauai catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Kauai](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Kauaʻi are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two is $975–$1,425 per event. Princeville and Poʻipū add a published travel line of $50–$75, and the far North Shore is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Kauai private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which days you plan to hike and we will plan an easy, generous dinner for those nights. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a permit to hike the Kalalau Trail?',
+          a: 'For the day hike to Hanakāpīʻai you need a Hāʻena State Park entry reservation. To go past Hanakāpīʻai Valley you need a Nāpali Coast State Wilderness Park camping permit.',
+        },
+        {
+          q: 'How much does it cost to enter Haena State Park?',
+          a: 'Non-residents pay $5 a person for entry and $10 a vehicle for parking, booked in advance. Reservations open 30 days ahead.',
+        },
+        {
+          q: 'How long is the hike to Hanakapiai Falls?',
+          a: 'About eight miles round trip from the Hāʻena trailhead, with steep, rocky and muddy sections and stream crossings. Allow most of the day.',
+        },
+        {
+          q: 'Is there a fee for Waimea Canyon?',
+          a: 'Yes. Non-residents pay $5 a person and $10 a vehicle for parking. The parking voucher also works in the Kōkeʻe State Park lots.',
+        },
+        {
+          q: 'What are the best hikes in Kauai for families?',
+          a: 'Shorter West Side walks such as the Iliau Nature Loop, coastal walking east of Poʻipū and short East Side forest walks suit families better than the Kalalau Trail.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a hike on Kauai?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Kauaʻi are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/kauai-snorkeling-guide', label: 'Kauaʻi snorkeling guide' },
+        { path: '/blog/north-shore-kauai-dining-guide', label: 'North Shore Kauaʻi dining guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -11625,6 +11990,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/big-island-beaches-guide', label: 'Big Island beaches guide' },
         { path: '/blog/waikoloa-restaurants-dining-guide', label: 'Waikoloa restaurants guide' },
         { path: '/blog/mauna-lani-restaurants-dining-guide', label: 'Mauna Lani restaurants guide' },
         { path: '/blog/hawi-restaurants-north-kohala-guide', label: 'Hāwī restaurants guide' },
@@ -11881,6 +12247,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/big-island-beaches-guide', label: 'Big Island beaches guide' },
         { path: '/blog/kona-manta-ray-night-snorkel-guide', label: 'Kona manta ray night snorkel guide' },
         { path: '/blog/big-island-whale-watching-guide', label: 'Big Island whale watching guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
@@ -12126,6 +12493,126 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/volcano-hawaii-restaurants-guide', label: 'Volcano restaurants guide' },
         { path: '/blog/big-island-itinerary-guide', label: 'Big Island itinerary guide' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
+        { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'big-island-beaches-guide',
+      keyword: 'big island beaches',
+      datePublished: '2026-12-07',
+      name: 'Big Island beaches guide',
+      h1: 'Big Island beaches — the best beaches by coast, the fees and how to plan a beach day.',
+      title: 'Big Island Beaches: Best Beaches by Coast | myCHEF',
+      description:
+        'Big Island beaches by coast: Hāpuna and Kua Bay fees and hours, white, black and green sand, lifeguards, shore break, turtles and an easy dinner after.',
+      lede:
+        'Big Island beaches surprise first-time visitors. This is the youngest island, and much of its coast is still raw lava, so sandy beaches are fewer and more precious than on Maui or Oʻahu, and they come in white, black and even green. The best of them sit on the sunny Kohala and Kona coasts, a short drive from most rentals, while the east and south have wilder black-sand shores. This guide explains how the coasts differ, the state beach parks that now charge visitors and their hours, which beaches have lifeguards, the shore-break and rip-current rules that matter here, turtle etiquette, and how to plan a beach day that ends with dinner already handled at the house. We do not sell tours or rent gear; we cook dinner.',
+      photo: 'dinPuako',
+      body: [],
+      sections: [
+        {
+          heading: 'How the coasts differ',
+          paras: [
+            'Most visitors stay on the west side, along the Kona and Kohala coasts, and that is where the island’s classic white-sand beaches are. The Kohala Coast, from Waikoloa north past Mauna Lani and Hāpuna, is dry and sunny almost every day, with long sandy bays between black lava fields. The Kona coast, from the airport south through Kailua-Kona and Keauhou, is more rocky, with smaller pocket beaches and some of the best snorkel coves on the island.',
+            'The east side around Hilo is green and rainy, with rocky shores, tide pools and black sand rather than long swimming beaches. The south, in Kaʻū, is remote and windy, and it is where you find the black-sand and green-sand beaches people travel specially to see. For a swimming beach day, stay west; for scenery, a drive south or east is worth it.',
+          ],
+        },
+        {
+          heading: 'Hāpuna Beach',
+          paras: [
+            'Hāpuna Beach State Recreation Area, on the Kohala Coast, is the island’s best-known white-sand beach and one of the easiest for families. It is a landscaped beach park with picnic areas, restrooms, showers and lifeguard services, with swimming in calm seas and bodysurfing when there is shore break. A section of the Ala Kahakai coastal trail runs through the park.',
+            'Out-of-state visitors pay an entry fee of $5 a person and $10 a vehicle for parking, by credit card only; children three and under are free. The park is open daily from 7 a.m. to 7:30 p.m., and the gates close at 8 p.m. The state warns of dangerous rip currents and pounding shore break during high surf, and says waves over three feet are for experts only. On those days, everyone else should stay out of the water and away from the shoreline. Go early for parking and calmer water, and bring shade: there is little natural cover on the sand.',
+          ],
+        },
+        {
+          heading: 'Kua Bay (Maniniʻōwali)',
+          paras: [
+            'North of the Kona airport, the Maniniʻōwali section of Kekaha Kai State Park, better known as Kua Bay, is a small, bright white-sand bay with very clear water on calm days. Since January 2026, out-of-state visitors pay $5 a person and $10 a vehicle there too, by credit card; children three and under are free. The park is open from 8 a.m. to 6:30 p.m., and the gates close at 7 p.m.',
+            'There are no lifeguards at Kua Bay, and the same rip-current and shore-break warning applies: waves over three feet are for experts only. In the south of the same park, the Mahaiʻula section has a sandy beach and dunes, and the coastal Ala Kahakai trail links the two over about 4.5 miles of hot, dry lava with no drinking water. It is a beach to enjoy in the morning, when the water is calmest and the sand is still cool.',
+          ],
+        },
+        {
+          heading: 'Resort bays and Kona pocket beaches',
+          paras: [
+            'Between Waikoloa and Mauna Lani, the resort coast has several calm, sandy bays with public access, shade trees and restrooms, which make easy half days for young children and grandparents. Public shoreline access is protected in Hawaiʻi, but parking at resort beaches is often limited and can fill by mid-morning, so arrive early and use the marked public lots.',
+            'Around Kailua-Kona and Keauhou the beaches are smaller and rockier. Some sandy coves change with the season, losing much of their sand in big winter surf and getting it back in summer, so a beach that looked perfect in photos can be mostly rock in January. Our [Big Island snorkeling guide](/blog/big-island-snorkeling-guide) covers the Kona snorkel coves in detail.',
+          ],
+        },
+        {
+          heading: 'Black-sand and green-sand beaches',
+          paras: [
+            'The black-sand beaches of the east and south are made of lava that shattered as it met the ocean, and they are some of the most photographed places on the island. Green turtles often rest on them. Keep at least 10 feet from turtles on land and in the water, never touch or feed them, and keep at least 50 feet from Hawaiian monk seals. Black sand gets very hot in the afternoon sun; wear sandals.',
+            'Several of these beaches have strong currents, steep drop-offs and no lifeguards, so treat them as places to look, walk and photograph rather than to swim, unless conditions are clearly calm. The green-sand beach in Kaʻū is a long, exposed walk with no shade or facilities, and many visitors underestimate the heat. Taking sand from any beach is illegal in Hawaiʻi, so leave every grain where you found it.',
+          ],
+        },
+        {
+          heading: 'Lifeguards, surf and safety',
+          paras: [
+            'Choose a guarded beach when you can, especially with children. The Hawaiʻi Beach Safety site lists the island’s lifeguarded beaches with current surf and hazard warnings, and it is worth checking each morning. In winter, north and west swells can make Kohala and Kona beaches rough for days at a time, while summer is usually calmer on the west side.',
+            'Watch the water for a few minutes before you go in, look for channels of flat, dark water that can signal a rip current, and never turn your back on the ocean at the shoreline. If you are caught in a current, swim parallel to the beach rather than against it. Use reef-safe sunscreen, carry plenty of water and plan for real sun: the Kohala Coast is one of the driest and sunniest places in the state.',
+          ],
+        },
+        {
+          heading: 'Planning a beach day around the house',
+          paras: [
+            'The best Big Island beach days start early. Parking is easier, the water is calmer before the afternoon trade winds and the sand is cooler. A good shape is a beach morning, lunch and a rest at the house in the heat of the day, then sunset from the lānai. Most Kohala rentals are within a short drive of several beaches, so you can choose each morning based on the surf report rather than committing the night before.',
+            'A day in the sun leaves most groups happy and tired, with salt in their hair and little appetite for driving to a restaurant and waiting for a table. That is the evening a dinner at the house makes the most sense.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the beach',
+          paras: [
+            'A [private chef Kona](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which days are beach days and we will time dinner for after sunset, with light, fresh food and something good off the grill. If you are staying on the resort coast, our [Waikoloa](/waikoloa) and [Mauna Lani villa dinners](/mauna-lani) pages cover those homes.',
+            'For a reunion, a birthday or a group of ten or more, [Big Island catering](/catering) adds servers and a sous-chef, with a family-style table, a buffet or a grill on the lānai. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. For dinners anywhere on the island, see [private chef Big Island](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Hawaiʻi Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825 per event, and a vacation chef across several days starts from $300 a person a day. Addresses outside the Kona–Kohala corridor carry a published travel line from $75, and the east side is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which days you plan to spend at the beach and we will plan dinner around them. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'What is the best beach on the Big Island?',
+          a: 'For an easy swimming day, Hāpuna Beach on the Kohala Coast is the classic choice: long white sand, facilities and lifeguards. Kua Bay is smaller and very clear on calm days, with no lifeguards.',
+        },
+        {
+          q: 'How much does it cost to go to Hapuna Beach?',
+          a: 'Out-of-state visitors pay $5 a person and $10 a vehicle for parking, by credit card only. Hawaiʻi residents enter free with ID.',
+        },
+        {
+          q: 'Is there a fee for Kua Bay?',
+          a: 'Yes. Since January 2026, out-of-state visitors pay $5 a person and $10 a vehicle at the Maniniʻōwali (Kua Bay) section of Kekaha Kai State Park.',
+        },
+        {
+          q: 'Are Big Island beaches safe for swimming?',
+          a: 'Many are on calm days, but rip currents and shore break are common in high surf. The state says waves over three feet are for experts only, so check conditions and choose a guarded beach.',
+        },
+        {
+          q: 'Can you take sand from a black sand beach?',
+          a: 'No. Taking sand from beaches is illegal in Hawaiʻi. Leave it, along with any rocks and coral, where you found it.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a beach day on the Big Island?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners are $210–$325 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/big-island-snorkeling-guide', label: 'Big Island snorkeling guide' },
+        { path: '/blog/kohala-coast-restaurants-guide', label: 'Kohala Coast restaurants guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },
         { path: '/pricing', label: 'Big Island private chef cost' },
