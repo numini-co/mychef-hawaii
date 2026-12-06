@@ -29,7 +29,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogOahu',
     body: [
       'For the longer notes — Gold Coast counters, convention weeks, short-stay villas — read the journal.',
-      'New this month: [the Oʻahu snorkeling guide](/blog/oahu-snorkeling-guide) — Hanauma Bay reservations, the Waikīkī reef, Shark’s Cove and Three Tables in summer, winter surf, turtle and monk seal rules and a [private chef Honolulu](/private-chef) dinner after the reef. Recently: [the Oʻahu family vacation guide](/blog/oahu-family-vacation-guide), [the Oʻahu golf courses guide](/blog/oahu-golf-courses-guide) and [the Oʻahu whale watching guide](/blog/oahu-whale-watching-guide).',
+      'New this month: [the Oʻahu hiking guide](/blog/oahu-hiking-guide) — Diamond Head reservations, the Makapuʻu Lighthouse road, Mānoa Falls, Kaʻena Point, mud, closures and a [private chef Honolulu](/private-chef) dinner after the trail. Recently: [the Oʻahu snorkeling guide](/blog/oahu-snorkeling-guide), [the Oʻahu family vacation guide](/blog/oahu-family-vacation-guide) and [the Oʻahu golf courses guide](/blog/oahu-golf-courses-guide).',
     ],
   },
   maui: {
@@ -43,7 +43,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogMaui',
     body: [
       'Short posts from Wailea, Kīhei and West Maui kitchens: breakfast and lunch in the villa, cleanup, groceries at cost, and what goes on the written quote. The longer notes, including the Maui price guide, live in the journal.',
-      'New this month: [the Haleakalā sunrise guide](/blog/haleakala-sunrise-guide) — the $1 reservation and its release times, the drive up, summit cold, altitude and a [personal chef Maui](/private-chef) breakfast and dinner waiting at the villa. Recently: [the Maui snorkeling guide](/blog/maui-snorkeling-guide), [Maui in January](/blog/maui-in-january-guide) and [the Maui golf trip guide](/blog/maui-golf-trip-guide).',
+      'New this month: [the Road to Hāna guide](/blog/road-to-hana-guide) — how long the drive really takes, Waiʻānapanapa reservations, Kīpahulu and the Pīpīwai Trail, road etiquette, rain and a [personal chef Maui](/private-chef) dinner when you get back. Recently: [the Haleakalā sunrise guide](/blog/haleakala-sunrise-guide), [the Maui snorkeling guide](/blog/maui-snorkeling-guide) and [Maui in January](/blog/maui-in-january-guide).',
     ],
   },
   kauai: {
@@ -57,7 +57,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogKauai',
     body: [
       'If you need the Hanalei-bridge weather note at length, the journal is the better page.',
-      'New this month: [the Kauaʻi snorkeling guide](/blog/kauai-snorkeling-guide) — Poʻipū, Lāwaʻi and Salt Pond, the Lydgate ponds, Tunnels and Kēʻē in summer, Hāʻena bookings, monk seals and a [personal chef Kauai](/private-chef) dinner after the beach. Recently: [Kauaʻi in January](/blog/kauai-in-january-guide), [the Kauaʻi whale watching guide](/blog/kauai-whale-watching-guide) and [the Kauaʻi golf trip guide](/blog/kauai-golf-trip-guide).',
+      'New this month: [the Kauaʻi hiking guide](/blog/kauai-hiking-guide) — the Kalalau Trail and Hāʻena bookings, Waimea Canyon and Kōkeʻe trails and fees, closures, flash floods and a [personal chef Kauai](/private-chef) dinner after the hike. Recently: [the Kauaʻi snorkeling guide](/blog/kauai-snorkeling-guide), [Kauaʻi in January](/blog/kauai-in-january-guide) and [the Kauaʻi whale watching guide](/blog/kauai-whale-watching-guide).',
     ],
   },
   bigisland: {
@@ -71,7 +71,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogBigisland',
     body: [
       'West-side kitchens and Kohala travel show up in the shorter posts; the journal keeps the longer notes.',
-      'New this month: [the Hawaiʻi Volcanoes National Park guide](/blog/hawaii-volcanoes-national-park-guide) — the $30 pass, drive times from Kona and Hilo, parking, summit weather, vog, Chain of Craters Road and a [private chef Kona](/private-chef) dinner after the long day. Recently: [the Big Island itinerary guide](/blog/big-island-itinerary-guide), [the Big Island snorkeling guide](/blog/big-island-snorkeling-guide) and [the Big Island whale watching guide](/blog/big-island-whale-watching-guide).',
+      'New this month: [the Big Island beaches guide](/blog/big-island-beaches-guide) — Hāpuna and Kua Bay fees and hours, white, black and green sand, lifeguards, shore break, turtles and a [private chef Kona](/private-chef) dinner after the beach. Recently: [the Hawaiʻi Volcanoes National Park guide](/blog/hawaii-volcanoes-national-park-guide), [the Big Island itinerary guide](/blog/big-island-itinerary-guide) and [the Big Island snorkeling guide](/blog/big-island-snorkeling-guide).',
       'Looking to book rather than read? Dinner prices, dinners from $165 a guest and signature dinners and Stay Chef days are on the [private chef Big Island](/) page, and staffed villa parties for ten to seventy-five are [Big Island catering](/catering).',
     ],
   },
