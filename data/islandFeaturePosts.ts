@@ -1223,6 +1223,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/pearl-harbor-tour-guide', label: 'Pearl Harbor tour guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/catering', label: 'Oahu catering' },
         { path: '/', label: 'Private chef Oahu' },
@@ -2869,6 +2870,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/pearl-harbor-tour-guide', label: 'Pearl Harbor tour guide' },
         { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
         { path: '/blog/hawaii-kai-restaurants-east-honolulu-guide', label: 'Hawaiʻi Kai restaurants guide' },
         { path: '/blog/oahu-grocery-delivery-villa-guide', label: 'Oʻahu grocery delivery guide' },
@@ -3114,6 +3116,127 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
         { path: '/blog/kahala-diamond-head-restaurants-guide', label: 'Kahala and Diamond Head restaurants guide' },
+        { path: '/private-chef', label: 'Private chef Honolulu' },
+        { path: '/catering', label: 'Oahu catering' },
+        { path: '/pricing', label: 'Oahu private chef cost' },
+        { path: '/', label: 'Private chef Oahu' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'pearl-harbor-tour-guide',
+      keyword: 'pearl harbor tour',
+      datePublished: '2026-12-08',
+      name: 'Pearl Harbor tour guide',
+      h1: 'Pearl Harbor tour — how to book the USS Arizona, what to see and how to plan the day.',
+      title: 'Pearl Harbor Tour: Tickets, Bags & Planning | myCHEF',
+      description:
+        'Pearl Harbor tour planning: free USS Arizona tickets and the $1 booking fee, the no-bag rule, hours, parking, the paid historic sites and dinner after.',
+      lede:
+        'A Pearl Harbor tour is the one visit almost every Oʻahu trip makes room for. The Pearl Harbor National Memorial is among the most visited places in Hawaiʻi, and the USS Arizona Memorial program is free but limited, timed and booked online. December 7, 2026 marked 85 years since the attack, and interest stays high all winter. This guide explains how USS Arizona tickets work, what a guided tour adds, the strict bag rule that catches out many visitors, the hours, parking and holiday closures, how the separately ticketed historic sites fit in, and how to plan a calm day that ends with dinner already handled at the house. We are a private chef company; we do not sell tours or tickets, we cook dinner.',
+      photo: 'dinEwa',
+      body: [],
+      sections: [
+        {
+          heading: 'What a Pearl Harbor visit includes',
+          paras: [
+            'The Pearl Harbor National Memorial sits on the shore of Pearl Harbor, west of downtown Honolulu. The National Park Service runs the Pearl Harbor Visitor Center, its two museums, the grounds and the USS Arizona Memorial program, and all of those are free. The visitor center is open seven days a week from 7 a.m. to 5 p.m. and closes only on Thanksgiving Day, December 25 and January 1.',
+            'Around the same visitor center are three partner sites, each run by its own non-profit and ticketed separately: the Battleship Missouri Memorial, the Pearl Harbor Aviation Museum and the USS Bowfin submarine at the Bowfin Submarine Museum and Park. Most people describe the whole cluster as Pearl Harbor. The USS Oklahoma and USS Utah memorials are on Ford Island, and the park says access to them is currently limited to visitors with military base access.',
+          ],
+        },
+        {
+          heading: 'How USS Arizona Memorial tickets work',
+          paras: [
+            'The USS Arizona Memorial program lasts about 45 minutes. It begins with a short ride on a U.S. Navy boat from the visitor center to the memorial, gives you 10 to 15 minutes at the memorial itself and brings you back by boat. Programs run almost every 15 minutes from 8 a.m., and the last timed program is at 3:30 p.m.',
+            'Reservations are made only on Recreation.gov. The program is free, but each ticket carries a non-refundable $1 reservation fee, and everyone in your party needs a ticket, including infants over one. Tickets are released 56 days ahead at 3 p.m. Hawaiʻi time on a rolling daily basis, and a second, smaller release opens one day ahead, also at 3 p.m. Tickets can be gone within minutes, so create your account and sign in before release time. Same-day free tickets at the visitor center have ended. If you miss out, the park runs a standby waitlist: sign up at the audio tour booth and you are sent a text when your number is called, but standby seats are limited.',
+            'Third-party passes, coupon deals and attraction cards are not valid for the NPS program, according to the park. Arrive an hour before your program time and check in at the Memorial Theater 10 minutes before it; the Navy boats leave on time, and unused seats go to standby. The Navy can also suspend or change boat rides in high wind or rain.',
+          ],
+        },
+        {
+          heading: 'Guided tour or on your own?',
+          paras: [
+            'You can see Pearl Harbor well on your own. Book the USS Arizona program, pick up the audio tour at the visitor center if you like, walk the museums and grounds and add any partner sites you want. A self-guided visit lets you set your own pace, which matters at a memorial where many people want quiet time.',
+            'A guided Pearl Harbor tour mainly adds transport from Waikīkī and a guide who sets the schedule and explains the history. The park allows commercial operators to reserve USS Arizona tickets only under a Commercial Use Authorization, so ask any tour company how it obtains program seats before you pay. Whichever you choose, read what the price actually includes: some packages cover partner-site tickets, others only the ride.',
+          ],
+        },
+        {
+          heading: 'The no-bag rule',
+          paras: [
+            'This is the rule that surprises most visitors. Bags that offer concealment are not allowed anywhere in the memorial or visitor center: purses, handbags, backpacks, fanny packs, camera bags, diaper bags and luggage. Only very small clutches and wallets are allowed, along with clear stadium-style bags, cameras, phones and water bottles.',
+            'A privately run storage facility by the entrance holds bags for a fee, and the same storage serves all the Pearl Harbor historic sites. The easiest plan is to leave bags at your rental, carry a wallet, phone and water bottle, and keep nothing of value visible in the car. Food and non-alcoholic drinks are allowed on site, but only water is permitted inside the museums, the theater, the Navy boats and the memorial.',
+          ],
+        },
+        {
+          heading: 'Hours, parking and the best time to go',
+          paras: [
+            'Parking at the visitor center is $7 a day, paid on the day by scanning the QR codes on the signs; it cannot be paid in advance. The park’s documentary film runs in the Memorial Theater at a quarter past and a quarter to each hour from 7:15 a.m. to 4:15 p.m. and lasts 23 minutes.',
+            'The park says it is busy all year and busiest in summer, over the winter holidays and at spring break. An early program is usually the calmest choice: the grounds are quieter, it is cooler and you finish before the midday heat. Remember that the whole site is closed on December 25 and January 1, so plan holiday-week visits around those dates.',
+          ],
+        },
+        {
+          heading: 'Adding the Missouri, the Aviation Museum and the Bowfin',
+          paras: [
+            'If you have the energy, the partner sites complete the story. The Battleship Missouri, where the formal Japanese surrender was signed in 1945, and the Pearl Harbor Aviation Museum are both on Ford Island; the USS Bowfin is beside the visitor center. Each is ticketed separately through its own operator, so check current prices, hours and Ford Island access directly before you go.',
+            'Trying to see everything in one day makes for a long, emotional and tiring visit, especially with children. Many families do the USS Arizona program and the museums in the morning, add one partner site and head back for a slow afternoon at the house.',
+          ],
+        },
+        {
+          heading: 'Planning the day from your rental',
+          paras: [
+            'Pearl Harbor is on the leeward side of Honolulu, so a stay in the west of the island, around Ko Olina, Kapolei or ʻEwa, puts you closer than Waikīkī. From town or the windward side, allow for H-1 traffic, and add the hour the park asks you to arrive early. Wear comfortable shoes and sun protection, and remember the bag rule when you leave the house.',
+            'After a morning at the memorials, a quiet evening feels right. Most groups do not want to dress up, drive back through traffic and wait for a table. That is the evening a dinner at the house makes the most sense.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after Pearl Harbor',
+          paras: [
+            'A [private chef Honolulu](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your Pearl Harbor day and we will set an unhurried dinner time and a menu around it. If you are staying on the west side, our [private chef in ʻEwa and Kapolei](/ewa) page covers those homes, and resort villas are on the [Ko Olina dinners](/ko-olina) page.',
+            'For a reunion, a veterans’ family gathering or a group of ten or more sharing a big house, [Oahu catering](/catering) adds servers and a sous-chef, with a family-style table, a buffet or a grill on the lānai. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums, each on its own line. For dinners anywhere on the island, start with [private chef Oahu](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Oʻahu are published at $195–$290 a guest with groceries included, for a minimum party of six, and a simpler menu for eight or more runs $145–$195 a guest. Stay Chef days start from $1,250 for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $275 a person a day.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Oahu private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day you plan to visit Pearl Harbor and we will plan an easy, generous dinner for that night. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How much does a Pearl Harbor tour cost?',
+          a: 'The memorial, museums and USS Arizona program are free. Recreation.gov charges a non-refundable $1 reservation fee per ticket, parking is $7 a day, and the Missouri, Aviation Museum and Bowfin are ticketed separately.',
+        },
+        {
+          q: 'How far ahead can you book USS Arizona Memorial tickets?',
+          a: 'Tickets are released 56 days ahead at 3 p.m. Hawaiʻi time, with a second release one day ahead at 3 p.m. They are booked only on Recreation.gov and can go within minutes.',
+        },
+        {
+          q: 'Can you bring a bag to Pearl Harbor?',
+          a: 'No. Purses, backpacks, camera bags, fanny packs and diaper bags are not allowed. Small clutches, wallets and clear stadium bags are, and a paid bag storage facility is by the entrance.',
+        },
+        {
+          q: 'What if USS Arizona tickets are sold out?',
+          a: 'Join the standby waitlist at the audio tour booth. You get a text when your number is called, but standby seats are limited, so book ahead when you can.',
+        },
+        {
+          q: 'When is Pearl Harbor closed?',
+          a: 'The visitor center is open daily from 7 a.m. to 5 p.m. and closed on Thanksgiving Day, December 25 and January 1. Navy boat rides can be cancelled in high wind or rain.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Pearl Harbor visit?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Oʻahu are $195–$290 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/oahu-family-vacation-guide', label: 'Oʻahu family vacation guide' },
+        { path: '/blog/kapolei-restaurants-dining-guide', label: 'Kapolei restaurants guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/catering', label: 'Oahu catering' },
         { path: '/pricing', label: 'Oahu private chef cost' },
@@ -6308,6 +6431,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/maui-hiking-guide', label: 'Maui hiking guide' },
         { path: '/blog/road-to-hana-guide', label: 'Road to Hāna guide' },
         { path: '/blog/makawao-restaurants-upcountry-maui-guide', label: 'Makawao restaurants guide' },
         { path: '/blog/maui-in-january-guide', label: 'Maui in January guide' },
@@ -6429,7 +6553,121 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/maui-hiking-guide', label: 'Maui hiking guide' },
         { path: '/blog/paia-restaurants-north-shore-maui-guide', label: 'Pāʻia restaurants guide' },
+        { path: '/blog/haleakala-sunrise-guide', label: 'Haleakalā sunrise guide' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/', label: 'Private chef Maui' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'maui-hiking-guide',
+      keyword: 'maui hiking',
+      datePublished: '2026-12-08',
+      name: 'Maui hiking guide',
+      h1: 'Maui hiking — the best hikes by region, the rules and how to plan the day.',
+      title: 'Maui Hiking: Best Hikes, Fees & Planning | myCHEF',
+      description:
+        'Maui hiking by region: ʻĪao Valley reservations, Waiheʻe Ridge, Haleakalā crater trails, Polipoli forest, altitude, mud and an easy dinner after the hike.',
+      lede:
+        'Maui hiking ranges further than most visitors expect. In one week you can walk a paved rainforest path under a 1,200-foot green pinnacle, climb a cloud-forest ridge above the North Shore, drop into a volcanic crater at nearly 10,000 feet and wander a cool upcountry forest of redwoods and pines. Each region has its own rules, weather and hazards. This guide explains how the island’s hiking regions differ, how ʻĪao Valley reservations and fees work, what the Waiheʻe Ridge Trail asks of you, which Haleakalā crater trails fit which group, where to walk on rainy or easy days, the safety rules that matter most on Maui, and how to plan a hiking day that ends with dinner already handled at the house. We do not guide hikes or sell tours; we cook dinner.',
+      photo: 'cellWaikapu',
+      body: [],
+      sections: [
+        {
+          heading: 'How Maui’s regions hike',
+          paras: [
+            'Maui is two volcanoes joined by a central valley. The older West Maui Mountains are deeply eroded and wet, with ʻĪao Valley and the Waiheʻe Ridge Trail on their eastern side above Wailuku. Haleakalā, the huge East Maui volcano, rises to 10,023 feet; its summit district has a cinder desert and crater trails, its upcountry slopes around Kula have cool forest walks, and its windward side along the Hāna Highway holds the waterfalls and bamboo forest most people picture.',
+            'Weather follows that map. The West Maui Mountains and the windward slopes catch the trade-wind rain, so trails there turn muddy fast. The summit is dry but cold and windy, and it can sit above or inside the clouds. South Maui is the driest part of the island and is better for easy shoreline walking than for trails. A useful rule is to watch the forecast for each region separately and to go early, because cloud usually builds over the mountains by late morning.',
+          ],
+        },
+        {
+          heading: 'ʻĪao Valley State Monument',
+          paras: [
+            'ʻĪao Valley is the easiest classic Maui walk and the best one for mixed groups. A paved 0.6-mile walk leads to a viewpoint of Kukaʻemoku, the ʻĪao Needle, an eroded ridge that rises about 1,200 feet from the valley floor, and a short ethnobotanical loop shows plants brought by the Hawaiians who settled the valley. The valley is a place of deep cultural significance: it is the site of the 1790 battle of Kepaniwai, where the forces of Kamehameha I defeated the Maui army.',
+            'Out-of-state visitors need advance reservations for both entry and parking, booked through the state parks reservation site. Entry is $5 a person, children three and under are free, and parking is $10 a vehicle; Hawaiʻi residents with ID get in free. The park is open daily from 7 a.m. to 6 p.m. Morning visits tend to have the clearest view of the Needle before cloud settles into the valley.',
+          ],
+        },
+        {
+          heading: 'The Waiheʻe Ridge Trail',
+          paras: [
+            'For a real climb with big views, the Waiheʻe Ridge Trail on the windward side of the West Maui Mountains is the island’s favourite. The state Nā Ala Hele program lists it as a 2.5-mile, moderate trail that begins at about 1,000 feet and tops out at a 2,563-foot peak, with views of Waiheʻe Gorge, Makamakaʻole Gulch, central Maui and the Kahakuloa slopes when the summit is clear. The trailhead is 0.9 mile up Maluhia Road from the Kahekili Highway, and the route starts through pasture before entering forest.',
+            'There is no drinking water on the trail and camping is not allowed. The parking area is small and fills early in the day, so arrive early and do not park where you block the road. Hunters may use nearby areas, so the state suggests bright clothing and staying on the trail. After rain, the upper ridge is slick red mud; good shoes with real grip matter more here than almost anywhere on the island.',
+          ],
+        },
+        {
+          heading: 'Haleakalā crater trails',
+          paras: [
+            'Haleakalā National Park has more than 30 miles of trails in its summit district, and they suit very different groups. The shortest is Pā Kaʻoao, a 0.4-mile round trip with about 100 feet of climbing beside the Haleakalā Visitor Center, with views into the crater. From the same parking lot, the Keoneheʻeheʻe, or Sliding Sands, trail drops into the crater; the first overlook is a half-mile round trip, while the crater floor is 3.9 miles down one way with a descent of nearly 2,500 feet.',
+            'The classic full-day hike runs about 11 miles from Keoneheʻeheʻe across the crater floor to the Halemauʻu trailhead at 7,990 feet. The park cannot offer hiker shuttles, so plan your car before you start. A shorter option from the Halemauʻu trailhead reaches the crater rim in about 1.1 miles one way. Hiking groups are limited to 12 people, and no food, supplies or gas are sold in the park. Temperatures at the top commonly range from about 30 to 65 °F, and altitude makes every climb harder: on any trail that starts downhill, the park suggests allowing twice as long for the climb back out. The sunrise reservation is a separate system, covered in our [Haleakalā sunrise guide](/blog/haleakala-sunrise-guide).',
+          ],
+        },
+        {
+          heading: 'Upcountry forest and the Hāna side',
+          paras: [
+            'On Haleakalā’s upper slopes above Kula, Polipoli Spring State Recreation Area has a cool network of forest trails, including the Redwood, Plum, Polipoli and Haleakalā Ridge trails, through planted redwood, cypress and pine. It feels nothing like the rest of Maui and is a good choice on a hot day; the access road is narrow and steep, so check road and trail status before you drive up.',
+            'On the windward side, the Pīpīwai Trail to Waimoku Falls in Kīpahulu and the coastal trail at Waiʻānapanapa are part of the Hāna day and are covered in detail in our [Road to Hāna guide](/blog/road-to-hana-guide). For an easy day, the paved shoreline path in Wailea is a flat walk past beaches and resort gardens, with whales offshore in winter.',
+          ],
+        },
+        {
+          heading: 'Safety rules that matter on Maui',
+          paras: [
+            'Streams in the West Maui Mountains and on the windward side can rise quickly after rain far upstream. Never cross a stream that is rising, brown or loud, and never rest in a streambed. At the summit, the danger is the opposite: cold, wind, sun and thin air. Bring layers and rain gear even on a warm day at the beach, carry plenty of water and watch for headache, nausea, dizziness or shortness of breath, which can signal altitude sickness.',
+            'Stay on marked trails, which is required by law in the national park and protects fragile native plants such as the ʻāhinahina, or silversword. Clean the soil from your shoes before and after forest hikes to help slow Rapid ʻŌhiʻa Death. Do not enter private property or closed trails, start early enough to finish in daylight and leave no valuables in the car at trailheads.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the trail',
+          paras: [
+            'A big Maui hike makes for a long day. Haleakalā is a long, winding drive from the resort coasts, and even ʻĪao and Waiheʻe mean a drive across the island for most visitors staying in Wailea or Kāʻanapali. By the time you are back and showered, a restaurant reservation can feel like one task too many. A [personal chef Maui](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your hiking day and we will set dinner around your return.',
+            'If you are staying in the central valley close to the West Maui trailheads, our [private chef in Waikapū](/waikapu) page covers those homes, and for an upcountry base near the crater road see [private chef in Kula](/haleakala). For a reunion, a birthday or a group of ten or more, [Maui catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour, on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Maui](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $350 a person a day. Upcountry addresses carry a published travel line from $75.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which days you plan to hike and we will plan an easy, generous dinner for those nights. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a reservation for ʻĪao Valley?',
+          a: 'Yes, if you are not a Hawaiʻi resident. Book entry and parking in advance through the state parks reservation site. Entry is $5 a person and parking $10 a vehicle.',
+        },
+        {
+          q: 'How hard is the Waihee Ridge Trail?',
+          a: 'The state rates it moderate: 2.5 miles listed, climbing from about 1,000 to 2,563 feet. It is steep and muddy after rain, with no water on the trail.',
+        },
+        {
+          q: 'What is the best easy hike on Maui?',
+          a: 'The paved 0.6-mile ʻĪao Needle walk and the short Pā Kaʻoao trail at the Haleakalā summit are the easiest classics. The Wailea shoreline path is flat and paved.',
+        },
+        {
+          q: 'How long is the Sliding Sands Trail?',
+          a: 'The crater floor is 3.9 miles down one way, with nearly 2,500 feet of descent. The full crossing to the Halemauʻu trailhead is about 11 miles and needs a car plan.',
+        },
+        {
+          q: 'Is altitude a problem when hiking Haleakala?',
+          a: 'It can be. Trails start near 10,000 feet, so climbs feel harder and altitude sickness is possible. Go slowly, drink water and turn back if you feel unwell.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a hike on Maui?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Maui are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/road-to-hana-guide', label: 'Road to Hāna guide' },
         { path: '/blog/haleakala-sunrise-guide', label: 'Haleakalā sunrise guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
         { path: '/catering', label: 'Maui catering' },
@@ -9163,6 +9401,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/napali-coast-guide', label: 'Nāpali Coast guide' },
         { path: '/blog/kauai-hiking-guide', label: 'Kauaʻi hiking guide' },
         { path: '/blog/kauai-in-january-guide', label: 'Kauaʻi in January guide' },
         { path: '/blog/poipu-restaurants-dining-guide', label: 'Poʻipū restaurants guide' },
@@ -9283,8 +9522,128 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/napali-coast-guide', label: 'Nāpali Coast guide' },
         { path: '/blog/kauai-snorkeling-guide', label: 'Kauaʻi snorkeling guide' },
         { path: '/blog/north-shore-kauai-dining-guide', label: 'North Shore Kauaʻi dining guide' },
+        { path: '/private-chef', label: 'Personal chef Kauai' },
+        { path: '/catering', label: 'Kauai catering' },
+        { path: '/pricing', label: 'Kauai private chef cost' },
+        { path: '/', label: 'Private chef Kauai' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'napali-coast-guide',
+      keyword: 'napali coast',
+      datePublished: '2026-12-08',
+      name: 'Nāpali Coast guide',
+      h1: 'Napali Coast — how to see it by sea, air and land, and how to plan the day.',
+      title: 'Napali Coast: Boat, Air & Land Guide | myCHEF',
+      description:
+        'Napali Coast planning: boat, raft and summer kayak tours, air tours, Hāʻena and Kalalau access, Polihale, seasons and swell, and an easy dinner after.',
+      lede:
+        'The Nāpali Coast is the reason many people fly to Kauaʻi. Seventeen miles of fluted green cliffs, hanging valleys, sea caves and waterfalls run along the island’s north-west shore, and no road crosses them. That makes planning different from anywhere else in Hawaiʻi: you choose whether to see the coast from the sea, from the air or on foot, and the season decides a lot for you. This guide explains what each option shows you, where boats, rafts and flights leave from, how the Hāʻena and Kalalau rules work, how to see the cliffs from above at Kōkeʻe or from the far end at Polihale, how winter swell and summer calm change the plan, and how to end the day with dinner already handled at the house. We do not run or sell tours; we cook dinner.',
+      photo: 'dinEleele',
+      body: [],
+      sections: [
+        {
+          heading: 'Where the Nāpali Coast is',
+          paras: [
+            'The Nāpali Coast runs from Kēʻē Beach in Hāʻena, at the end of the road on the North Shore, around the north-west corner of the island towards Polihale on the West Side. The state protects most of it as Nāpali Coast State Wilderness Park. Its valleys, including Hanakāpīʻai, Kalalau, Honopū, Nuʻalolo and Miloliʻi, were home to Hawaiian communities who farmed taro on stone-walled terraces that still survive on the valley floors.',
+            'The North Shore end is about 90 minutes’ drive north of Līhuʻe, and the West Side end is reached through Waimea and Kekaha. The two ends are not connected, so a Nāpali day starts from one side of the island or the other. The Hawaiʻi Tourism Authority’s own advice is that the safest access and the best views are from the sea or the air.',
+          ],
+        },
+        {
+          heading: 'By sea: boat, raft and kayak tours',
+          paras: [
+            'Most Nāpali boat tours leave from Port Allen on the West Side and run up the West Side to the cliffs; larger catamarans offer shade, restrooms and a more comfortable ride, and many include a snorkel stop when conditions allow. Raft tours are smaller, lower and faster, and when the sea is calm they can reach sea caves and remote beaches that bigger boats cannot. They are also bumpier, which matters for anyone with back problems, pregnancy or small children.',
+            'During the summer months, permitted operators run guided kayak trips along the coast. It is a long, demanding paddle and only runs in the calm season. Whatever you book, ask where it departs, how long you are on the water, whether there is shade and a restroom, what happens if the sea is rough, and what the cancellation and rescheduling policy is. Seasickness is common on the open ocean, so take precautions before you board, not after.',
+          ],
+        },
+        {
+          heading: 'By air: helicopter and airplane tours',
+          paras: [
+            'An air tour is the fastest way to grasp the scale of the coast, and most lift off from Līhuʻe Airport. From the air you see the valleys and waterfalls that cannot be reached by land or sea, including Manawaiopuna Falls, made famous by the film Jurassic Park, along with Waimea Canyon and the interior if the route includes them. Clear mornings tend to give the best visibility before cloud builds over the mountains.',
+            'Flights are weather-dependent and can be rescheduled, so book an air tour early in your stay to leave room for a second try. Ask operators about seating, weight policies and whether doors are on or off, and check which parts of the island the route covers.',
+          ],
+        },
+        {
+          heading: 'By land: Hāʻena and the Kalalau Trail',
+          paras: [
+            'On foot, the North Shore is the only way in. Kēʻē Beach and the Kalalau trailhead sit inside Hāʻena State Park, which requires advance reservations for out-of-state visitors; entry is $5 a person and parking $10 a vehicle, or a shuttle reservation instead of parking, and reservations open 30 days ahead. The trail’s first section climbs above the sea cliffs with classic views back along the coast.',
+            'Going past Hanakāpīʻai Valley needs a Nāpali Coast State Wilderness Park camping permit, which opens 90 days ahead and is limited, and permit holders do not need a separate Hāʻena entry reservation. Our [Kauaʻi hiking guide](/blog/kauai-hiking-guide) covers the Kalalau Trail, Hanakāpīʻai Falls, stream crossings and flash-flood safety in detail.',
+          ],
+        },
+        {
+          heading: 'From above at Kōkeʻe and from the far end at Polihale',
+          paras: [
+            'If you cannot reach the North Shore, the West Side shows the coast from a different angle. At the top of Waimea Canyon Drive, Kōkeʻe State Park looks down into Kalalau Valley from about 4,000 feet, and some Kōkeʻe trails run out along ridges above the Nāpali cliffs. Non-residents pay $5 a person and $10 a vehicle, and a parking voucher covers both Waimea Canyon and Kōkeʻe. Some lookouts have been closed for construction, so check the park pages before you drive up, and go early before cloud fills the valley.',
+            'At the far west end, Polihale State Park has a huge sand beach with views of the high Nāpali cliffs and colourful sunsets. The park is open from 5:30 a.m. to 6:45 p.m., but the road in is an unimproved dirt road that can flood and become impassable, with deep sand in places; four-wheel drive is recommended and rental car companies may prohibit it. Strong offshore currents make swimming safe only in calm summer conditions.',
+          ],
+        },
+        {
+          heading: 'Seasons, swell and the best time to go',
+          paras: [
+            'The coast faces the open North Pacific, and in winter large north swells regularly make the sea rough. That is when boat and raft trips are most likely to change route or be rescheduled, kayak trips do not run and beaches along the coast are dangerous. Summer usually brings calmer seas, which is why sea caves, landings and kayaking are summer activities.',
+            'Winter is still a fine time to see the cliffs, especially from the air or from Kōkeʻe, and humpback whales are often visible from boats between roughly November and May. Book weather-dependent activities early in your trip so that a cancelled day can be moved.',
+          ],
+        },
+        {
+          heading: 'Respect and safety',
+          paras: [
+            'Nāpali is a sacred, protected place. Stay on trails, do not climb on terraces or cultural sites, take nothing and leave no trace. In the water, give turtles at least 10 feet and monk seals at least 50 feet. Rip currents and shore break along this coast are dangerous even on calm-looking days; if in doubt, stay out. Pack sun protection, water and a layer for the boat or the cooler air at Kōkeʻe.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the coast',
+          paras: [
+            'A Nāpali day starts early and ends tired, salty or sunburnt, often after a long drive back across the island. A [personal chef Kauai](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your boat, flight or hiking day and we will set dinner around your return.',
+            'If you are staying near the West Side harbours, our [private chef in ʻEleʻele](/eleele) page covers those homes, and for North Shore homes past the bridge see [Hāʻena dinners](/haena). For a reunion, a birthday or a group of ten or more, [Kauai catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Kauai](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Kauaʻi are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two is $975–$1,425 per event. Princeville and Poʻipū add a published travel line of $50–$75, and the far North Shore is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Kauai private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day you plan to see the Nāpali Coast and we will plan an easy, generous dinner for that night. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'What is the best way to see the Napali Coast?',
+          a: 'Most people see it by boat or by air, which the Hawaiʻi Tourism Authority calls the safest access and best views. Hikers see the first section from the Kalalau Trail in Hāʻena.',
+        },
+        {
+          q: 'Where do Napali Coast boat tours leave from?',
+          a: 'Most leave from Port Allen on the West Side and run up the West Side to the cliffs. Guided kayak trips run only in summer.',
+        },
+        {
+          q: 'Can you visit the Napali Coast in winter?',
+          a: 'Yes, but winter north swell often makes the sea rough, so boat routes change or are rescheduled and kayak trips do not run. Air tours and the Kōkeʻe lookouts are good winter options.',
+        },
+        {
+          q: 'Do you need a reservation to hike the Napali Coast?',
+          a: 'Out-of-state visitors need a Hāʻena State Park reservation for the Kalalau trailhead. Hiking past Hanakāpīʻai Valley needs a wilderness camping permit, available 90 days ahead.',
+        },
+        {
+          q: 'Can you drive to Polihale to see the Napali cliffs?',
+          a: 'Yes, but the access road is unimproved dirt that can flood, with deep sand. Four-wheel drive is recommended and many rental companies prohibit it.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Napali Coast tour?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Kauaʻi are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/kauai-hiking-guide', label: 'Kauaʻi hiking guide' },
+        { path: '/blog/kauai-snorkeling-guide', label: 'Kauaʻi snorkeling guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -10466,6 +10825,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/akaka-falls-hilo-waterfalls-guide', label: 'ʻAkaka Falls and Hilo waterfalls guide' },
         { path: '/blog/volcano-hawaii-restaurants-guide', label: 'Volcano restaurants guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },
@@ -12491,6 +12851,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/akaka-falls-hilo-waterfalls-guide', label: 'ʻAkaka Falls and Hilo waterfalls guide' },
         { path: '/blog/volcano-hawaii-restaurants-guide', label: 'Volcano restaurants guide' },
         { path: '/blog/big-island-itinerary-guide', label: 'Big Island itinerary guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
@@ -12613,6 +12974,126 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/big-island-snorkeling-guide', label: 'Big Island snorkeling guide' },
         { path: '/blog/kohala-coast-restaurants-guide', label: 'Kohala Coast restaurants guide' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
+        { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'akaka-falls-hilo-waterfalls-guide',
+      keyword: 'akaka falls',
+      datePublished: '2026-12-08',
+      name: 'ʻAkaka Falls and Hilo waterfalls guide',
+      h1: 'Akaka Falls — the loop trail, fees and hours, Rainbow Falls and how to plan the day.',
+      title: 'Akaka Falls & Hilo Waterfalls Guide | myCHEF',
+      description:
+        'Akaka Falls planning: the 0.4-mile loop, fees, hours and card-only payment, Rainbow Falls and Boiling Pots in Hilo, rain, safety and dinner after.',
+      lede:
+        'ʻAkaka Falls is the Big Island’s most famous waterfall, a 442-foot ribbon of water dropping into a rainforest gorge above the Hāmākua Coast. It is an easy walk, it pairs naturally with Rainbow Falls and Boiling Pots in Hilo, and it makes one of the best half-days on the island’s wet east side. This guide explains how the ʻAkaka Falls loop trail works, the fees, hours and card-only payments, how to combine it with Rainbow Falls and Boiling Pots in Wailuku River State Park, how to plan the drive from the Kona side, the rain and river safety rules that matter, and how to end the day with dinner already handled at the house. We do not guide tours; we cook dinner.',
+      photo: 'dinHilo',
+      body: [],
+      sections: [
+        {
+          heading: 'Where ʻAkaka Falls is',
+          paras: [
+            'ʻAkaka Falls State Park sits at the end of ʻAkaka Falls Road, Highway 220, about 3.6 miles south-west of the small plantation town of Honomū on the Hāmākua Coast, north of Hilo. The 65-acre park protects a steep, stream-cut gorge full of tropical plants, and two waterfalls: Kahūnā Falls, which cascades down the side of the gorge, and ʻAkaka Falls, which plunges 442 feet free-fall into the stream below.',
+            'This is the windward, rainy side of the island, and that rain is why the falls flow so well and the forest is so green. Expect showers at any time of year, warm humid air and slippery paths, and bring a light rain jacket rather than waiting for a perfect day.',
+          ],
+        },
+        {
+          heading: 'The ʻAkaka Falls loop trail',
+          paras: [
+            'The trail starts at the parking lot and makes a 0.4-mile loop on a paved path with viewpoints over both waterfalls. It is short, but it has many steps in places, so it is not wheelchair accessible and it takes some effort, especially on the climb back. If you only want ʻAkaka Falls, take the left-hand path at the first junction; the main waterfall view is a short walk down.',
+            'Most visitors need 30 minutes to an hour, longer with photographs and small children. Stay on the trail, pack out what you bring in, and leave bikes and drones in the car; mountain biking is not allowed on the trail. Early or late in the day the paths are quieter.',
+          ],
+        },
+        {
+          heading: 'Fees, hours and paying ahead',
+          paras: [
+            'The park is open daily from 8:30 a.m. to 5 p.m. Non-residents pay $5 a person to enter, children three and under are free, and parking is $10 a non-commercial vehicle. Hawaiʻi residents with a driver’s licence or state ID get in free. Payments are by credit card only.',
+            'Cell reception at the park is limited, so the state encourages visitors to pay parking and entrance fees online before they arrive. Do it at your rental or in Hilo, and save the receipt on your phone or print it. Tour vans pay separate commercial rates, so if you come with a tour, the fee is usually built into the price.',
+          ],
+        },
+        {
+          heading: 'Rainbow Falls and Boiling Pots in Hilo',
+          paras: [
+            'In Hilo itself, Wailuku River State Park has two separate areas on the same river, both reached from Waiānuenue Avenue. Rainbow Falls, on Rainbow Drive, is an 80-foot waterfall famous for the rainbow that forms in its mist on many mornings. Hawaiian tradition says the cave beneath the falls was the home of Hina, mother of the demigod Māui. A little further upriver, at the end of Peʻepeʻe Falls Drive, Boiling Pots is a chain of large pools linked by cascades and underground flow, where the water churns as if boiling between columns of hexagonal basalt.',
+            'Since January 2026, both areas charge entry and parking: non-residents pay $5 a person, children three and under free, and $10 a vehicle, card only, and one payment covers both Rainbow Falls and Boiling Pots. Both are open daily from 7 a.m. to 5:30 p.m., and the gates lock at 6 p.m. Rainbow Falls is best early in the morning, when the sun is low enough to light the mist.',
+          ],
+        },
+        {
+          heading: 'How to plan the day',
+          paras: [
+            'From Hilo, an easy half-day starts at Rainbow Falls in the morning, continues to Boiling Pots and then follows the Hāmākua Coast north to Honomū and ʻAkaka Falls, with time for a snack in town. From the Kona and Kohala resorts, the falls are on the opposite side of the island; it is a long drive across the saddle or around the north, so treat it as a full day, leave early and pair it with Hilo, or with Hawaiʻi Volcanoes National Park if you are staying overnight on the east side. Our [Hilo restaurants guide](/blog/hilo-restaurants-dining-guide) covers lunch in town.',
+            'Further north on the Hāmākua Coast, the Waipiʻo Valley lookout area has had changing access rules for the steep valley road, so check current county guidance before you plan it; never drive the valley road without confirming it is open to you. Keep the day loose, because showers come and go and the falls look best right after rain.',
+          ],
+        },
+        {
+          heading: 'Timing, light and photographs',
+          paras: [
+            'Light matters more than most people expect at these falls. ʻAkaka Falls faces into a deep gorge, so the water is often in shade early and late; late morning to early afternoon usually lights the gorge best, while overcast days give soft, even light that suits the rainforest greens. Rainbow Falls is the opposite: come early, when a low sun behind you can put a rainbow in the mist.',
+            'Waterfall volume changes from day to day. After a night of heavy rain the falls are loud and full, and after a dry spell they can be a thin ribbon. A wide-angle lens or the wide setting on a phone helps at ʻAkaka, where the drop is too tall for a normal frame, and a lens cloth is essential in the mist and drizzle. Tripods should stay out of the way of other visitors on narrow paths.',
+          ],
+        },
+        {
+          heading: 'Rain, rivers and safety',
+          paras: [
+            'East-side rivers can rise very quickly after heavy rain on the mountain, even when it looks calm where you are standing. Stay behind railings and on marked paths at all three sites, keep children close on wet steps and do not enter the water above or below the falls. Flash floods and slippery rock are the main dangers here, not the trails themselves.',
+            'Bring water, insect repellent for the rainforest and shoes with grip rather than flip-flops. Leave nothing of value in the car at any parking lot. Clean mud from your shoes before and after forest walks to help slow Rapid ʻŌhiʻa Death, the fungal disease killing native ʻōhiʻa trees.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the falls',
+          paras: [
+            'A waterfall day on the east side is a long one for anyone staying on the Kona–Kohala coast, and nobody wants to finish a cross-island drive by looking for a table. A [private chef Kona](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your Hilo day and we will set dinner for after you are back.',
+            'If you are staying on the east side, our [Hilo town dinners](/hilo) page explains how we plan a dedicated east-side day, and on the Hāmākua side see [Honokaʻa coast dinners](/honokaa). For a reunion, a birthday or a group of ten or more, [Big Island catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Big Island](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Hawaiʻi Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825 per event, and a vacation chef across several days starts from $300 a person a day. Addresses outside the Kona–Kohala corridor carry a published travel line from $75, and the east side, including Hilo, is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day you plan to visit the falls and we will plan an easy, generous dinner for that night. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How much does it cost to visit Akaka Falls?',
+          a: 'Non-residents pay $5 a person and $10 a vehicle for parking, card only. Children three and under are free, and Hawaiʻi residents with ID get in free.',
+        },
+        {
+          q: 'How long is the Akaka Falls trail?',
+          a: 'It is a 0.4-mile paved loop with steps in places. Most visitors take 30 minutes to an hour. It is not wheelchair accessible.',
+        },
+        {
+          q: 'What are the Akaka Falls hours?',
+          a: 'The park is open daily from 8:30 a.m. to 5 p.m. Pay online before you arrive, because cell reception at the park is limited.',
+        },
+        {
+          q: 'Is there a fee for Rainbow Falls in Hilo?',
+          a: 'Yes, since January 2026. Non-residents pay $5 a person and $10 a vehicle, card only, and one payment covers Rainbow Falls and Boiling Pots. Hours are 7 a.m. to 5:30 p.m.',
+        },
+        {
+          q: 'Can you swim at Akaka Falls or Rainbow Falls?',
+          a: 'Not safely. Stay on the paths and behind the railings. East-side rivers can rise very quickly after rain, and the rocks are slippery.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a day at the waterfalls?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Hawaiʻi Island are $210–$325 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/hilo-restaurants-dining-guide', label: 'Hilo restaurants guide' },
+        { path: '/blog/hawaii-volcanoes-national-park-guide', label: 'Hawaiʻi Volcanoes National Park guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },
         { path: '/pricing', label: 'Big Island private chef cost' },
