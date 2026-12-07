@@ -21,6 +21,13 @@ export const weddingLongform: Record<IslandId, { sections: CopySection[]; faqs: 
         ],
       },
       {
+        h2: 'Honolulu weddings — Kakaʻako towers to Diamond Head homes',
+        paras: [
+          'Honolulu wedding catering runs from the same Oʻahu kitchen and the same written quote. Honolulu, Waikīkī, Kahala, Diamond Head and Hawaiʻi Kai are base-zone towns, so a town wedding does not carry the travel line that a North Shore or Turtle Bay reception does. A Kakaʻako or downtown tower can hold a welcome dinner or a small reception when the residence has a real kitchen: we book the freight elevator, plan around quiet hours and send the building our certificate of insurance before the day.',
+          'The larger Honolulu receptions happen in houses — Kahala and Gold Coast dining rooms, Diamond Head residences and Hawaiʻi Kai homes where the lānai seats the list. In town, parking and loading decide the arrival more than distance does, so load-in is confirmed in writing before the date. The town pages cover each driveway: [Honolulu](/honolulu), [Kakaʻako](/kakaako), [Diamond Head](/diamond-head) and [Hawaiʻi Kai](/hawaii-kai). A staffed Honolulu party that is not a wedding is [Oahu catering](/catering).',
+        ],
+      },
+      {
         h2: 'A sample Oʻahu wedding weekend menu',
         paras: [
           'Every Oʻahu wedding menu is written for the house and the guest list, so read this as a direction, not a set package. A Friday welcome on a Kahala lānai usually runs family-style: ahi poke tostadas with avocado and chili-ginger, a chilled cucumber-and-crab salad, then grilled fresh catch with steamed rice and baby bok choy passed down the table. The Saturday [rehearsal dinner](/rehearsal-dinners) stays coursed for the smaller list — a crudo first, miso-glazed catch or a meat main, and a plated dessert, so the toasts land between courses.',
@@ -205,7 +212,7 @@ export const weddingLongform: Record<IslandId, { sections: CopySection[]; faqs: 
         paras: [
           'Shore named. Dates. Headcount. Service. How to reach you. Typical reply in Hawaii business hours. Menu direction, crew list, written total: food from $260 a guest plus staffing, 20% service, GET up to 4.712%, 50% to lock the week. Gratuity is voluntary. Elopements and dinners for two sit at $975–$1,425 USD as a fixed event, not a per-guest fiction. A Kauaʻi crew cannot hold two estate weeks that overlap — North Shore winters especially.',
           'North Shore winters book early. We will not pencil two Kauaʻi estate weeks onto the same Saturday. Send the date while the house is still a maybe. Allergies and a bartender belong in the first thread. Rentals and tabletop are add-ons when you want them. We do not fold a mystery hospitality line into the fish. The quote is exact before you deposit.',
-          'Open the pricing page for the Kauaʻi card. For a staffed villa event without vows, see [Kauai catering](/catering). Open the in-villa dinner page if it is one dinner. Join the inquiry list on the quote form. We will not sell an instant-booking button on an island that is still by inquiry only.',
+          'Open the pricing page for the Kauaʻi card. A staffed villa event without vows is quoted on the catering page. Open the in-villa dinner page if it is one dinner. Join the inquiry list on the quote form. We will not sell an instant-booking button on an island that is still by inquiry only.',
         ],
       },
       {
