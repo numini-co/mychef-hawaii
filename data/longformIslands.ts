@@ -5,9 +5,9 @@ export const islandHomeLongform: Record<IslandId, { sections: CopySection[]; faq
   oahu: {
     sections: [
       {
-        h2: 'Private chef Oahu — Honolulu residences first',
+        h2: 'Private chef Oahu — Honolulu to Ko Olina, Kailua and the North Shore',
         paras: [
-          'A private chef on Oahu, starting in Honolulu, is a cook in a residence that actually has a kitchen — a Gold Coast apartment, a townhouse dining room, a tower with a cooktop — not a restaurant table moved three blocks. We design the menu for that galley, buy at the Honolulu fish market the morning of service, cook on your range, pace the table, and pack out so the dishwasher is empty. The guest list is yours. The night ends when you say it ends.',
+          'A private chef on Oahu is a cook in a residence that actually has a kitchen — a Honolulu tower with a cooktop, a Kahala dining room, a Ko Olina villa, a Kailua beach house — not a restaurant table moved three blocks. We design the menu for that galley, buy at the Honolulu fish market the morning of service, cook on your range, pace the table, and pack out so the dishwasher is empty. The guest list is yours. The night ends when you say it ends.',
           'Signature dinners on this island sit at $195–$290 a guest. That band holds menu design, same-day shopping, cooking, table service, and cleanup. Date Night for two starts from $675 as a fixed evening. Small parties under six are often quoted as a night, not a per-head stack. Twenty percent service and Hawaiʻi GET up to 4.712% print as their own lines on the written total. A 50% deposit locks the date. A tip is never required on an Oʻahu quote.',
           'You book myCHEF Hawaii, not a swipeable roster of named cooks. We crew the night to the house: six at a Honolulu table is not sixty on a lawn. For staffed rooms of about ten to seventy-five, see [Oahu catering](/catering). Wedding-week formats — welcome dinner, rehearsal, reception, recovery brunch — are on [Oahu wedding catering](/weddings), and line-by-line numbers are on [Oahu private chef prices](/pricing). Start on [the quote form](/quote) or WhatsApp.',
         ],
@@ -23,41 +23,41 @@ export const islandHomeLongform: Record<IslandId, { sections: CopySection[]; faq
         h2: 'Waikīkī residences with kitchens',
         paras: [
           'Most Waikīkī hotel rooms cannot host a chef. We cook in resort residences and apartments that have a functioning cooktop, a fridge, and a table that fits the list. If the listing is a standard suite with a minibar, we decline before a deposit. That honesty is the product: a celebration dinner in a residence, not a hallway cart and a fire alarm.',
-          'High-rise load-in is the constraint, not distance. We schedule the freight elevator with the building, carry the building COI, and design a bring-equipment galley menu that fits the pass. Signature still starts at $195 a guest. Stay Chef — a chef day from $1,250, groceries at cost — makes more sense than stacking single dinners across a long stay. Waikīkī residences with kitchens are on the Waikīkī page.',
+          'High-rise load-in is the constraint, not distance. We schedule the freight elevator with the building, carry the building COI, and design a bring-equipment galley menu that fits the pass. Signature still starts at $195 a guest. Stay Chef — a chef day from $1,250, groceries at cost — makes more sense than stacking single dinners across a long stay. Waikīkī residences with kitchens are on [private chef Waikiki](/waikiki).',
         ],
       },
       {
         h2: 'Kahala Gold Coast nights',
         paras: [
           'Kahala and the Gold Coast are Honolulu’s household-entertaining belt. Real dining rooms. Estate tables of four to fifteen. Celebration nights and the weekly personal-chef line overlap here more than anywhere else on the island. We time arrival before the evening corridor rush — on site about three hours before first course — so the kitchen is ours before traffic locks the Pali and the H-1. Service at 20% and GET to 4.712% still print separately here, same as every Oʻahu quote.',
-          'The food band does not change because the zip code is prettier. Signature $195–$290 a guest. Weekly from $450 plus groceries at cost. Ask on the quote form; we reply in Hawaii business hours with a written quote. No account. No payment to enquire.',
+          'The food band does not change because the zip code is prettier. Signature $195–$290 a guest. Weekly from $450 plus groceries at cost. Ask on the quote form; we reply in Hawaii business hours with a written quote. No account. No payment to enquire. Gold Coast houses and Kahala estates are on [private chef Kahala](/kahala).',
         ],
       },
       {
         h2: 'Ko Olina Stay Chef weeks',
         paras: [
           'Ko Olina holds Oʻahu’s deepest legal short-stay villa pool. West-side provisioning is its own run: we shop for the week rather than making town round-trips. Villa kitchens here are usually designed for cooking, which is why a multi-day package leads and a one-off drop-in is the exception. Arrival-night dinner plus a stocked fridge is the usual opening move.',
-          'Stay Chef from $1,250 a day is the honest product for a three-to-seven-day villa week. Extra meals on the same day are quoted, not assumed. Groceries sit inside Signature $195–$290; on Stay Chef they bill at cost with receipts. ʻEwa and Kapolei households sit closer to this west-side shop than to Waikīkī; there is no town surcharge for that corridor. One-night dinners still book when the kitchen works.',
+          'Stay Chef from $1,250 a day is the honest product for a three-to-seven-day villa week. Extra meals on the same day are quoted, not assumed. Groceries sit inside Signature $195–$290; on Stay Chef they bill at cost with receipts. ʻEwa and Kapolei households sit closer to this west-side shop than to Waikīkī; there is no town surcharge for that corridor. One-night dinners still book when the kitchen works. West-side villa weeks are on [private chef Ko Olina](/ko-olina).',
         ],
       },
       {
         h2: 'Kailua windward weeks',
         paras: [
           'Kailua and Lanikai run in weeks, not weekends. Windward estate inventory sits under a thirty-day rental reality; a two-night tourist drop-in is the wrong product. Stay Chef and a Family Feast inside a longer stay are what we actually cook. Galley kitchens are common. A bring-equipment galley menu is normal. Base zone from town — the drive is planned into the chef day, not added after.',
-          'If you are in a genuine stay with a cooktop, we book it. If the house cannot host a chef, we say so before money moves. Wedding-week satellite dinners on the windward side sit on the weddings page. Larger guest lists sit on the catering page. The confirmed number is always the written quote from the quote form — never a chat estimate. A tip is never required; we do not bury one in the food band.',
+          'If you are in a genuine stay with a cooktop, we book it. If the house cannot host a chef, we say so before money moves. Wedding-week satellite dinners on the windward side sit on the weddings page. Larger guest lists sit on the catering page. The confirmed number is always the written quote from the quote form — never a chat estimate. A tip is never required; we do not bury one in the food band. Windward houses are on [private chef Kailua](/kailua) and [Lanikai villa dinners](/lanikai).',
         ],
       },
       {
         h2: 'What a night on Oʻahu starts at',
         paras: [
-          'Signature $195–$290 a guest with groceries inside that band. Stay Chef from $1,250 a day with groceries at cost and merchant receipts. They never blend. Date Night from $675. Weekly kamaʻāina from $450 plus groceries at cost on the personal chef page. Twenty percent service and Hawaiʻi GET up to 4.712% print as their own lines. A tip is never required. The North Shore surcharge is a published drive line, not a surprise on the fish.',
+          'Signature $195–$290 a guest with groceries inside that band. Stay Chef from $1,250 a day with groceries at cost and merchant receipts. They never blend. Date Night from $675. Weekly kamaʻāina from $450 plus groceries at cost on the personal chef page. Twenty percent service and Hawaiʻi GET up to 4.712% print as their own lines. A tip is never required. The North Shore surcharge is a published drive line, not a surprise on the fish — Turtle Bay villas are on [private chef North Shore](/north-shore).',
           'Request a written quote on the quote form or WhatsApp https://wa.me/18084687748. Desk: quotes@mychef-hawaii.com · +1 (808) 468-7748.',
         ],
       },
     ],
     faqs: [
       {
-        q: 'How much is a private chef in Honolulu?',
+        q: 'How much is a private chef on Oahu?',
         a: 'Signature $195–$290 a guest, groceries inside that band. Date Night from $675. Stay Chef from $1,250 a day, groceries at cost with receipts. Weekly personal-chef service from $450 plus groceries at cost. On Oʻahu the add-ons are 20% service and GET to 4.712%, each as its own line. A tip is never required. Request a written quote on the quote form. The full card is on [private chef Oahu cost](/pricing); a dinner in your Honolulu house is [private chef Honolulu](/private-chef).',
       },
       {
@@ -298,25 +298,25 @@ export const islandHomeLongform: Record<IslandId, { sections: CopySection[]; faq
   bigisland: {
     sections: [
       {
-        h2: 'Private chef Big Island — Kona and the west side',
+        h2: 'Private chef Big Island — Kona–Kohala first, Hilo by quote',
         paras: [
           'A private chef on the Big Island starts on the west side: Kailua-Kona, Keauhou and Hōlualoa mauka of town — one team, not a separate company. We cook in villas and resort residences that have a real kitchen. We shop Kona-side the day of service. Named coffee on a crust is coffee; origin is labeled when the plate requires it. Ranch or farm credits appear only after we hold written verification — no invented Big Island producers.',
           'Signature dinners are $210–$325 a guest. Dinners start from $165 a guest. Date Night from $825 as a fixed evening. Stay Chef from $1,450 a day, groceries at cost with receipts. West-side quotes add 20% service and GET (capped at 4.712%) after the food, never inside it. A 50% deposit holds the date. The confirmed total is the written quote from the quote form — west-side first, always.',
-          'The booking is myCHEF Hawaii. We staff to the house when a crew is free for those dates — we will not hold a fake roster. A kanpachi crudo and a coffee-rubbed catch for six at a Kona villa is not a Kohala reception. Staffed west-side parties are [Big Island catering](/catering). Wedding-week formats from $225 a guest plus staffing are on [Big Island wedding catering](/weddings), and the full card is on [Big Island private chef prices](/pricing). Keauhou sits on the same west-side shop as town; we do not treat it as a second island.',
+          'The booking is myCHEF Hawaii. We staff to the house when a crew is free for those dates — we will not hold a fake roster. A kanpachi crudo and a coffee-rubbed catch for six at a Kona villa is not a Kohala reception. Staffed west-side parties are [Big Island catering](/catering). Wedding-week formats from $225 a guest plus staffing are on [Big Island wedding catering](/weddings), and the full card is on [Big Island private chef prices](/pricing). Keauhou sits on the same west-side shop as town; we do not treat it as a second island — see [Kailua-Kona town dinners](/kailua-kona) and [Keauhou dinners](/keauhou).',
         ],
       },
       {
         h2: 'Kohala Coast and Waikoloa',
         paras: [
           'The Kohala Coast is the opening move: Waikoloa, Mauna Lani, the Mauna Kea resort belt, Puakō between them — seven resort communities inside a roughly thirty-minute west-side radius. Highest villa rates on the island. Same team as Kona town. Same signature band. Stay Chef for the villa week. We will not pretend this radius covers the east side in an afternoon. A Waikoloa Saturday and a Hilo lunch are two different crew days, always.',
-          'Sourcing-led plates. Producer names only after written verification. Hāmākua mushrooms when we have them in writing; otherwise the plate still sings without a fake farm story. Outdoor tables on lava get a wet-weather plan before anyone deposits. The chef is the same.',
+          'Sourcing-led plates. Producer names only after written verification. Hāmākua mushrooms when we have them in writing; otherwise the plate still sings without a fake farm story. Outdoor tables on lava get a wet-weather plan before anyone deposits. The chef is the same. Resort villas are on [private chef Kohala Coast](/kohala), [private chef Waikoloa](/waikoloa) and [Mauna Lani dinners](/mauna-lani).',
         ],
       },
       {
         h2: 'Hilo is a different day',
         paras: [
           'Hilo and Volcano are quote-only. East side is two-and-a-half to three hours from Kona. A same-day Kona–Hilo round trip is a logistics fantasy. We publish that instead of discovering it on your event night. East-side work gets a dedicated east-side day — never squeezed into a west-side dinner, never same-day Kona–Hilo.',
-          'Waimea / Kamuela is ranch country above the resorts: cooler elevation, a published Waimea surcharge, estate and ranch tables. Kaʻū and the south are an extended surcharge with advance notice. Honokaʻa and the Hāmākua coast are the same honesty. West-side villas are the default. If you are in Hilo, say so on the quote form and we price a dedicated day.',
+          'Waimea / Kamuela is ranch country above the resorts: cooler elevation, a published Waimea surcharge, estate and ranch tables. Kaʻū and the south are an extended surcharge with advance notice. Honokaʻa and the Hāmākua coast are the same honesty. West-side villas are the default. If you are in Hilo, say so on the quote form and we price a dedicated day. East-side and upcountry details: [Hilo town dinners](/hilo), [Volcano lodge dinners](/volcano), [private chef Waimea](/waimea) and [Honokaʻa coast dinners](/honokaa).',
         ],
       },
       {
