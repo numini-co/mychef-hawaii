@@ -29,7 +29,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogOahu',
     body: [
       'For the longer notes — Gold Coast counters, convention weeks, short-stay villas — read the journal.',
-      'New this month: [the Pearl Harbor tour guide](/blog/pearl-harbor-tour-guide) — free USS Arizona tickets and the $1 booking fee, the no-bag rule, hours, parking, the paid historic sites and a [private chef Honolulu](/private-chef) dinner after the visit. Recently: [the Oʻahu hiking guide](/blog/oahu-hiking-guide), [the Oʻahu snorkeling guide](/blog/oahu-snorkeling-guide) and [the Oʻahu family vacation guide](/blog/oahu-family-vacation-guide).',
+      'New this month: [the Oʻahu beaches guide](/blog/oahu-beaches-guide) — Waikīkī and Ala Moana, Kailua and Lanikai, the North Shore in summer and winter, the Ko Olina lagoons, lifeguards and shorebreak, and a [private chef Honolulu](/private-chef) dinner after the beach. Recently: [the Pearl Harbor tour guide](/blog/pearl-harbor-tour-guide), [the Oʻahu hiking guide](/blog/oahu-hiking-guide) and [the Oʻahu snorkeling guide](/blog/oahu-snorkeling-guide).',
     ],
   },
   maui: {
@@ -43,7 +43,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogMaui',
     body: [
       'Short posts from Wailea, Kīhei and West Maui kitchens: breakfast and lunch in the villa, cleanup, groceries at cost, and what goes on the written quote. The longer notes, including the Maui price guide, live in the journal.',
-      'New this month: [the Maui hiking guide](/blog/maui-hiking-guide) — ʻĪao Valley reservations, the Waiheʻe Ridge Trail, Haleakalā crater trails, Polipoli forest, altitude and mud, and a [personal chef Maui](/private-chef) dinner after the hike. Recently: [the Road to Hāna guide](/blog/road-to-hana-guide), [the Haleakalā sunrise guide](/blog/haleakala-sunrise-guide) and [the Maui snorkeling guide](/blog/maui-snorkeling-guide).',
+      'New this month: [the Maui beaches guide](/blog/maui-beaches-guide) — Kāʻanapali and Black Rock, Nāpili and Kapalua bays, Kīhei and Wailea, Mākena’s Big Beach fees and shorebreak, and a [personal chef Maui](/private-chef) dinner after the beach. Recently: [the Maui hiking guide](/blog/maui-hiking-guide), [the Road to Hāna guide](/blog/road-to-hana-guide) and [the Haleakalā sunrise guide](/blog/haleakala-sunrise-guide).',
     ],
   },
   kauai: {
@@ -57,7 +57,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogKauai',
     body: [
       'If you need the Hanalei-bridge weather note at length, the journal is the better page.',
-      'New this month: [the Nāpali Coast guide](/blog/napali-coast-guide) — boat, raft and summer kayak tours, air tours, Hāʻena and Kalalau access, Polihale, winter swell and a [personal chef Kauai](/private-chef) dinner after the coast. Recently: [the Kauaʻi hiking guide](/blog/kauai-hiking-guide), [the Kauaʻi snorkeling guide](/blog/kauai-snorkeling-guide) and [Kauaʻi in January](/blog/kauai-in-january-guide).',
+      'New this month: [the Waimea Canyon guide](/blog/waimea-canyon-guide) — the drive up, each lookout to Kalalau, fees, trails open after Hurricane Lowell, weather at 4,000 feet and a [personal chef Kauai](/private-chef) dinner after the canyon. Recently: [the Nāpali Coast guide](/blog/napali-coast-guide), [the Kauaʻi hiking guide](/blog/kauai-hiking-guide) and [the Kauaʻi snorkeling guide](/blog/kauai-snorkeling-guide).',
     ],
   },
   bigisland: {
@@ -71,7 +71,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogBigisland',
     body: [
       'West-side kitchens and Kohala travel show up in the shorter posts; the journal keeps the longer notes.',
-      'New this month: [the ʻAkaka Falls and Hilo waterfalls guide](/blog/akaka-falls-hilo-waterfalls-guide) — the loop trail, fees and card-only payment, Rainbow Falls and Boiling Pots, rain and river safety, and a [private chef Kona](/private-chef) dinner after the falls. Recently: [the Big Island beaches guide](/blog/big-island-beaches-guide), [the Hawaiʻi Volcanoes National Park guide](/blog/hawaii-volcanoes-national-park-guide) and [the Big Island itinerary guide](/blog/big-island-itinerary-guide).',
+      'New this month: [things to do in Kona](/blog/things-to-do-in-kona-guide) — Huliheʻe Palace, Puʻuhonua o Hōnaunau, Kealakekua Bay, Kahaluʻu, manta nights, coffee country and a [private chef Kona](/private-chef) dinner after the day. Recently: [the ʻAkaka Falls and Hilo waterfalls guide](/blog/akaka-falls-hilo-waterfalls-guide), [the Big Island beaches guide](/blog/big-island-beaches-guide) and [the Hawaiʻi Volcanoes National Park guide](/blog/hawaii-volcanoes-national-park-guide).',
       'Looking to book rather than read? Dinner prices, dinners from $165 a guest and signature dinners and Stay Chef days are on the [private chef Big Island](/) page, and staffed villa parties for ten to seventy-five are [Big Island catering](/catering).',
     ],
   },
