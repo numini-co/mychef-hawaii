@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-07T23:20:28Z</lastmod>
+    <lastmod>2026-12-08T23:19:27Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-07T23:20:28Z</lastmod>
+    <lastmod>2026-12-08T23:19:27Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -968,13 +968,19 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-hiking-guide</loc>
-    <lastmod>2026-12-07T23:20:28Z</lastmod>
+    <lastmod>2026-12-08T23:19:27Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/napali-coast-guide</loc>
-    <lastmod>2026-12-07T23:20:28Z</lastmod>
+    <lastmod>2026-12-08T23:19:27Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://kauai.mychef-hawaii.com/blog/waimea-canyon-guide</loc>
+    <lastmod>2026-12-08T23:20:16Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
