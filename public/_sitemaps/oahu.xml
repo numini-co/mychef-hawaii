@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-08T23:19:27Z</lastmod>
+    <lastmod>2026-12-09T23:19:11Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-08T23:19:27Z</lastmod>
+    <lastmod>2026-12-09T23:19:11Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -986,7 +986,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/oahu-family-vacation-guide</loc>
-    <lastmod>2026-12-07T23:20:28Z</lastmod>
+    <lastmod>2026-12-09T23:19:11Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -1010,7 +1010,13 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/oahu-beaches-guide</loc>
-    <lastmod>2026-12-08T23:20:16Z</lastmod>
+    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://oahu.mychef-hawaii.com/blog/things-to-do-in-oahu-guide</loc>
+    <lastmod>2026-12-09T23:19:49Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
