@@ -107,7 +107,7 @@ export const islandHomeLongform: Record<IslandId, { sections: CopySection[]; faq
       {
         h2: 'Private chef Maui — the Wailea villa week',
         paras: [
-          'Wailea is Maui’s signature resort-residence corridor: a hotel-zoned villa with a kitchen, December-through-March tightness, and the dinner we built the island around. This is not a communal resort chef’s table that seats you with strangers. It is your villa, your guest list, a menu designed that week. We run a same-day South Maui shop. You pick the catch; the plate follows the boat.',
+          'Wailea is Maui’s signature resort-residence corridor: a hotel-zoned villa with a kitchen, December-through-March tightness, and the dinner we built the island around. This is not a communal resort chef’s table that seats you with strangers. It is your villa, your guest list, a menu designed that week. We run a same-day South Maui shop. You pick the catch; the plate follows the boat. Villa weeks in the corridor are on [private chef Wailea Maui](/wailea).',
           'Signature dinners run $225–$375 a guest. Groceries sit inside Signature; on Stay Chef they bill at cost with receipts. Date Night for two starts from $750+. Stay Chef — a chef day from $1,550 — is the villa-week product. Peak Dec–Mar moves first. Ask early on the quote form.',
           'If the room grows past a household table, see [Maui catering](/catering) for staffed events. Wedding-week formats — welcome through recovery brunch as separate lines — are on [Maui wedding catering](/weddings), and the full price list is on [Maui private chef prices](/pricing).',
         ],
@@ -116,21 +116,21 @@ export const islandHomeLongform: Record<IslandId, { sections: CopySection[]; faq
         h2: 'Kāʻanapali / West Maui',
         paras: [
           'Kāʻanapali, Nāpili, and the West Maui residential strip are base zone. Traffic through the west side is planned into arrival, not discovered on an invoice. We cook in a hotel-zoned villa with a kitchen. We do not market a luxury-dining destination the town next door is not. People search Lahaina; we answer with the kitchens we actually enter.',
-          'The Maui food band does not change because you are on the west side instead of the south. $225–$375 a guest. Family Feast 6–8 is the usual order: shared plates, kids’ plates on request, one team. Condo kitchens are common between Kāʻanapali and Kapalua; constraints are stated on the written quote before anyone shops. Honokōwai multi-day chef days often beat a single halo night.',
+          'The Maui food band does not change because you are on the west side instead of the south. $225–$375 a guest. Family Feast 6–8 is the usual order: shared plates, kids’ plates on request, one team. Condo kitchens are common between Kāʻanapali and Kapalua; constraints are stated on the written quote before anyone shops. Honokōwai multi-day chef days often beat a single halo night. West-side kitchens: [private chef Kaanapali Maui](/kaanapali), [private chef in Nāpili, West Maui](/napili), [private chef in Honokōwai condos](/honokowai), and the shore overview [West Maui private chef houses](/west-maui).',
         ],
       },
       {
         h2: 'Kapalua estate nights',
         paras: [
-          'Kapalua is the northwest estate belt: dinners for two, family celebrations, wedding-week satellite nights. The northwest drive is included in the base zone. Romance tables and welcome dinners sit in the same kitchen standard as Wailea — different wind, same cleanup. Outdoor setups always carry a covered backup in writing before a deposit.',
+          'Kapalua is the northwest estate belt: dinners for two, family celebrations, wedding-week satellite nights. The northwest drive is included in the base zone. Romance tables and welcome dinners sit in the same kitchen standard as Wailea — different wind, same cleanup. Outdoor setups always carry a covered backup in writing before a deposit. Estate nights are on [private chef Kapalua Maui](/kapalua).',
           'Date Night from $750+ is a fixed evening, not a per-guest stack that punishes two people. Larger celebrations still use the $225–$375 signature band. Florals and photography are yours. The bar is a first-class add-on, not a hospitality fold-in — stack it on the same written total from the quote form.',
         ],
       },
       {
         h2: 'Makena / Kīhei kitchens',
         paras: [
-          'Makena sits just south of the Wailea resort-residence belt. Same base-zone rules. Quieter inventory. Same $225–$375 starting band. If you are in Makena you are not in a surcharge zone and you are not Upcountry. The chef day looks like a South Maui day: same-day South Maui shop, on site early, cook, serve, leave the kitchen cleaner than we found it.',
-          'Kīhei is the service-led neighbor — condos and vacation homes with kitchens, Family Feast 6–8 more often than a tasting halo. It is not a clone of a Wailea night. Kitchen limits are written on the quote. Upcountry surcharge from $75 covers Makawao, Kula, Haleakalā. Pāʻia and Haʻikū are quote-only; we will not stack those drives onto a South Maui dinner.',
+          'Makena sits just south of the Wailea resort-residence belt. Same base-zone rules. Quieter inventory. Same $225–$375 starting band. If you are in Makena you are not in a surcharge zone and you are not Upcountry. The chef day looks like a South Maui day: same-day South Maui shop, on site early, cook, serve, leave the kitchen cleaner than we found it. Makena houses are on [private chef Makena Maui](/makena).',
+          'Kīhei is the service-led neighbor — condos and vacation homes with kitchens, Family Feast 6–8 more often than a tasting halo. It is not a clone of a Wailea night. Kitchen limits are written on the quote. Upcountry surcharge from $75 covers Makawao, Kula, Haleakalā. Pāʻia and Haʻikū are quote-only; we will not stack those drives onto a South Maui dinner. Kīhei condos are on [private chef Kihei Maui](/kihei) and the shore overview is [South Maui private chef corridor](/south-maui); up the mountain, see [private chef in Upcountry Maui](/upcountry) and [private chef in Makawao, Upcountry](/makawao). Every base town and zone line is on [where our private chefs cook on Maui](/coverage).',
         ],
       },
       {
