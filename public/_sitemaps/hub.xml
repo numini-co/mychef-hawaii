@@ -998,7 +998,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1064,7 +1064,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1838,7 +1838,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/oahu-hiking-guide</loc>
-    <lastmod>2026-12-06T23:15:41Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -1856,7 +1856,13 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/things-to-do-in-oahu-guide</loc>
-    <lastmod>2026-12-09T23:19:49Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://oahu.mychef-hawaii.com/blog/diamond-head-hike-guide</loc>
+    <lastmod>2026-12-10T23:16:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -1958,7 +1964,7 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2024,7 +2030,7 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2726,7 +2732,7 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/blog/kahului-restaurants-central-maui-guide</loc>
-    <lastmod>2026-11-15T23:17:12Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -2822,7 +2828,13 @@
   </url>
   <url>
     <loc>https://maui.mychef-hawaii.com/blog/things-to-do-in-maui-guide</loc>
-    <lastmod>2026-12-09T23:19:49Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://maui.mychef-hawaii.com/blog/iao-valley-guide</loc>
+    <lastmod>2026-12-10T23:16:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -2912,7 +2924,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2978,7 +2990,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3728,7 +3740,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-snorkeling-guide</loc>
-    <lastmod>2026-12-07T23:20:28Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -3752,7 +3764,13 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/things-to-do-in-kauai-guide</loc>
-    <lastmod>2026-12-09T23:19:49Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://kauai.mychef-hawaii.com/blog/kauai-beaches-guide</loc>
+    <lastmod>2026-12-10T23:13:53Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -3842,7 +3860,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3908,7 +3926,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4724,7 +4742,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog/akaka-falls-hilo-waterfalls-guide</loc>
-    <lastmod>2026-12-07T23:22:45Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -4736,7 +4754,13 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog/things-to-do-on-big-island-guide</loc>
-    <lastmod>2026-12-09T23:19:49Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://bigisland.mychef-hawaii.com/blog/waipio-valley-guide</loc>
+    <lastmod>2026-12-10T23:16:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>

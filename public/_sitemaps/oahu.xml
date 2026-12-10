@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -998,7 +998,7 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/oahu-hiking-guide</loc>
-    <lastmod>2026-12-06T23:15:41Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -1016,7 +1016,13 @@
   </url>
   <url>
     <loc>https://oahu.mychef-hawaii.com/blog/things-to-do-in-oahu-guide</loc>
-    <lastmod>2026-12-09T23:19:49Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://oahu.mychef-hawaii.com/blog/diamond-head-hike-guide</loc>
+    <lastmod>2026-12-10T23:16:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>

@@ -3117,6 +3117,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/diamond-head-hike-guide', label: 'Diamond Head hike guide' },
         { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
         { path: '/blog/kahala-diamond-head-restaurants-guide', label: 'Kahala and Diamond Head restaurants guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
@@ -3487,8 +3488,143 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/diamond-head-hike-guide', label: 'Diamond Head hike guide' },
         { path: '/blog/oahu-beaches-guide', label: 'Oʻahu beaches guide' },
         { path: '/blog/pearl-harbor-tour-guide', label: 'Pearl Harbor tour guide' },
+        { path: '/private-chef', label: 'Private chef Honolulu' },
+        { path: '/catering', label: 'Oahu catering' },
+        { path: '/pricing', label: 'Oahu private chef cost' },
+        { path: '/', label: 'Private chef Oahu' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'diamond-head-hike-guide',
+      keyword: 'diamond head hike',
+      datePublished: '2026-12-11',
+      name: 'Diamond Head hike',
+      h1: 'Diamond Head hike — reservations, entry times, the trail and dinner after.',
+      title: 'Diamond Head Hike: Reservations, Times & Tips | myCHEF',
+      description:
+        'The Diamond Head hike on Oʻahu: how reservations and entry times work, fees, the trail to the summit, sunrise, what to bring and how to plan the day.',
+      lede:
+        'Lēʻahi, Diamond Head, is the most recognized landmark in Hawaiʻi and the hike most visitors do first on Oʻahu: a short, steep climb from the crater floor to old military lookouts above Waikīkī. It is also a hike you cannot simply turn up for. Non-residents need an entry reservation, and the time slots sell out on busy days. This guide explains how the Diamond Head reservation works, what the fees are, how long the trail takes, how to get there from Waikīkī and Kahala, and how to fit the morning into a day that ends with an easy dinner at the house. We do not sell tours or tickets; we cook dinner.',
+      photo: 'dinWaikiki',
+      body: [],
+      sections: [
+        {
+          heading: 'What the Diamond Head hike is',
+          paras: [
+            'Diamond Head State Monument covers more than 475 acres, including the inside and outer slopes of the crater. The crater was formed about 300,000 years ago in a single explosive eruption, and the ash cemented into the rock called tuff that you walk on along the trail.',
+            'The summit trail was built in 1908 as part of Oʻahu’s coastal defense system. From the trailhead on the crater floor to the summit is 0.8 mile, and it gains 560 feet. It starts on a concrete walkway, turns to natural tuff about 0.2 mile up, climbs a series of switchbacks, then finishes with steep stairs and a lit 225-foot tunnel into the Fire Control Station, completed in 1911. At the top are bunkers, a view of the 1917 lighthouse and the coast from Koko Head to Waiʻanae.',
+          ],
+        },
+        {
+          heading: 'How Diamond Head reservations work',
+          paras: [
+            'Since May 2022, non-residents need an entry reservation, and a parking reservation as well if they are driving in. Both are booked through the Hawaiʻi state parks online reservation system, up to 30 days in advance. Hawaiʻi residents with a state driver’s license or ID enter free without a reservation, but out-of-state guests travelling with a resident still need their own tickets.',
+            'Reservations are for an entry period, and you need to arrive within the first 30 minutes of it. Arrive later and you may be turned away or refused parking, and there are no refunds for no-shows or late arrivals. If you are visiting at a busy time of year, such as the holidays, book as soon as your dates are fixed, because popular morning slots can sell out.',
+          ],
+        },
+        {
+          heading: 'Fees and opening hours',
+          paras: [
+            'Entry is $5 a person for non-residents, and children three and under are free. Parking is $10 a vehicle for non-residents, and residents park free with ID. Payment is by credit card only.',
+            'The park is open from 6 a.m. to 6 p.m. daily. The last reservation is 4 p.m., you must be in and on the trail by 4:30 p.m., and the gates are locked at 6 p.m. with everyone out. The monument is closed on Christmas Day and New Year’s Day, and it can also close for storms; when that happens the state refunds affected reservations automatically, minus service charges.',
+          ],
+        },
+        {
+          heading: 'Best time of day to hike',
+          paras: [
+            'Early is best. The first entry period begins when the park opens at 6 a.m., and in winter, when sunrise on Oʻahu is close to 7 a.m., an early start can put you near the top around first light. Mornings are cooler, and the summit is less crowded than at midday, when the crater floor holds the heat and there is little shade on the trail.',
+            'Late afternoon is the other good window, with softer light over Waikīkī, but remember that the last entry is at 4 p.m. and the gates close at 6 p.m. More than 3,000 people visit on a typical day, so a booked early slot is the simplest way to keep the hike calm.',
+          ],
+        },
+        {
+          heading: 'The trail, step by step',
+          paras: [
+            'Allow 1.5 to 2 hours for the round trip, including time at the top. The first stretch is paved and gentle. The middle section is a natural surface with switchbacks across the inside of the crater, then the path steepens into stairs, passes through the tunnel and climbs into the old fire control station. The last tenth of a mile is all stairs and especially steep.',
+            'The facilities on the crater floor are accessible, but the summit trail is not; it is steep and uneven in places. Most children who walk comfortably manage it with breaks, and in winter the summit view sometimes includes passing humpback whales.',
+          ],
+        },
+        {
+          heading: 'Groups, families and sold-out days',
+          paras: [
+            'Every non-resident in your party needs an entry ticket, and one parking reservation covers one vehicle, so a car with five visitors aged four or older pays $25 for entry plus $10 for parking. Larger groups arriving in a hired van or bus are charged commercial vehicle fees of $25 for one to seven passengers, $50 for eight to 25 and $90 for 26 or more, and those vehicles need reservations too.',
+            'Walk-up entry is not available to non-residents, so if your preferred slot is sold out, look at another day or a later entry period rather than turning up and hoping. For a big family, book the earliest slot you can, agree a meeting point at the summit for the faster walkers, and let the slower group take the stairs at their own pace; nobody needs to rush a trail this short.',
+          ],
+        },
+        {
+          heading: 'What to bring and the rules',
+          paras: [
+            'Wear good walking shoes, bring water for everyone, and wear a hat and sunscreen; mineral sunscreen is the reef-friendly choice in Hawaiʻi for the beach afterwards. No pets are allowed in the park except service animals.',
+            'Stay on the trail, keep to the right on the narrow sections so people can pass, and leave nothing valuable in the car. A short safety video from Hawaiʻi’s first responders on the state parks page is worth watching before you go.',
+          ],
+        },
+        {
+          heading: 'Getting there from Waikīkī and Kahala',
+          paras: [
+            'The entrance is on the Kahala side of the crater, through a tunnel into the crater floor off Diamond Head Road. Most visitors drive or take a taxi or rideshare from Waikīkī, and some walk; walkers still need an entry reservation. Our [Waikīkī area page](/waikiki) and [Diamond Head area page](/diamond-head) cover dinners in the homes and condos around the crater.',
+            'The hike pairs well with a slow morning on the south shore. Many visitors hike first, then have breakfast in Kapahulu or Kaimukī, swim in Waikīkī or at Kahala in the late morning, and rest through the afternoon. Our [Kahala restaurants guide](/blog/kahala-diamond-head-restaurants-guide) covers places to eat nearby.',
+          ],
+        },
+        {
+          heading: 'Diamond Head and other Oʻahu hikes',
+          paras: [
+            'Diamond Head is the easiest famous hike on the island to plan because it is short, managed and close to town. If you want more, our [Oʻahu hiking guide](/blog/oahu-hiking-guide) covers ridge and valley trails with safety notes, and our [things to do in Oʻahu guide](/blog/things-to-do-in-oahu-guide) shows how to fit Pearl Harbor, Hanauma Bay and the North Shore around it, each with its own booking window.',
+            'A useful pattern for a week: one booked sight a morning, with Diamond Head early in the trip while everyone is still on mainland time and awake before dawn.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the day',
+          paras: [
+            'A dawn hike means an early night. A [private chef Honolulu](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which morning is your Diamond Head slot and we will keep that evening relaxed and early.',
+            'For a birthday, a reunion or a group of ten or more sharing a big house, [Oahu catering](/catering) adds servers and a sous-chef, with a family-style table, a buffet or a grill on the lawn. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, start with [private chef Oahu](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Oʻahu are published at $195–$290 a guest with groceries included, for a minimum party of six, and a simpler menu for eight or more runs $145–$195 a guest. Stay Chef days start from $1,250 for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $275 a person a day.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Oahu private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a reservation to hike Diamond Head?',
+          a: 'Yes, if you are not a Hawaiʻi resident. Non-residents need an entry reservation, plus a parking reservation if driving in, booked online through the state parks system up to 30 days ahead. Residents with a Hawaiʻi ID enter free.',
+        },
+        {
+          q: 'How much does the Diamond Head hike cost?',
+          a: 'Entry is $5 a person for non-residents, children three and under are free, and parking is $10 a vehicle. Payment is by credit card only.',
+        },
+        {
+          q: 'How long does the Diamond Head hike take?',
+          a: 'Allow 1.5 to 2 hours round trip. The trail is 0.8 mile each way from the trailhead to the summit and gains 560 feet, finishing with steep stairs and a tunnel.',
+        },
+        {
+          q: 'What are the Diamond Head hours?',
+          a: 'The park is open from 6 a.m. to 6 p.m. daily. The last reservation is 4 p.m., you must be on the trail by 4:30 p.m., and it is closed on Christmas Day and New Year’s Day.',
+        },
+        {
+          q: 'Can you see sunrise from Diamond Head?',
+          a: 'Sometimes. The park opens at 6 a.m., so in winter, when sunrise is close to 7 a.m., an early entry can get you near the summit around first light. In summer, sunrise comes before the gates open.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Diamond Head morning?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Oʻahu are $195–$290 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/oahu-hiking-guide', label: 'Oʻahu hiking guide' },
+        { path: '/blog/things-to-do-in-oahu-guide', label: 'Things to do in Oʻahu' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/catering', label: 'Oahu catering' },
         { path: '/pricing', label: 'Oahu private chef cost' },
@@ -5258,6 +5394,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/iao-valley-guide', label: 'ʻĪao Valley guide' },
         { path: '/blog/makawao-restaurants-upcountry-maui-guide', label: 'Makawao restaurants guide' },
         { path: '/blog/maui-grocery-stores-villa-guide', label: 'Maui grocery stores guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
@@ -7191,8 +7328,137 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/iao-valley-guide', label: 'ʻĪao Valley guide' },
         { path: '/blog/maui-beaches-guide', label: 'Maui beaches guide' },
         { path: '/blog/road-to-hana-guide', label: 'Road to Hāna guide' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/', label: 'Private chef Maui' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'iao-valley-guide',
+      keyword: 'iao valley',
+      datePublished: '2026-12-11',
+      name: 'ʻĪao Valley',
+      h1: 'Iao Valley — reservations, the ʻĪao Needle walk, Wailuku and dinner after.',
+      title: 'Iao Valley State Monument: Reservations & Tips | myCHEF',
+      description:
+        'Iao Valley on Maui: how the State Monument reservation works, fees and hours, the ʻĪao Needle walk, history, rain, Wailuku nearby and how to plan the day.',
+      lede:
+        'ʻĪao Valley cuts deep into the West Maui Mountains above Wailuku, and at its heart stands Kūkaʻemoku, the ʻĪao Needle, a green spire that rises 1,200 feet from the valley floor. It is one of the shortest big sights on Maui, a paved walk rather than a hike, and one of the most meaningful, the site of a battle that changed the island’s history. Since reservations became required for visitors, it is also a sight you have to book. This guide explains how the ʻĪao Valley reservation works, the fees and hours, what you see on the walk, how rain changes the day and how to pair it with Wailuku and Central Maui so the evening stays easy. We do not sell tours or tickets; we cook dinner.',
+      photo: 'dinUpcountry',
+      body: [],
+      sections: [
+        {
+          heading: 'What ʻĪao Valley is',
+          paras: [
+            'ʻĪao Valley State Monument sits at the end of the road that climbs west out of Wailuku into the mountains. The valley is rich in cultural and spiritual values for Native Hawaiians. In 1790 it was the site of the battle of Kepaniwai, where the forces of Kamehameha I defeated the Maui army, a turning point on the way to the unification of the islands.',
+            'A paved 0.6-mile walk leads to a viewpoint of Kūkaʻemoku, an erosional feature carved by the stream and the rain, and a short loop through an ethnobotanical garden introduces plants that the first Hawaiians brought with them. Treat the place with respect: stay on the paths and out of areas that are signed closed.',
+          ],
+        },
+        {
+          heading: 'How ʻĪao Valley reservations work',
+          paras: [
+            'Out-of-state visitors need an advance reservation for entry and, if driving in, for parking. Both are booked online through the Hawaiʻi state parks reservation system, up to 30 days in advance. Anyone who arrives without a reservation is turned away, except Hawaiʻi residents with a valid state driver’s license or ID, who enter free.',
+            'If you are travelling with friends or family who live in Hawaiʻi, your out-of-state guests still need entry tickets; residents never pay for parking. Arrive within the first 30 minutes of your reservation period, because later arrivals may be refused entry or parking, and there are no refunds for no-shows or late arrivals.',
+          ],
+        },
+        {
+          heading: 'Fees and opening hours',
+          paras: [
+            'Entry is $5 a person for non-residents, and children three and under are free. Parking is $10 a vehicle for non-residents. A car of four visitors therefore pays $10 for parking plus $5 for each adult.',
+            'The park is open from 7 a.m. to 6 p.m. daily. Reservations begin at 7 a.m., the last reservation is at 4:30 p.m., and you must enter by 5 p.m. The park can close at short notice for heavy rain or maintenance, so check the state parks notices the evening before.',
+          ],
+        },
+        {
+          heading: 'The walk to the ʻĪao Needle',
+          paras: [
+            'From the parking area, the paved path climbs gently with steps to a lookout facing Kūkaʻemoku and the green walls of the valley behind it. Allow about an hour, including the garden loop and time at the lookout; most visitors spend less. The path is short enough for grandparents and small children, though there are steps in places.',
+            'Clouds often sit on the peaks by late morning, so the clearest views of the Needle usually come early. Bring a light rain layer whatever the forecast, because the valley is far wetter than the sunny coast at Kīhei or Kāʻanapali.',
+          ],
+        },
+        {
+          heading: 'When to go',
+          paras: [
+            'The first reservation period at 7 a.m. is the calmest time of day, with cooler air, fewer people and the best chance of seeing the Needle before cloud settles on the peaks. Late afternoon slots are quieter again, but the last reservation is 4:30 p.m., so do not leave it to the end of a long beach day.',
+            'Weekends and holiday weeks are busier, and the park can sell out at popular times, so book once your dates are fixed. ʻĪao suits every age: the walk is short and paved, which makes it one of the few major Maui sights that grandparents, toddlers in carriers and guests who do not hike can all enjoy together. Allow time for the drive, as traffic through Kahului and Wailuku can be slow at rush hour.',
+          ],
+        },
+        {
+          heading: 'Rain, the stream and safety',
+          paras: [
+            'ʻĪao Stream runs through the park, and like every stream in the West Maui Mountains it can rise fast after rain upstream. Do not cross or play in the stream where signs say not to, and leave immediately if the water turns brown or starts rising. Weather refunds are generally given only when the state officially closes the park, not for a rainy day.',
+            'Stay on the paths, keep children close near the stream and rock walls, and leave nothing valuable in the car.',
+            'Pack water, a light rain jacket and shoes with grip, because the paths and steps can be wet and slippery. Mosquitoes are common in the damp valley, so insect repellent helps. There is little in the way of food inside the park, so plan lunch in Wailuku or Kahului before or after.',
+          ],
+        },
+        {
+          heading: 'Wailuku and Central Maui around the visit',
+          paras: [
+            'ʻĪao is a short drive from Wailuku, the county seat, which has small local restaurants, shops and history on and around Market Street. On the way up the valley road, Kepaniwai Park and Heritage Gardens, a county park, has gardens and pavilions reflecting the cultures that settled Maui. In Wailuku, the Bailey House Museum of the Maui Historical Society holds collections on the island’s history; check its hours before you go.',
+            'Kahului, with the airport and the island’s big grocery stores, is just below, and Waikapū with the Maui Tropical Plantation is a few minutes south. Our [Kahului restaurants guide](/blog/kahului-restaurants-central-maui-guide) covers where to eat in Central Maui, and our [Waikapū area page](/waikapu) covers dinners at homes on that side of the isthmus.',
+          ],
+        },
+        {
+          heading: 'How to fit ʻĪao into a Maui week',
+          paras: [
+            'Because ʻĪao is close to the airport, many visitors book it on arrival or departure day, with a slot timed around the flight and a stop at the grocery stores in Kahului. Others combine it with an Upcountry afternoon or a morning in Wailuku, then head back to the coast for the beach.',
+            'Our [things to do in Maui guide](/blog/things-to-do-in-maui-guide) shows how ʻĪao fits alongside Haleakalā, the Road to Hāna and the beaches, and our [Maui hiking guide](/blog/maui-hiking-guide) covers longer walks if the valley leaves you wanting more.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the day',
+          paras: [
+            'Even a short park visit takes most of a day once you add the drive across the island and lunch. A [personal chef Maui](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai at sunset, and the kitchen is cleaned before we leave. On an arrival day, we can have dinner ready the first night so nobody has to shop or cook.',
+            'For a reunion, a birthday or a group of ten or more, [Maui catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour, on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Maui](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $350 a person a day. Upcountry addresses carry a published travel line from $75.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us your arrival time and park days and we will plan dinners around them. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a reservation for Iao Valley?',
+          a: 'Yes, if you are not a Hawaiʻi resident. Entry, and parking if you drive in, must be booked online through the state parks system, up to 30 days ahead. Visitors without a reservation are turned away; residents with a Hawaiʻi ID enter free.',
+        },
+        {
+          q: 'How much does Iao Valley cost?',
+          a: 'Entry is $5 a person for non-residents, children three and under are free, and parking is $10 a vehicle.',
+        },
+        {
+          q: 'What are the Iao Valley hours?',
+          a: 'The park is open from 7 a.m. to 6 p.m. daily. The last reservation is at 4:30 p.m. and you must enter by 5 p.m. Arrive within the first 30 minutes of your slot.',
+        },
+        {
+          q: 'How long is the walk to the Iao Needle?',
+          a: 'The paved walk to the viewpoint is 0.6 mile, with some steps. Most visitors spend under an hour, including the ethnobotanical garden loop.',
+        },
+        {
+          q: 'Is Iao Valley worth visiting in the rain?',
+          a: 'Light showers are common and the valley is beautiful when wet, but heavy rain can close the park and raise the stream quickly. Check state park notices the evening before, and go early for the clearest view.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a day at Iao Valley?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your villa that evening. Signature dinners on Maui are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/things-to-do-in-maui-guide', label: 'Things to do in Maui' },
+        { path: '/blog/kahului-restaurants-central-maui-guide', label: 'Kahului restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
         { path: '/catering', label: 'Maui catering' },
         { path: '/pricing', label: 'Maui private chef cost' },
@@ -9926,6 +10192,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-beaches-guide', label: 'Kauaʻi beaches guide' },
         { path: '/blog/napali-coast-guide', label: 'Nāpali Coast guide' },
         { path: '/blog/kauai-hiking-guide', label: 'Kauaʻi hiking guide' },
         { path: '/blog/kauai-in-january-guide', label: 'Kauaʻi in January guide' },
@@ -10424,8 +10691,143 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kauai-beaches-guide', label: 'Kauaʻi beaches guide' },
         { path: '/blog/waimea-canyon-guide', label: 'Waimea Canyon guide' },
         { path: '/blog/napali-coast-guide', label: 'Nāpali Coast guide' },
+        { path: '/private-chef', label: 'Personal chef Kauai' },
+        { path: '/catering', label: 'Kauai catering' },
+        { path: '/pricing', label: 'Kauai private chef cost' },
+        { path: '/', label: 'Private chef Kauai' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'kauai-beaches-guide',
+      keyword: 'kauai beaches',
+      datePublished: '2026-12-11',
+      name: 'Kauaʻi beaches',
+      h1: 'Kauai beaches — the best beaches by shore and season, and dinner after.',
+      title: 'Kauai Beaches: The Best Beaches by Shore & Season | myCHEF',
+      description:
+        'Kauai beaches by shore and season: Hanalei, ʻAnini and Kēʻē, Lydgate and Kalapakī, Poʻipū and Salt Pond, the West Side, lifeguards, safety and planning.',
+      lede:
+        'Kauaʻi has some of the most beautiful beaches in Hawaiʻi and some of the most dangerous. There are few resort lagoons and long stretches of open coast, and the swell decides which beaches are safe on any given day. The trick to the best beaches in Kauai is matching the shore to the season and the morning. This guide goes round the island shore by shore, explains how winter and summer change each side, flags the beaches that look calm but are not, covers the reservation you need at the end of the North Shore road and shows how to plan beach days so the evenings stay easy. We do not sell tours or rentals; we cook dinner.',
+      photo: 'cellAnahola',
+      body: [],
+      sections: [
+        {
+          heading: 'How the seasons change Kauaʻi beaches',
+          paras: [
+            'Kauaʻi is round, and every coast faces a different swell. From roughly November through March, big north and northwest swells reach the North Shore, and on large days the beaches from Hanalei to Hāʻena can be dangerous even for strong swimmers. In those months the South Shore around Poʻipū is usually calmer and sunnier. In summer the pattern reverses: the North Shore often turns glassy, and south swells can bring surf to Poʻipū.',
+            'The east side faces the trade winds all year, so it is often breezy with choppier water. Whatever the season, go in the morning, before the wind builds, and choose a beach with a lifeguard when you can.',
+          ],
+        },
+        {
+          heading: 'Lifeguards and beach safety',
+          paras: [
+            'The Hawaiʻi Beach Safety site lists Kauaʻi’s guarded beaches with current conditions, including Poʻipū and Salt Pond on the south and west, Lydgate on the east, and Hanalei, Hāʻena and Kēʻē on the north. Read the warning signs at the tower, ask the lifeguard before going in, and never turn your back on the ocean.',
+            'Many of the island’s most photographed beaches have no lifeguard, strong currents and sudden shore break. If you are unsure, watch the water for a while first; if waves are breaking hard on the sand or people are not swimming, it is a beach day for the sand, not the water.',
+          ],
+        },
+        {
+          heading: 'North Shore beaches',
+          paras: [
+            'Hanalei Bay is the North Shore’s great curve of sand, with mountains behind it and the town’s cafés a short walk away. In summer it is one of the best swimming and paddling bays on the island; in winter, watch the surf from the beach. ʻAnini, between Kīlauea and Princeville, has a long fringing reef with shallow, sheltered water inside it, which makes it a favorite for families on calm days.',
+            'Tunnels, also called Makua, and Kēʻē Beach at the very end of the road are the summer snorkeling beaches, with reefs that calm on flat days. Lumahaʻi, between Hanalei and Hāʻena, is one of the most beautiful beaches in Hawaiʻi and also one of the most dangerous; enjoy it from the sand. Our [Hanalei area page](/hanalei) and [Hāʻena area page](/haena) cover dinners at homes on that side.',
+          ],
+        },
+        {
+          heading: 'Kēʻē and the Hāʻena reservation',
+          paras: [
+            'Kēʻē Beach lies inside Hāʻena State Park, and out-of-state visitors need an advance reservation through the Go Hāʻena system, opening 30 days ahead. Entry is $5 a person, children three and under are free, and parking is $10 a vehicle, or a shuttle reservation instead of parking.',
+            'After Hurricane Lowell, Hāʻena State Park reopened on 15 October 2026, and day hikes to Hanakāpīʻai resumed. Conditions on the North Shore can change after heavy rain, so check the state parks notices the evening before. Our [Nāpali Coast guide](/blog/napali-coast-guide) covers the trail that starts beside the beach.',
+          ],
+        },
+        {
+          heading: 'East side beaches',
+          paras: [
+            'On the Coconut Coast, Lydgate Beach Park in Wailua has large rock-walled ponds built to break the surf, so children can swim and float with a mask in protected water even on days when the open coast is rough. It sits between Līhuʻe and Kapaʻa, which makes it an easy stop on an arrival or departure day.',
+            'In Līhuʻe, Kalapakī Beach sits in a sheltered bay beside Nāwiliwili Harbor and suits paddling and an easy swim on calm days. North of Kapaʻa, the coastal path runs past quieter beaches with trade-wind swell, better for walking than swimming. Our [Kapaʻa area page](/kapaa) and [Anahola area page](/anahola) cover rentals on this coast.',
+          ],
+        },
+        {
+          heading: 'South Shore beaches around Poʻipū',
+          paras: [
+            'Poʻipū Beach Park is the easiest beach on the island for a first swim. Lifeguards are on duty daily, and a shallow, rock-sheltered area that families call Baby Beach suits small children. Green sea turtles feed on the reef, and Hawaiian monk seals regularly haul out on this stretch, so watch for roped-off areas.',
+            'East of the resort, Shipwreck Beach is a long sandy beach better known for bodyboarding, walking and the coastal trail than for gentle swimming, because the shore break can be heavy. Our [Poʻipū area page](/poipu) covers villa dinners on the South Shore, and our [Poʻipū restaurants guide](/blog/poipu-restaurants-dining-guide) covers breakfast and lunch nearby.',
+          ],
+        },
+        {
+          heading: 'West Side beaches',
+          paras: [
+            'Near Hanapēpē, Salt Pond Beach Park has a rocky reef that shelters part of the beach, which makes it a calm-water option for families on the drive to Waimea Canyon. Further west, the long beaches past Kekaha are wide, sunny and often wild, with strong currents; they are for walking and sunsets more than swimming.',
+            'At the end of the road, Polihale State Park was still listed as closed in the state’s November notices after Hurricane Lowell. Its access is a long, unimproved dirt road that can flood, many rental car agreements prohibit driving it, and there are no lifeguards. Check the state park notices before planning it. Our [Waimea Canyon guide](/blog/waimea-canyon-guide) covers the rest of a West Side day.',
+          ],
+        },
+        {
+          heading: 'Turtles, seals and reef-safe habits',
+          paras: [
+            'Give green sea turtles at least 10 feet, as NOAA recommends, and never touch, chase or feed them. NOAA asks people to stay at least 50 feet from Hawaiian monk seals, and much further from mothers with pups. Volunteers sometimes rope off a resting seal; stay outside the rope.',
+            'Hawaiʻi bans the sale of sunscreens containing oxybenzone and octinoxate, so pack a mineral one, and never stand on coral or take sand, shells or rock. Park only in marked spaces and leave nothing valuable in the car at beach lots.',
+          ],
+        },
+        {
+          heading: 'Planning a beach week',
+          paras: [
+            'In winter, base the beach days on the South Shore and treat the North Shore as a place to watch big surf, visit Hanalei town and walk the sand. In summer, the North Shore beaches take over for swimming and snorkeling, and the South Shore is the backup on swell days. One beach a morning is plenty; the sun and wind tire people more than they expect.',
+            'Our [Kauaʻi snorkeling guide](/blog/kauai-snorkeling-guide) covers reefs by shore, and our [things to do in Kauaʻi guide](/blog/things-to-do-in-kauai-guide) shows how beach days fit alongside the canyon and the Nāpali Coast.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the beach',
+          paras: [
+            'A long beach day ends with a group that is sandy, happy and tired, and Kauaʻi’s restaurants fill early. A [personal chef Kauai](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a reunion, a birthday or a group of ten or more, [Kauai catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Kauai](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Kauaʻi are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two is $975–$1,425 per event. Princeville and Poʻipū add a published travel line of $50–$75, and the far North Shore is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Kauai private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which days are beach days and we will plan dinner around them. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'What are the best beaches in Kauai?',
+          a: 'Hanalei Bay, ʻAnini, Tunnels and Kēʻē on the North Shore in summer; Poʻipū Beach Park and Salt Pond on the south and west in winter; and Lydgate’s protected ponds on the east side all year.',
+        },
+        {
+          q: 'Which Kauai beaches are safest for swimming?',
+          a: 'Choose a guarded beach on the calm side for the season: Poʻipū Beach Park, Salt Pond and Lydgate are reliable choices for families, and Hanalei and ʻAnini on calm summer days. Always ask the lifeguard first.',
+        },
+        {
+          q: 'When is the best time for Kauai beaches?',
+          a: 'Summer for the North Shore, when the water often turns glassy, and winter for the South Shore around Poʻipū, which is usually calmer and sunnier from roughly November through March.',
+        },
+        {
+          q: 'Do you need a reservation for Kēʻē Beach?',
+          a: 'Yes, for out-of-state visitors. Kēʻē is inside Hāʻena State Park, booked through Go Hāʻena up to 30 days ahead: $5 a person plus $10 parking, or a shuttle reservation.',
+        },
+        {
+          q: 'Is Polihale Beach open?',
+          a: 'Polihale State Park was still listed as closed in the state’s November 2026 notices after Hurricane Lowell. Check the state park notices before you go; the dirt access road and lack of lifeguards also need planning.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Kauai beach day?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Kauaʻi are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/kauai-snorkeling-guide', label: 'Kauaʻi snorkeling guide' },
+        { path: '/blog/things-to-do-in-kauai-guide', label: 'Things to do in Kauaʻi' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -13877,6 +14279,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/waipio-valley-guide', label: 'Waipiʻo Valley guide' },
         { path: '/blog/hilo-restaurants-dining-guide', label: 'Hilo restaurants guide' },
         { path: '/blog/hawaii-volcanoes-national-park-guide', label: 'Hawaiʻi Volcanoes National Park guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
@@ -14139,8 +14542,145 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/waipio-valley-guide', label: 'Waipiʻo Valley guide' },
         { path: '/blog/big-island-itinerary-guide', label: 'Big Island itinerary guide' },
         { path: '/blog/things-to-do-in-kona-guide', label: 'Things to do in Kona' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
+        { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'waipio-valley-guide',
+      keyword: 'waipio valley',
+      datePublished: '2026-12-11',
+      name: 'Waipiʻo Valley',
+      h1: 'Waipio Valley — the lookout, the 2026 road rules, Honokaʻa and dinner after.',
+      title: 'Waipio Valley: Lookout, Access Rules & Day Plan | myCHEF',
+      description:
+        'Waipio Valley on the Big Island: what you can see from the lookout, who may use the valley road under 2026 county rules, tours, Honokaʻa and a day plan.',
+      lede:
+        'Waipiʻo, the Valley of the Kings, is the great valley of the Hāmākua Coast: about a mile wide at the sea and six miles deep, with sheer green walls, taro patches on the floor and a black sand beach at the mouth. It was home to early Hawaiian rulers and remains a working, lived-in valley. For visitors it has also become one of the most misunderstood sights on the Big Island, because the steep road into the valley has been under county emergency rules since 2022. This guide explains what you can see from the lookout, who may use the road under the current rules, how tours work, what else to do on the Hāmākua side and how to plan the day so the evening stays easy. We do not sell tours or tickets; we cook dinner.',
+      photo: 'dinHonokaa',
+      body: [],
+      sections: [
+        {
+          heading: 'Where Waipiʻo is',
+          paras: [
+            'Waipiʻo sits at the northern end of the Hāmākua Coast, at the end of the highway past Honokaʻa in the small community of Kukuihaele. From Waimea the drive takes you down through ranch country to Honokaʻa, and from Hilo the Hāmākua highway runs north past gulches, waterfalls and old sugar towns.',
+            'From the Kona and Kohala resorts, Waipiʻo is a full day out: across to Waimea, down to Honokaʻa and back the same way, or a loop back through Hilo for a much longer day. Plan it as the one big drive of the week rather than an afternoon add-on.',
+          ],
+        },
+        {
+          heading: 'The Waipiʻo Valley lookout',
+          paras: [
+            'For most visitors, Waipiʻo is the view from the rim, and it is free and open to everyone, with no permit or booking needed. The lookout at the end of the road is a county park with a pavilion and restrooms. It looks down the length of the valley mouth, the black sand beach and the cliffs running north toward Waimanu.',
+            'Weekends are busiest, and the small lot can fill by mid-morning, so arrive early. The view is often clearest in the morning before clouds build on the cliffs, and after rain you may see waterfalls on the far valley walls.',
+          ],
+        },
+        {
+          heading: 'Who may use the valley road in 2026',
+          paras: [
+            'Waipiʻo Valley Road is a narrow four-wheel-drive county road, the only way into and out of the valley, and it has been closed to the public under county emergency rules first adopted on 15 September 2022. The Mayor renews the declaration roughly every two months. The current one runs from 2 November through 31 December 2026, and the traffic emergency zone behind it continues until 25 February 2027.',
+            'The rules prohibit all pedestrians, uncovered vehicles including ATVs, and horseback access on the road. Vehicle access is limited to Hawaiʻi County residents, permitted licensed and insured tour operators, and Native Hawaiians exercising traditional and customary rights. Residents must drive a low-range four-wheel-drive vehicle, kept in four-wheel drive the whole way; all-wheel drive does not count. The road closes completely during significant weather.',
+            'In practice, a visitor cannot walk down or drive down, even in a rented four-wheel drive. The only way to the valley floor for most guests is a permitted tour.',
+          ],
+        },
+        {
+          heading: 'Tours to the valley floor',
+          paras: [
+            'Tour operators need a permit from the Mayor’s office, valid for four months at a time, so the number of operators can change. As of December 2026, travel guides list a single commercial tour running guided rides down to the valley floor, with stops among taro patches, streams and farms. Confirm that any operator you book holds a current county permit.',
+            'Camping permits for the valley remain suspended, and the trails beyond the valley floor cannot be reached on foot because the road is closed to pedestrians. Treat the valley as private, farmed land: stay with your guide and do not wander onto taro patches or into homesteads.',
+          ],
+        },
+        {
+          heading: 'Honokaʻa and the Hāmākua Coast',
+          paras: [
+            'Honokaʻa, a short drive before the lookout, is an old plantation town with a main street of local cafés, bakeries and small shops, and a good place for lunch on a Waipiʻo day. Our [Honokaʻa area page](/honokaa) covers dinners at homes on the Hāmākua side.',
+            'On the way to or from Hilo, the Hāmākua highway passes ʻAkaka Falls State Park and the gulches of the old sugar coast. Our [ʻAkaka Falls and Hilo waterfalls guide](/blog/akaka-falls-hilo-waterfalls-guide) covers the reservations and hours there.',
+          ],
+        },
+        {
+          heading: 'Waimea and North Kohala on the same trip',
+          paras: [
+            'From the Kohala Coast, many visitors go up through Waimea, stop for lunch or the Saturday market, and continue to Honokaʻa and the lookout. Waimea is cooler and often cloudy, so bring a layer. Our [Waimea area page](/waimea) covers dinners in ranch country.',
+            'At the other end of the Kohala Mountains, the Pololū Valley lookout at the end of the road past Hāwī is the mirror image of Waipiʻo, a smaller valley with a black stone beach; check the current trail and parking guidance before planning a hike down. Our [things to do on the Big Island guide](/blog/things-to-do-on-big-island-guide) shows how both fit around the island’s other big days.',
+          ],
+        },
+        {
+          heading: 'What to bring',
+          paras: [
+            'Pack a rain jacket and a warm layer, because the Hāmākua side and Waimea are often cool, wet and windy even when Kona is hot and dry. Bring water and snacks for the drive, binoculars if you have them, and a full tank of fuel before you leave the resort area, as there are long stretches of highway between towns.',
+            'The lookout has restrooms and a pavilion; plan lunch in Honokaʻa or Waimea. If you have booked a valley tour, follow the operator’s instructions on meeting point, clothing and footwear, and arrive early, because parking near the rim is limited.',
+            'From Hilo, the trip runs the other way along the Hāmākua Coast, and it pairs naturally with ʻAkaka Falls on the same day. Our [Hilo area page](/hilo) covers dinners on the east side.',
+          ],
+        },
+        {
+          heading: 'Weather and safety',
+          paras: [
+            'The Hāmākua side gets far more rain than Kona. Showers come and go, and the valley often looks best right after rain. Never cross a rising stream, and respect closed gates, private property and no-trespassing signs along the coast.',
+            'Keep to marked parking at the lookout and in Honokaʻa, leave nothing valuable in the car, and keep children back from the edge at the rim, where the drop is sheer.',
+          ],
+        },
+        {
+          heading: 'A day plan from the Kohala Coast',
+          paras: [
+            'Leave the resort after breakfast and drive up to Waimea, then on to Honokaʻa for coffee and the lookout before the clouds arrive. Take a booked valley tour if you want to go down, have lunch in Honokaʻa, and return the same way by mid-afternoon, with a stop in Waimea if there is time.',
+            'You will be back before dark, tired from the drive and the altitude changes. That is the evening to have dinner at the house rather than drive out again.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the day',
+          paras: [
+            'A [private chef Kona](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your Waipiʻo drive and we will time dinner for your return.',
+            'For a reunion, a birthday or a group of ten or more, [Big Island catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the west side, start with [private chef Big Island](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Hawaiʻi Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825 per event, and a vacation chef across several days starts from $300 a person a day. Addresses outside the Kona–Kohala corridor carry a published travel line from $75, and the east side, including Hilo, is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Is Waipio Valley open to visitors?',
+          a: 'The lookout on the rim is free and open to everyone. The road into the valley is closed to visitors under county emergency rules; the valley floor can only be reached on a permitted tour.',
+        },
+        {
+          q: 'Can you walk down into Waipio Valley?',
+          a: 'No. The county rules prohibit all pedestrians on Waipiʻo Valley Road, as well as ATVs and horseback access, with no exception for hikers.',
+        },
+        {
+          q: 'Can I drive my rental car into Waipio Valley?',
+          a: 'No. Vehicle access is limited to Hawaiʻi County residents in low-range four-wheel-drive vehicles, permitted tour operators and Native Hawaiians exercising traditional rights. A rented four-wheel drive does not change that.',
+        },
+        {
+          q: 'How long are the Waipio Valley road rules in place?',
+          a: 'The current declaration runs from 2 November through 31 December 2026, and the traffic emergency zone continues until 25 February 2027. The county has renewed the rules about every two months since 2022.',
+        },
+        {
+          q: 'How far is Waipio Valley from Kona?',
+          a: 'It is a full day trip from the Kona and Kohala resorts, driving through Waimea and Honokaʻa to Kukuihaele. Plan it as the main outing of the day.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Waipio day?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Hawaiʻi Island are $210–$325 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/things-to-do-on-big-island-guide', label: 'Things to do on the Big Island' },
+        { path: '/blog/akaka-falls-hilo-waterfalls-guide', label: 'ʻAkaka Falls and Hilo waterfalls guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },
         { path: '/pricing', label: 'Big Island private chef cost' },
