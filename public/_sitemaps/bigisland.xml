@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-09T23:19:11Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1028,7 +1028,7 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog/akaka-falls-hilo-waterfalls-guide</loc>
-    <lastmod>2026-12-07T23:22:45Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -1040,7 +1040,13 @@
   </url>
   <url>
     <loc>https://bigisland.mychef-hawaii.com/blog/things-to-do-on-big-island-guide</loc>
-    <lastmod>2026-12-09T23:19:49Z</lastmod>
+    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://bigisland.mychef-hawaii.com/blog/waipio-valley-guide</loc>
+    <lastmod>2026-12-10T23:16:19Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
