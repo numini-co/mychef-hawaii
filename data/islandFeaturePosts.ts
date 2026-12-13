@@ -1620,6 +1620,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/hanauma-bay-guide', label: 'Hanauma Bay guide' },
         { path: '/blog/oahu-family-vacation-guide', label: 'Oʻahu family vacation guide' },
         { path: '/blog/oahu-sunset-dinner-guide', label: 'Oʻahu sunset dinner guide' },
         { path: '/blog/kahala-diamond-head-restaurants-guide', label: 'Kahala restaurants guide' },
@@ -2995,6 +2996,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/hanauma-bay-guide', label: 'Hanauma Bay guide' },
         { path: '/blog/oahu-beaches-guide', label: 'Oʻahu beaches guide' },
         { path: '/blog/oahu-hiking-guide', label: 'Oʻahu hiking guide' },
         { path: '/blog/oahu-family-vacation-guide', label: 'Oʻahu family vacation guide' },
@@ -3631,6 +3633,140 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         { path: '/', label: 'Private chef Oahu' },
       ],
     },
+    {
+      feature: true,
+      slug: 'hanauma-bay-guide',
+      keyword: 'hanauma bay',
+      datePublished: '2026-12-14',
+      name: 'Hanauma Bay',
+      h1: 'Hanauma Bay — reservations, fees, hours, snorkeling and dinner after.',
+      title: 'Hanauma Bay: Reservations, Fees, Hours & Tips | myCHEF',
+      description:
+        'Hanauma Bay on Oʻahu: how the 7 a.m. reservations work, fees and parking, open days, the video, snorkeling the reef and how to plan the morning.',
+      lede:
+        'Hanauma Bay is the curved, reef-filled bay below Koko Head at the east end of Honolulu, and for many families it is the first real snorkel of their lives. It is also one of the most managed beaches in Hawaiʻi. The nature preserve opens only five days a week, non-residents book a timed entry two days ahead, everyone watches a short film before going down to the sand, and the beach is cleared in the middle of the afternoon. This guide explains how Hanauma Bay reservations work, what it costs, when it is open, how to snorkel it well and how to get there from Waikīkī, Kahala and Hawaiʻi Kai, so the morning goes smoothly and the evening is easy. We do not sell tickets or tours; we cook dinner.',
+      photo: 'dinHawaiiKai',
+      body: [],
+      sections: [
+        {
+          heading: 'What Hanauma Bay is',
+          paras: [
+            'Hanauma Bay was formed by two of the many volcanic craters that built Koko Head, and the sea broke into them to make the sheltered bowl you see from the lookout. A wide fringing reef sits close to shore inside the bay, which is why the water is so calm and so full of fish compared with the open coast either side.',
+            'The bay has been a Marine Life Conservation District since 1967 and covers about 101 acres, from the high-water mark out to a line across the mouth between the two headlands. The City and County of Honolulu runs the land side as Hanauma Bay Nature Preserve, with a visitor center, lifeguards year-round, restrooms, showers and a snack bar, and it limits daily numbers to protect the reef.',
+          ],
+        },
+        {
+          heading: 'How Hanauma Bay reservations work',
+          paras: [
+            'Non-residents should book an admission reservation through the City and County of Honolulu online parks reservation system. Reservations open at 7 a.m. Hawaiʻi time exactly two days before the visit: Monday for a Wednesday, Tuesday for a Thursday, Wednesday for a Friday, Thursday for a Saturday and Friday for a Sunday. You choose an educational video show time, which is effectively your entry time.',
+            'One booking covers up to five non-resident adults and five children. Reservations are non-refundable unless the city closes the preserve, non-transferable and cannot be exchanged, and a 2.35% service fee is added to online payments. Popular morning times go quickly, so be logged in a few minutes before 7 a.m., have the names and the payment card ready, and decide on two acceptable time slots in advance. Remember that 7 a.m. in Hawaiʻi is late morning or early afternoon on the mainland.',
+          ],
+        },
+        {
+          heading: 'Fees, parking and who enters free',
+          paras: [
+            'Entry is $25 a person for non-residents aged 13 and over, plus the online fee. Children 12 and younger enter free whatever their residency, though the city recommends booking them on the reservation. Hawaiʻi residents with a valid photo ID enter free without a reservation, and active U.S. military and their families enter free.',
+            'Parking is separate from admission and paid at the preserve: $3 for a non-resident vehicle and $1 for a resident vehicle, with commercial vehicles paying $10 to $40 depending on size. The lot above the bay is limited and fills on busy mornings, which is one reason many visitors come by rideshare or bus instead of driving.',
+          ],
+        },
+        {
+          heading: 'Open days, hours and holidays',
+          paras: [
+            'The preserve is open Wednesday to Sunday and closed every Monday and Tuesday. Entry is allowed from 6:45 a.m. to 1:30 p.m., the beach is cleared at 3:30 p.m., and everyone has to leave by 4 p.m. It is also closed on Christmas Day and New Year’s Day, and the city says the schedule can change at any time, so check its Hanauma Bay page the day before.',
+            'For a December or January trip, that means Christmas Day falls on a Friday this year and New Year’s Day on a Friday too, so the nearest open days are the Wednesday, Thursday, Saturday and Sunday around them. If Hanauma is a must for your group, put it on the calendar first and plan the rest of the week around it.',
+          ],
+        },
+        {
+          heading: 'The film, the walk down and what to bring',
+          paras: [
+            'Every visitor watches a short educational video in the theater on every visit. It explains the reef, the animals and the rules, and it is the reason your reservation is for a show time rather than just a date. After the film, a steep paved road leads down from the visitor center to the beach, and the walk back up at the end of the morning is the part small children and grandparents remember.',
+            'Bring your own mask, snorkel and fins if you can, along with mineral sunscreen, a rash guard, water, towels and a dry bag. Hawaiʻi law bans the sale of sunscreens containing oxybenzone and octinoxate because of their effect on reefs, and a long-sleeved rash guard means you need far less sunscreen in the first place.',
+          ],
+        },
+        {
+          heading: 'Snorkeling at Hanauma Bay',
+          paras: [
+            'Most of the easy snorkeling is in the shallow, sheltered areas inside the reef, where fish feed over the coral in water that is often only waist to chest deep at the edges. Go early: the light is better, the water is usually calmer and the sand is quieter before late morning. Talk to the lifeguards about conditions and where to swim that day, because the channels and the outer reef behave very differently from the inner pools, especially when there is a swell.',
+            'Never stand on the coral, even where it looks like rock, and float rather than walk across shallow reef. Beginners do best with a flotation vest and a buddy, and children are happier with short sessions and breaks on the sand. Our [Oʻahu snorkeling guide](/blog/oahu-snorkeling-guide) covers other reefs around the island for the days Hanauma is closed.',
+          ],
+        },
+        {
+          heading: 'The rules that protect the bay',
+          paras: [
+            'Inside the conservation district you may not fish, take or injure any marine life, or take or move sand, coral or rock. Feeding fish is prohibited. Give green sea turtles at least 10 feet, as NOAA recommends, and never touch, chase or feed them; if a Hawaiian monk seal is resting on the beach, stay at least 50 feet away and let the lifeguards manage the area.',
+            'Take all your rubbish with you, keep food in a bag, and leave the reef exactly as you found it. These rules are the reason the bay still has fish to see after decades of visitors.',
+          ],
+        },
+        {
+          heading: 'Getting there from Waikīkī, Kahala and Hawaiʻi Kai',
+          paras: [
+            'Hanauma Bay is about 15 minutes from Waikīkī without traffic, east along Kalanianaʻole Highway, Route 72, to Hanauma Bay Road. City buses run to the area daily, and rideshare drop-offs avoid the parking question. From Kahala and Diamond Head the drive is shorter, and from Hawaiʻi Kai it is a few minutes up the hill. Our [Hawaiʻi Kai area page](/hawaii-kai) and [Kahala area page](/kahala) cover dinners in the homes on that side of the island.',
+            'There is no restaurant in the preserve beyond the snack bar, so most visitors finish around lunchtime and eat back in Hawaiʻi Kai. Our [Hawaiʻi Kai restaurants guide](/blog/hawaii-kai-restaurants-east-honolulu-guide) covers the marina and the shopping centers nearby.',
+          ],
+        },
+        {
+          heading: 'Planning a Hanauma morning for a group',
+          paras: [
+            'For a family or a group sharing a house, the simplest pattern is an early show time, three or four hours on the sand and in the water, lunch in Hawaiʻi Kai and a slow afternoon at the rental. Larger groups need more than one booking, because each one covers five non-resident adults and five children, so split the names in advance and have two people book at 7 a.m. at the same time.',
+            'Hanauma pairs naturally with the east-side coast, the Koko Head area and the lookouts toward Makapuʻu, but not with a big hike on the same morning. Our [things to do in Oʻahu guide](/blog/things-to-do-in-oahu-guide) shows how to spread Diamond Head, Pearl Harbor and the North Shore across the week, each with its own booking window.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the bay',
+          paras: [
+            'A morning in the water leaves everyone salty, sun-tired and hungry by late afternoon, and nobody wants to dress up and drive back into town traffic for a 7:30 p.m. table. A [private chef Honolulu](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a birthday, a reunion or a group of ten or more, [Oahu catering](/catering) adds servers and a sous-chef, with a family-style table, a buffet or a grill on the lawn. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, start with [private chef Oahu](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Oʻahu are published at $195–$290 a guest with groceries included, for a minimum party of six, and a simpler menu for eight or more runs $145–$195 a guest. Stay Chef days start from $1,250 for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $275 a person a day.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Oahu private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which morning is your Hanauma show time and we will keep that evening early and easy. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a reservation for Hanauma Bay?',
+          a: 'Non-residents should book. Reservations open online at 7 a.m. Hawaiʻi time exactly two days before your visit through the city parks reservation system. Hawaiʻi residents with a valid photo ID enter free without one.',
+        },
+        {
+          q: 'How much does Hanauma Bay cost?',
+          a: 'Entry is $25 a person for non-residents aged 13 and over, plus a 2.35% online fee. Children 12 and under are free. Parking is separate: $3 for a non-resident vehicle and $1 for a resident vehicle.',
+        },
+        {
+          q: 'What days is Hanauma Bay closed?',
+          a: 'It is closed every Monday and Tuesday, and on Christmas Day and New Year’s Day. It is open Wednesday to Sunday, with entry from 6:45 a.m. to 1:30 p.m. and everyone out by 4 p.m.',
+        },
+        {
+          q: 'How many people can be on one Hanauma Bay reservation?',
+          a: 'Up to five non-resident adults and five children per booking. Larger groups need more than one reservation, so it helps to have two people book at 7 a.m.',
+        },
+        {
+          q: 'Is Hanauma Bay good for beginner snorkelers?',
+          a: 'Yes. The reef sits in a sheltered bay with calm, shallow areas close to shore and lifeguards on duty year-round. Go early, ask the lifeguards about conditions and never stand on the coral.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Hanauma Bay morning?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Oʻahu are $195–$290 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
+        { path: '/blog/hawaii-kai-restaurants-east-honolulu-guide', label: 'Hawaiʻi Kai restaurants guide' },
+        { path: '/private-chef', label: 'Private chef Honolulu' },
+        { path: '/catering', label: 'Oahu catering' },
+        { path: '/pricing', label: 'Oahu private chef cost' },
+        { path: '/', label: 'Private chef Oahu' },
+      ],
+    },
   ],
   maui: [
     {
@@ -3965,6 +4101,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/molokini-crater-guide', label: 'Molokini Crater guide' },
         { path: '/', label: 'Private chef Maui' },
         { path: '/private-chef', label: 'Personal chef Maui' },
         { path: '/catering', label: 'Maui catering' },
@@ -6701,6 +6838,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/molokini-crater-guide', label: 'Molokini Crater guide' },
         { path: '/blog/maui-beaches-guide', label: 'Maui beaches guide' },
         { path: '/blog/maui-whale-watching-season-guide', label: 'Maui whale watching season guide' },
         { path: '/blog/wailea-restaurants-dining-guide', label: 'Wailea restaurants guide' },
@@ -7459,6 +7597,140 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/things-to-do-in-maui-guide', label: 'Things to do in Maui' },
         { path: '/blog/kahului-restaurants-central-maui-guide', label: 'Kahului restaurants guide' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/', label: 'Private chef Maui' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'molokini-crater-guide',
+      keyword: 'molokini crater',
+      datePublished: '2026-12-14',
+      name: 'Molokini Crater',
+      h1: 'Molokini Crater — boat trips, snorkeling, the rules and dinner after.',
+      title: 'Molokini Crater: Boat Trips, Snorkeling & Rules | myCHEF',
+      description:
+        'Molokini Crater off South Maui: what it is, how boat trips work, the best time to go, the back wall, whales in winter, the rules and how to plan the day.',
+      lede:
+        'Molokini is the small crescent of rock you see floating in the channel from almost every beach in Kīhei, Wailea and Mākena. It is the rim of a sunken volcanic crater, and the clear, sheltered water inside it is one of the most famous snorkel and dive sites in Hawaiʻi. You cannot drive, paddle out or land there: the only way to see Molokini crater is on a boat trip, usually early in the morning. This guide explains what the crater is, how the trips work and which harbor suits your rental, the best time of day and year, what the back wall is, the rules that protect the reef and the islet, and how to plan the rest of the day so dinner is already handled. We do not sell tours and have no boat partners; we cook dinner.',
+      photo: 'cellSouthMaui',
+      body: [],
+      sections: [
+        {
+          heading: 'What Molokini crater is',
+          paras: [
+            'Molokini is a crescent-shaped islet in the ʻAlalākeiki Channel, about three miles off the southwestern coast of Maui, between Mākena and Kahoʻolawe. The islet is the southern rim of an extinct volcanic crater, and the shallow cove inside the crescent is the crater’s submerged floor. There is no sand beach anywhere on it.',
+            'The curve of the rim breaks the swell and the wind on most mornings, so the cove holds calm, deep, very clear water over a reef, with schools of reef fish below the boat. That clarity is why people cross the channel for it, and why the trips leave so early.',
+          ],
+        },
+        {
+          heading: 'A protected reef and a closed islet',
+          paras: [
+            'The water around Molokini is the Molokini Shoal Marine Life Conservation District, set up in 1977 and covering about 77 acres. It is divided into two subzones: Subzone A is the cove inside the crescent, and Subzone B is a band extending 100 yards seaward of the islet and the cove. Taking or injuring any marine life is prohibited in the cove, and the only fishing allowed in the outer band is trolling.',
+            'The islet itself is a State Seabird Sanctuary, and entry onto it is prohibited. Its main residents are ʻuaʻu kani, wedge-tailed shearwaters, and ʻiwa, great frigatebirds, often soar overhead. Nobody walks on Molokini; you see it from the water.',
+          ],
+        },
+        {
+          heading: 'How Molokini boat trips work',
+          paras: [
+            'Access is by boat only. The state lists charter boats operating out of Māʻalaea Harbor, the Kīhei area and Lahaina, and most Molokini trips leave in the early morning, when the channel is calmest. Trips range from large catamarans with a galley and a slide to small rigid-hull boats that reach the crater fast with a handful of passengers, and some combine a scuba option for certified divers.',
+            'Many morning trips pair Molokini with a second stop closer to the Maui shore, where green sea turtles are common, and come back to the harbor around lunchtime. Under the state rules, commercial trips that put people in the water at Molokini need a permit, and boats tie up to day-use moorings rather than dropping anchor on the reef.',
+          ],
+        },
+        {
+          heading: 'Which harbor suits your rental',
+          paras: [
+            'If you are staying in South Maui, a trip from Kīhei or Māʻalaea is a short drive in the dark before dawn. Our [Kīhei area page](/kihei), [Wailea area page](/wailea) and [Mākena area page](/makena) cover dinners in the homes and condos along that coast, which look straight out at the crater.',
+            'From West Maui, Māʻalaea is roughly the midpoint between Kāʻanapali and Kīhei, and an early check-in means leaving the house well before sunrise. Families with young children often prefer the trip that leaves closest to the rental, even if the boat is slower, so the morning starts with a short drive rather than a long one.',
+          ],
+        },
+        {
+          heading: 'Best time of day and year',
+          paras: [
+            'Early morning is the rule. The trade winds usually build through the day, and by the afternoon the channel between Maui and Molokini is often choppy, which is why many afternoon trips do not go to the crater at all or switch to a calmer spot near shore. If someone in your group gets seasick, an early trip on a larger, steadier boat is the gentler choice.',
+            'Molokini runs all year, with winter bringing bigger swells to some Maui shores and the chance of whales on the way out. Humpback whales are generally seen in Maui waters from November, with the peak from January to March, and vessels must stay at least 100 yards from them. Our [Maui whale watching guide](/blog/maui-whale-watching-season-guide) covers the season in detail.',
+          ],
+        },
+        {
+          heading: 'The cove and the back wall',
+          paras: [
+            'Almost every trip snorkels inside the crescent, where the water is protected and the reef is close enough to see clearly from the surface. The inside depth varies, so a good snorkel vest and a slow, relaxed pace matter more than strong swimming.',
+            'The outer side of the islet, the back wall, drops steeply into deep water. Black coral was once found in abundance in the deeper water around Molokini but was heavily harvested; harvesting is now restricted, and small colonies can still be found on the back wall. Some boats visit the back wall when conditions allow, usually for confident snorkelers and divers comfortable in open, deep water with current. Let the crew decide whether the day is right for it.',
+          ],
+        },
+        {
+          heading: 'Who the trip suits',
+          paras: [
+            'Most children who are comfortable in the water enjoy Molokini in a vest, and the large boats have shade, restrooms and room to rest between swims. Very young children, nervous swimmers and anyone prone to seasickness may be happier with a shore snorkel on a calm Wailea or Mākena morning instead; our [Maui snorkeling guide](/blog/maui-snorkeling-guide) covers the beach spots on both coasts.',
+            'Before you book, check the minimum age, what is included, whether gear comes in children’s sizes, how long you actually spend in the water at the crater and what happens if wind cancels the crossing. Choose a trip that suits the youngest and least confident swimmer in the group.',
+          ],
+        },
+        {
+          heading: 'What to bring and the rules',
+          paras: [
+            'Bring mineral sunscreen and a rash guard, a hat, a towel, a dry layer for the ride back and any seasickness remedy you trust, taken before you board. Hawaiʻi law bans the sale of sunscreens containing oxybenzone and octinoxate, and a long-sleeved rash guard is the easiest way to protect both skin and reef.',
+            'Inside the conservation district, do not touch or stand on coral, do not take shells, sand or rock, and do not feed the fish. Give turtles at least 10 feet, as NOAA recommends, and follow the crew’s briefing on where to swim.',
+          ],
+        },
+        {
+          heading: 'Planning the rest of the day',
+          paras: [
+            'A dawn departure means you are back at the harbor around lunchtime with a group that is happy, salty and tired. Keep the afternoon light: lunch in Kīhei, a nap, a pool or a short walk on a Wailea beach path. Our [Kīhei restaurants guide](/blog/kihei-restaurants-dining-guide) covers places to eat near the harbors, and our [things to do in Maui guide](/blog/things-to-do-in-maui-guide) shows how Molokini fits around Haleakalā and the Road to Hāna.',
+            'Do not plan Molokini for the morning after a Haleakalā sunrise; two pre-dawn starts in a row are hard on everyone, especially children.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the boat',
+          paras: [
+            'Nobody wants to dress up and drive out for a 7:30 p.m. table after a 6 a.m. check-in. A [personal chef Maui](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai at sunset, with the crater on the horizon if you are on the south side. The kitchen is cleaned before we leave, and fish is named as the species we actually bought that week.',
+            'For a reunion, a birthday or a group of ten or more, [Maui catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour, on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Maui](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $350 a person a day. Upcountry addresses carry a published travel line from $75.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which morning is your Molokini trip and we will keep that evening relaxed and early. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How do you get to Molokini Crater?',
+          a: 'Only by boat. Charter boats operate out of Māʻalaea Harbor, the Kīhei area and Lahaina, and most Molokini trips leave early in the morning when the channel is calmest.',
+        },
+        {
+          q: 'Can you walk on Molokini?',
+          a: 'No. The islet is a State Seabird Sanctuary and entry onto it is prohibited. There is no sand beach; you snorkel or dive in the water around it.',
+        },
+        {
+          q: 'How far is Molokini from Maui?',
+          a: 'About three miles off the southwestern coast of Maui, in the ʻAlalākeiki Channel between Mākena and Kahoʻolawe.',
+        },
+        {
+          q: 'What is the best time to visit Molokini?',
+          a: 'Early morning, year-round. The trade winds usually build through the day, and afternoon trips often cannot reach the crater or move to a calmer spot near shore.',
+        },
+        {
+          q: 'Is Molokini good for kids?',
+          a: 'Usually, for children comfortable in the water and wearing a snorkel vest. Choose a trip that suits the youngest swimmer, check the minimum age and consider a larger boat if anyone gets seasick.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Molokini trip?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Maui are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/maui-snorkeling-guide', label: 'Maui snorkeling guide' },
+        { path: '/blog/kihei-restaurants-dining-guide', label: 'Kīhei restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Maui' },
         { path: '/catering', label: 'Maui catering' },
         { path: '/pricing', label: 'Maui private chef cost' },
@@ -8305,6 +8577,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/wailua-falls-guide', label: 'Wailua Falls guide' },
         { path: '/blog/kauai-brunch-guide', label: 'Kauaʻi brunch guide' },
         { path: '/blog/lihue-restaurants-dining-guide', label: 'Līhuʻe restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
@@ -10691,6 +10964,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/wailua-falls-guide', label: 'Wailua Falls guide' },
         { path: '/blog/kauai-beaches-guide', label: 'Kauaʻi beaches guide' },
         { path: '/blog/waimea-canyon-guide', label: 'Waimea Canyon guide' },
         { path: '/blog/napali-coast-guide', label: 'Nāpali Coast guide' },
@@ -10828,6 +11102,133 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/kauai-snorkeling-guide', label: 'Kauaʻi snorkeling guide' },
         { path: '/blog/things-to-do-in-kauai-guide', label: 'Things to do in Kauaʻi' },
+        { path: '/private-chef', label: 'Personal chef Kauai' },
+        { path: '/catering', label: 'Kauai catering' },
+        { path: '/pricing', label: 'Kauai private chef cost' },
+        { path: '/', label: 'Private chef Kauai' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'wailua-falls-guide',
+      keyword: 'wailua falls',
+      datePublished: '2026-12-14',
+      name: 'Wailua Falls',
+      h1: 'Wailua Falls — the lookout, fees, ʻŌpaekaʻa Falls and dinner after.',
+      title: 'Wailua Falls Kauai: Fees, Lookout & Nearby Falls | myCHEF',
+      description:
+        'Wailua Falls on Kauaʻi: how to reach the lookout, the 2026 state park fees, best time to go, ʻŌpaekaʻa Falls, the river and how to plan the day.',
+      lede:
+        'Wailua Falls is the waterfall you can see without a hike: a short drive inland from Līhuʻe ends at a railing, and the falls pour over a cliff into a wide pool in front of you. That makes it the easiest big waterfall on Kauaʻi for every age, from toddlers to grandparents. It changed this year, though. Since February 2026 the falls have been part of a paid state park area for visitors, and the trails people used to scramble down to the pool remain closed and dangerous. This guide explains how to get to the Wailua Falls lookout, the fees and hours, the best time of day, how to combine it with ʻŌpaekaʻa Falls, the heiau and the Wailua River, and how to plan the day so dinner is already handled. We do not sell tours; we cook dinner.',
+      photo: 'dinKapaa',
+      body: [],
+      sections: [
+        {
+          heading: 'Where Wailua Falls is',
+          paras: [
+            'Wailua Falls sits on the South Fork of the Wailua River, inland from the east side of Kauaʻi. It is managed by the Division of State Parks as part of Wailua River State Park, a lush river valley that also includes ʻŌpaekaʻa Falls, the Wailua Marina, the riverboat to the Fern Grotto and the Wailua Complex of Heiau, a National Historic Landmark that was once a seat of chiefly power on the island.',
+            'To reach the falls, drive north out of Līhuʻe on Kūhiō Highway and turn inland onto Maʻalo Road, Route 583. The road climbs gently through open country for about four miles and ends at the lookout and a small parking area. People live along the road, so drive slowly and watch for animals and bikes.',
+          ],
+        },
+        {
+          heading: 'What you see from the lookout',
+          paras: [
+            'The viewpoint is right beside the parking area, with the falls across a green bowl and the pool far below. There is no hike and no steps of any consequence, so the lookout works for strollers, wheelchairs with help and anyone who does not want to walk far.',
+            'How the falls look depends on the rain in the mountains. After a dry spell they often split into two separate streams; after heavy rain they merge into one wide, brown torrent. Both are worth seeing, but a storm day also means slippery roads and poor visibility, so it can be worth coming back another morning.',
+          ],
+        },
+        {
+          heading: 'Fees, hours and paying',
+          paras: [
+            'Since 22 February 2026, the state has charged entry and parking fees across Wailua River State Park, including the Wailua Falls, ʻŌpaekaʻa Falls and Poliʻahu Heiau, Kaumualiʻi and Marina areas. Non-residents pay $5 a person to enter, with children three and under free, plus $10 per vehicle for parking. Hawaiʻi residents enter and park free with a valid Hawaiʻi ID or driver’s license.',
+            'Payment is by credit card only; cash is not accepted. Commercial vehicles pay $25 for one to seven passengers, $50 for eight to 25 and $90 for 26 or more. The park is open daily from 7 a.m. to 7:45 p.m. Fees are charged per day, so if you plan to see the falls, the heiau and the marina, doing them on the same day is simplest; keep your receipt and ask the attendant which areas it covers.',
+          ],
+        },
+        {
+          heading: 'Do not take the trail to the bottom',
+          paras: [
+            'You will see worn paths dropping from the lookout toward the pool, and sometimes people on them. They are not official trails, they are closed, and they are steep, muddy and held together by roots. The pool below has strong currents near the falls, and rescues happen here.',
+            'Enjoy Wailua Falls from the railing, and choose a lifeguarded beach for swimming. Our [Kauaʻi hiking guide](/blog/kauai-hiking-guide) covers managed trails with real footing and safety notes if you want a waterfall walk.',
+          ],
+        },
+        {
+          heading: 'Best time to go',
+          paras: [
+            'Morning is best. The parking area is small and fills once the tour vans arrive in the late morning, and the early light on the spray at the base of the falls is often when rainbows appear. Most visitors stay 15 to 20 minutes, so if the lot is full, a space usually opens quickly.',
+            'The east side gets frequent passing showers, which is what keeps the falls running, so bring a light rain jacket any month. If the rivers are running brown after a big storm, the falls will be dramatic but the roads and lookouts may be wet; check the state park notices before driving up.',
+          ],
+        },
+        {
+          heading: 'ʻŌpaekaʻa Falls and the river valley lookout',
+          paras: [
+            'ʻŌpaekaʻa Falls is the second waterfall in the park, about 15 minutes away. Drive north on Kūhiō Highway, cross the Wailua River, and turn inland on Kuamoʻo Road, Route 580; the lookout is on the right a little under two miles up. You see the falls across a wide gorge from a roadside viewpoint, and they run all year.',
+            'Across the road, a second lookout faces down the Wailua River valley. Cross carefully, because traffic on Kuamoʻo Road moves quickly. Poliʻahu Heiau, a large stone platform on the bluff above the river, is a short drive further up; stay outside the walls, do not move or stack rocks, and treat it as the place of worship it is.',
+          ],
+        },
+        {
+          heading: 'The Wailua River, the Fern Grotto and kayaking',
+          paras: [
+            'The Wailua River is the classic way to see the valley from the water. A riverboat cruise to the Fern Grotto, a fern-covered cave set in a garden, leaves from the Wailua Marina and is charged separately from the park fee. Guided kayak trips also paddle up the river on weekdays.',
+            'Hurricane Lowell passed close to Kauaʻi in September 2026 and closed the state parks for a time. In the autumn, hiking beyond the kayak landing toward Uluwehi Falls was reported closed, so ask any outfitter exactly what the trip includes that week and check the state park notices before you book.',
+          ],
+        },
+        {
+          heading: 'Planning a Wailua day',
+          paras: [
+            'A relaxed east-side day looks like this: Wailua Falls at opening for the light and an empty lot, ʻŌpaekaʻa Falls and the valley lookout mid-morning, the heiau on the way down, then lunch in Kapaʻa and an afternoon on the beach. Lydgate Beach Park, where the river meets the ocean, has rock-walled ponds that suit children on calm days.',
+            'Our [Kapaʻa restaurants guide](/blog/kapaa-restaurants-dining-guide) covers lunch nearby, and our [things to do in Kauaʻi guide](/blog/things-to-do-in-kauai-guide) shows how a Wailua morning fits around Waimea Canyon and the Nāpali Coast. Our [Kapaʻa area page](/kapaa) and [Līhuʻe area page](/lihue) cover dinners in the homes on the east side.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the day',
+          paras: [
+            'Kauaʻi restaurants fill early and close early, and after a day of waterfalls, river and beach, few people want to drive out again. A [personal chef Kauai](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a reunion, a birthday or a group of ten or more, [Kauai catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Kauai](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Kauaʻi are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two is $975–$1,425 per event. Princeville and Poʻipū add a published travel line of $50–$75, and the far North Shore is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Kauai private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day is your Wailua day and we will time dinner for your return. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you have to pay to see Wailua Falls?',
+          a: 'Yes, if you are not a Hawaiʻi resident. Since February 2026, non-residents pay $5 a person to enter, children three and under free, plus $10 per vehicle to park. Payment is by credit card only.',
+        },
+        {
+          q: 'Can you hike to the bottom of Wailua Falls?',
+          a: 'No. The paths down from the lookout are unofficial and closed. They are steep and slippery, and the pool has strong currents near the falls. View the falls from the railing.',
+        },
+        {
+          q: 'How do you get to Wailua Falls?',
+          a: 'Drive north from Līhuʻe on Kūhiō Highway and turn inland on Maʻalo Road, Route 583. The road ends after about four miles at the lookout and a small parking area.',
+        },
+        {
+          q: 'What are the Wailua Falls hours?',
+          a: 'Wailua River State Park, which includes the falls, is open daily from 7 a.m. to 7:45 p.m. Mornings are the quietest time at the lookout.',
+        },
+        {
+          q: 'Is ʻŌpaekaʻa Falls near Wailua Falls?',
+          a: 'Yes, about 15 minutes away on Kuamoʻo Road, Route 580, north of the Wailua River. It is part of the same state park and is also seen from a roadside lookout.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a day at Wailua Falls?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Kauaʻi are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/things-to-do-in-kauai-guide', label: 'Things to do in Kauaʻi' },
+        { path: '/blog/kapaa-restaurants-dining-guide', label: 'Kapaʻa restaurants guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -14038,6 +14439,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/punaluu-black-sand-beach-guide', label: 'Punaluʻu Black Sand Beach guide' },
         { path: '/blog/akaka-falls-hilo-waterfalls-guide', label: 'ʻAkaka Falls and Hilo waterfalls guide' },
         { path: '/blog/volcano-hawaii-restaurants-guide', label: 'Volcano restaurants guide' },
         { path: '/blog/big-island-itinerary-guide', label: 'Big Island itinerary guide' },
@@ -14159,6 +14561,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/punaluu-black-sand-beach-guide', label: 'Punaluʻu Black Sand Beach guide' },
         { path: '/blog/big-island-snorkeling-guide', label: 'Big Island snorkeling guide' },
         { path: '/blog/kohala-coast-restaurants-guide', label: 'Kohala Coast restaurants guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
@@ -14681,6 +15084,133 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/things-to-do-on-big-island-guide', label: 'Things to do on the Big Island' },
         { path: '/blog/akaka-falls-hilo-waterfalls-guide', label: 'ʻAkaka Falls and Hilo waterfalls guide' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
+        { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'punaluu-black-sand-beach-guide',
+      keyword: 'punaluu black sand beach',
+      datePublished: '2026-12-14',
+      name: 'Punaluʻu Black Sand Beach',
+      h1: 'Punaluʻu Black Sand Beach — access in 2026, turtles, safety and dinner after.',
+      title: 'Punaluu Black Sand Beach: Access, Turtles & Tips | myCHEF',
+      description:
+        'Punaluʻu Black Sand Beach on the Big Island: the 2026 park closure and purchase, beach access, sea turtles, swimming safety and how to plan the drive.',
+      lede:
+        'Punaluʻu is the black sand beach most people picture when they think of the Big Island: jet-black sand, coconut palms, a freshwater pond behind the shore and green sea turtles resting at the waterline. It sits on the Kaʻū coast between Hawaiʻi Volcanoes National Park and the southern tip of the island, and for generations it was an easy stop with parking, restrooms and pavilions. That changed in 2026. The county park behind the beach closed at the end of August, and in October the county reached a tentative deal to buy it. This guide explains what is open now, how to see the turtles responsibly, whether you can swim, how to fit Punaluʻu into a volcano day and how to plan the evening so dinner is already handled. We do not sell tours; we cook dinner.',
+      photo: 'dinKau',
+      body: [],
+      sections: [
+        {
+          heading: 'What Punaluʻu Black Sand Beach is',
+          paras: [
+            'Punaluʻu is on the Kaʻū coast near Highway 11, between Pāhala and Nāʻālehu, on the southeast side of Hawaiʻi Island. The sand is black because it is made of small fragments of lava, broken down by the surf, and the beach curves around a shallow bay backed by palms and a pond.',
+            'The black sand is part of what makes it special, and it is finite. Leave every grain on the beach: state law prohibits taking sand from Hawaiʻi beaches, and a bag of black sand in a suitcase is the kind of souvenir the island asks visitors not to take.',
+          ],
+        },
+        {
+          heading: 'The 2026 park closure, explained',
+          paras: [
+            'The 6.8-acre county park on the south side of the beach, with the parking, pavilions, bathrooms and campground, is owned by a private company, Black Sand Beach LLC. The County of Hawaiʻi had leased it from successive landowners since at least 1954. Negotiations on a new lease ended without agreement, the lease ended on 29 August 2026, county park services stopped, and the park closed.',
+            'On 13 October 2026, the county announced a tentative agreement to buy the site for its assessed value of $1.46 million through its Public Access, Open Space and Natural Resources Preservation Commission program, which would keep the park open to the public in perpetuity. The county said the park will stay closed until the purchase is completed, which it expected to take several months, or until a temporary lease is reached in the meantime.',
+          ],
+        },
+        {
+          heading: 'Can you still visit the beach?',
+          paras: [
+            'News reports since the closure have said that shoreline access to the beach itself continues, but that visitors should not assume the familiar county parking lot, restrooms, showers or pavilions are operating. As part of the October deal, the county also agreed to maintain about a quarter-mile of privately owned Nīnole Loop Road connecting the park to the county road, with the landowner guaranteeing public access over that stretch, once the purchase goes through.',
+            'In practice, check the County of Hawaiʻi’s latest notice the day before you go, follow posted signs and closures, park only where parking is clearly allowed, and do not cross closed gates or private land. Bring water and plan a restroom stop elsewhere on Highway 11.',
+          ],
+        },
+        {
+          heading: 'Seeing the sea turtles',
+          paras: [
+            'Green sea turtles, honu, often haul out on the warm black sand to rest, and forage in the shallows along the rocks. They are protected under state and federal law. NOAA recommends staying at least 10 feet away, on land and in the water, and giving more room if a turtle reacts to you.',
+            'Never touch, feed or chase a turtle, never stand between a resting turtle and the ocean, and use your camera zoom rather than moving closer. With children, it helps to agree the rule before you walk onto the sand: we look, we do not touch, and we step back if a turtle moves.',
+          ],
+        },
+        {
+          heading: 'Swimming and ocean safety',
+          paras: [
+            'Punaluʻu is mostly a beach for looking, walking and photographs. The shoreline is rocky in places, currents can be strong away from the sheltered corner, and with the county park closed you should not count on a lifeguard. If you do go in, choose a calm day, wear water shoes for the lava rock, stay close to shore and stay out entirely when there is surf or you are unsure of the conditions.',
+            'Cold freshwater seeps into the bay in places, which can make the water feel surprisingly chilly and blurry near shore. For a proper swim or snorkel day, the Kona and Kohala beaches are the better choice; our [Big Island beaches guide](/blog/big-island-beaches-guide) covers them by coast.',
+          ],
+        },
+        {
+          heading: 'Combining Punaluʻu with Hawaiʻi Volcanoes National Park',
+          paras: [
+            'Most visitors see Punaluʻu on the same day as Hawaiʻi Volcanoes National Park, which is further up Highway 11 toward Volcano village. Spend the morning in the park, then drive down through Kaʻū to the coast for the afternoon, or reverse it if you are staying in Volcano. Our [Hawaiʻi Volcanoes National Park guide](/blog/hawaii-volcanoes-national-park-guide) covers the crater drives, walks and fees.',
+            'From the Kona and Kohala resorts, this is a long day on the road, so start early, fill the tank before you leave, carry food and water, and leave enough daylight for the drive home. Services in Kaʻū are spread out. Our [Kaʻū area page](/kau) and [Volcano area page](/volcano) cover dinners on the south side of the island.',
+          ],
+        },
+        {
+          heading: 'Papakōlea and the rest of Kaʻū',
+          paras: [
+            'Papakōlea, the green sand beach, is further southwest near Ka Lae, South Point, the southernmost point of the island. Its sand is tinted by olivine crystals from the cone around it, and reaching it means a long walk each way across open, windy ground with no shade or facilities, so it is a separate plan rather than a quick stop after Punaluʻu.',
+            'Kaʻū is the quietest district on the island: ranch land, coffee and macadamia farms, small towns and wide views of the coast. Treat it as a slow, scenic drive rather than a list of stops, and you will enjoy it more.',
+          ],
+        },
+        {
+          heading: 'When to go and what to bring',
+          paras: [
+            'Mornings are usually cooler and calmer, and tour groups tend to arrive around the middle of the day. Turtles bask through the warmer daytime hours, so you have a good chance of seeing one at most times.',
+            'Bring water, sun protection, a hat, water shoes, a light layer for the drive back up through Volcano and a bag for your rubbish. Leave nothing valuable visible in the car, and keep your plans flexible in case the access situation changes before your visit.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the drive',
+          paras: [
+            'A Kaʻū and volcano day is one of the longest drives on the island, and you will be back tired, hungry and ready to stay in. A [private chef Kona](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your Punaluʻu drive and we will time dinner for your return.',
+            'For a reunion, a birthday or a group of ten or more, [Big Island catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the west side, start with [private chef Big Island](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Hawaiʻi Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825 per event, and a vacation chef across several days starts from $300 a person a day. Addresses outside the Kona–Kohala corridor carry a published travel line from $75, and the east side, including Hilo, is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Is Punaluu Black Sand Beach open?',
+          a: 'The county park behind the beach, with its parking, restrooms and pavilions, has been closed since the county lease ended on 29 August 2026. Reports say shoreline access to the beach continues; check the county’s latest notice before you go.',
+        },
+        {
+          q: 'Why did Punaluu Beach Park close?',
+          a: 'The land is privately owned, and the county’s lease ended without a new agreement. In October 2026 the county reached a tentative deal to buy the park for $1.46 million; it stays closed until the purchase or a temporary lease is completed.',
+        },
+        {
+          q: 'Are there turtles at Punaluu Black Sand Beach?',
+          a: 'Often. Green sea turtles haul out on the sand and feed in the shallows. NOAA recommends staying at least 10 feet away, and you should never touch or feed them.',
+        },
+        {
+          q: 'Can you swim at Punaluu Black Sand Beach?',
+          a: 'Only with care on calm days. The shore is rocky, currents can be strong and there is no lifeguard while the park is closed. For swimming and snorkeling, the Kona and Kohala beaches are a better choice.',
+        },
+        {
+          q: 'Can you take black sand from Punaluu?',
+          a: 'No. State law prohibits taking sand from Hawaiʻi beaches. Leave the sand, rocks and shells where you find them.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Punaluu day?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Hawaiʻi Island are $210–$325 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/hawaii-volcanoes-national-park-guide', label: 'Hawaiʻi Volcanoes National Park guide' },
+        { path: '/blog/big-island-beaches-guide', label: 'Big Island beaches guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },
         { path: '/pricing', label: 'Big Island private chef cost' },
