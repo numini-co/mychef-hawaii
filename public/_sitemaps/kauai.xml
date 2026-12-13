@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog</loc>
-    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <lastmod>2026-12-13T23:18:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/sitemap</loc>
-    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <lastmod>2026-12-13T23:18:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -872,7 +872,7 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kapaa-restaurants-dining-guide</loc>
-    <lastmod>2026-11-17T23:16:51Z</lastmod>
+    <lastmod>2026-12-13T23:18:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
@@ -986,13 +986,19 @@
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/things-to-do-in-kauai-guide</loc>
-    <lastmod>2026-12-10T23:13:08Z</lastmod>
+    <lastmod>2026-12-13T23:18:07Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
   <url>
     <loc>https://kauai.mychef-hawaii.com/blog/kauai-beaches-guide</loc>
     <lastmod>2026-12-10T23:13:53Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.35</priority>
+  </url>
+  <url>
+    <loc>https://kauai.mychef-hawaii.com/blog/wailua-falls-guide</loc>
+    <lastmod>2026-12-13T23:18:54Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.35</priority>
   </url>
