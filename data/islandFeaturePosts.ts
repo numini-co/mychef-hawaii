@@ -1854,6 +1854,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/manoa-falls-guide', label: 'Mānoa Falls guide' },
         { path: '/blog/kahala-diamond-head-restaurants-guide', label: 'Kahala restaurants guide' },
         { path: '/blog/waikiki-restaurants-dining-guide', label: 'Waikīkī restaurants guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
@@ -3119,6 +3120,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/manoa-falls-guide', label: 'Mānoa Falls guide' },
         { path: '/blog/diamond-head-hike-guide', label: 'Diamond Head hike guide' },
         { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
         { path: '/blog/kahala-diamond-head-restaurants-guide', label: 'Kahala and Diamond Head restaurants guide' },
@@ -3761,6 +3763,133 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/oahu-snorkeling-guide', label: 'Oʻahu snorkeling guide' },
         { path: '/blog/hawaii-kai-restaurants-east-honolulu-guide', label: 'Hawaiʻi Kai restaurants guide' },
+        { path: '/private-chef', label: 'Private chef Honolulu' },
+        { path: '/catering', label: 'Oahu catering' },
+        { path: '/pricing', label: 'Oahu private chef cost' },
+        { path: '/', label: 'Private chef Oahu' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'manoa-falls-guide',
+      keyword: 'manoa falls',
+      datePublished: '2026-12-15',
+      name: 'Mānoa Falls',
+      h1: 'Mānoa Falls — the trail, parking, what is closed and dinner after.',
+      title: 'Manoa Falls Trail: Parking, Hours & What to Know | myCHEF',
+      description:
+        'Mānoa Falls on Oʻahu: the 0.8-mile rainforest trail, where to park, hours, the closed pool area, mud and rain safety and how to plan the morning.',
+      lede:
+        'Mānoa Falls is the rainforest walk closest to Waikīkī: a muddy, green path at the back of Mānoa Valley, under bamboo and tall trees, ending at a long, thin waterfall on a mossy cliff. It needs no reservation and no entry fee, which makes it one of the easiest nature mornings on Oʻahu for families and first-time visitors. It also catches people out: the old parking lot is closed, the trail turns slick after rain, and the pool at the base of the falls is off limits. This guide explains how long the Mānoa Falls trail is, where to park, the hours, what you can and cannot do at the falls, how to stay safe in the mud and how to plan the morning so dinner is already handled. We do not sell tours or guide hikes; we cook dinner.',
+      photo: 'dinKakaako',
+      body: [],
+      sections: [
+        {
+          heading: 'Where Mānoa Falls is',
+          paras: [
+            'Mānoa Valley opens behind Honolulu, inland from Waikīkī and past the University of Hawaiʻi campus. It is one of the wettest corners of the city, which is why it is so green and why rainbows over the valley are so common. Mānoa Road climbs through a quiet residential neighborhood and ends at the edge of the forest, beside the Lyon Arboretum, the university’s botanical garden.',
+            'The falls sit at the head of the valley inside the Honolulu Watershed Forest Reserve. The trail is a state trail, run by Nā Ala Hele, the trail and access program of the Department of Land and Natural Resources Division of Forestry and Wildlife. It was closed from 2019 and reopened in July 2021 with a refurbished trail, and it still closes for short repairs from time to time.',
+          ],
+        },
+        {
+          heading: 'How long the Mānoa Falls trail is',
+          paras: [
+            'Nā Ala Hele lists the trail as 0.8 miles one way, so about 1.6 miles there and back, with roughly 400 feet of climbing. Most of the gain is gentle and spread across the walk. Families with school-age children usually take about an hour for the round trip, plus time at the viewing area, and slower walkers should allow longer.',
+            'The path follows the stream up the valley through tall trees, over twisting roots, through a grove of bamboo and into a dense, dripping forest. Parts of it are gravelled and stepped, with handrails in places, and other parts are bare earth and roots. It is not difficult, but it is rarely dry.',
+          ],
+        },
+        {
+          heading: 'Parking and getting there',
+          paras: [
+            'The parking lot at the end of Mānoa Road is run by a private business, not by the state, and it charges for parking. The old lot at the trailhead itself has been closed because of repeated car break-ins, and Nā Ala Hele’s own directions end with a warning not to leave valuables in your vehicle. Take your phone and wallet with you and leave the car empty.',
+            'If you prefer not to pay, park legally on the residential streets lower down the valley and walk up; the trail record says free parking is available in the lower neighborhood. Obey the signs, keep driveways clear, and never park on the fire lane near the arboretum. Rideshare drop-offs and city buses that run into Mānoa Valley avoid the parking question altogether. The Lyon Arboretum next door has its own visiting rules and reservations, so check its website if you want to see the gardens as well.',
+          ],
+        },
+        {
+          heading: 'Hours, fees and dogs',
+          paras: [
+            'The trail is open seven days a week from sunup to sundown, and the trail record recommends not starting after 5:30 p.m. The forest gets dark well before sunset under the canopy, so an afternoon walk can become a dim one quickly. There is no state fee and no permit for the trail itself; the only cost is parking if you use the private lot.',
+            'Dogs are allowed on a leash at all times, with waste removed. Mornings are the best time to go: the light through the trees is softer, the path is quieter and you finish before the midday showers that so often roll down the valley.',
+          ],
+        },
+        {
+          heading: 'What you can and cannot do at the falls',
+          paras: [
+            'The trail ends at a rock wall viewing area facing the falls. Nā Ala Hele tells hikers not to go beyond the wall into the pool area or up to the upper pools, and states that access to the upper pools is closed and strictly off limits. The cliff above sheds rock, and the closure exists because people have been hurt there. Enjoy the falls from behind the wall, take your photos there and turn back the way you came.',
+            'Do not swim or wade in the stream. Like much fresh water in Hawaiʻi, it can carry leptospirosis, a bacterial infection that enters through cuts and the eyes and mouth, and the stream can rise fast after heavy rain upstream. If the water is brown or the rain is heavy, that is a day to choose a different walk.',
+          ],
+        },
+        {
+          heading: 'Mud, rain and what to wear',
+          paras: [
+            'Mānoa gets rain on most days, so expect mud even when Waikīkī is sunny. Wear shoes or trail sandals with real grip that you do not mind getting red with dirt, not flip-flops, and bring a light rain jacket. Nā Ala Hele says the trail can be very muddy and slippery and recommends not hiking it during heavy rain.',
+            'Mosquitoes love the valley, so put on repellent before you start. Carry water, keep a small towel and a change of shoes in the car, and give children a hand on the stepped sections where roots and stones are wet. Stay on the marked trail: shortcuts damage the forest and are where most slips happen.',
+          ],
+        },
+        {
+          heading: 'Pairing Mānoa Falls with the rest of the day',
+          paras: [
+            'Mānoa Falls works best as a morning outing: walk early, come down for a late breakfast or lunch in Mānoa or Mōʻiliʻili, and spend the afternoon at the beach. On a clear day it pairs well with a museum or a gallery in town in the afternoon, which keeps the plan flexible if the rain moves in. Our [Honolulu restaurants guide](/blog/honolulu-restaurants-neighborhood-guide) covers lunch in the neighborhoods nearby.',
+            'If you want a bigger hike that week, our [Diamond Head hike guide](/blog/diamond-head-hike-guide) explains the reservations, and our [Oʻahu hiking guide](/blog/oahu-hiking-guide) compares the classic trails by effort and weather. For the rest of the island, our [things to do in Oʻahu guide](/blog/things-to-do-in-oahu-guide) shows how to spread the bookings across the week.',
+          ],
+        },
+        {
+          heading: 'Planning a Mānoa morning for a group',
+          paras: [
+            'For a family or a group sharing a house, the simplest plan is a 7:30 or 8 a.m. start, an hour on the trail, time at the wall, then lunch and a slow afternoon. Split into small groups of similar pace rather than walking as one long line on a narrow path, and agree a meeting point at the trailhead. Car-pool in as few vehicles as possible, because parking is the bottleneck.',
+            'Mānoa Falls suits grandparents who are steady on their feet and children from about five or six who are happy walking an hour, but it is not stroller-friendly. Our [Honolulu area page](/honolulu) and [Kakaʻako area page](/kakaako) cover dinners in the homes and towers on this side of town.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the falls',
+          paras: [
+            'Muddy shoes, damp clothes and an early start mean that by evening nobody wants to dress up and drive back through Honolulu traffic for a late table. A [private chef Honolulu](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a birthday, a reunion or a group of ten or more, [Oahu catering](/catering) adds servers and a sous-chef, with a family-style table, a buffet or a grill on the lawn. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, start with [private chef Oahu](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Oʻahu are published at $195–$290 a guest with groceries included, for a minimum party of six, and a simpler menu for eight or more runs $145–$195 a guest. Stay Chef days start from $1,250 for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $275 a person a day.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Oahu private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which morning is your Mānoa walk and we will keep that evening relaxed. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How long is the Manoa Falls trail?',
+          a: 'Nā Ala Hele lists it as 0.8 miles one way, about 1.6 miles round trip, with roughly 400 feet of climbing. Most people take about an hour there and back, plus time at the viewing area.',
+        },
+        {
+          q: 'Where do you park for Manoa Falls?',
+          a: 'The lot at the end of Mānoa Road is run by a private business and charges for parking. The old trailhead lot is closed because of break-ins. Free parking is available on the residential streets lower in the valley; never park on the fire lane.',
+        },
+        {
+          q: 'Can you swim at Manoa Falls?',
+          a: 'No. The pool area and the upper pools beyond the rock wall viewing area are closed because of falling rock, and the stream can carry leptospirosis and rise quickly after rain. View the falls from behind the wall.',
+        },
+        {
+          q: 'Do you need a reservation or permit for Manoa Falls?',
+          a: 'No. There is no reservation, permit or state fee for the trail. It is open daily from sunup to sundown, and the trail record recommends not starting after 5:30 p.m.',
+        },
+        {
+          q: 'Is Manoa Falls good for kids?',
+          a: 'Yes for children who can walk an hour on uneven, muddy ground. It is not suitable for strollers. Wear shoes with grip, bring repellent and hold small hands on the wet stepped sections.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Manoa Falls morning?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Oʻahu are $195–$290 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/oahu-hiking-guide', label: 'Oʻahu hiking guide' },
+        { path: '/blog/honolulu-restaurants-neighborhood-guide', label: 'Honolulu restaurants guide' },
         { path: '/private-chef', label: 'Private chef Honolulu' },
         { path: '/catering', label: 'Oahu catering' },
         { path: '/pricing', label: 'Oahu private chef cost' },
@@ -5292,6 +5421,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/twin-falls-maui-guide', label: 'Twin Falls Maui guide' },
         { path: '/blog/road-to-hana-guide', label: 'Road to Hāna guide' },
         { path: '/blog/makawao-restaurants-upcountry-maui-guide', label: 'Makawao restaurants guide' },
         { path: '/blog/kahului-restaurants-central-maui-guide', label: 'Kahului restaurants guide' },
@@ -7082,6 +7212,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/twin-falls-maui-guide', label: 'Twin Falls Maui guide' },
         { path: '/blog/things-to-do-in-maui-guide', label: 'Things to do in Maui' },
         { path: '/blog/maui-hiking-guide', label: 'Maui hiking guide' },
         { path: '/blog/paia-restaurants-north-shore-maui-guide', label: 'Pāʻia restaurants guide' },
@@ -7737,6 +7868,127 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         { path: '/', label: 'Private chef Maui' },
       ],
     },
+    {
+      feature: true,
+      slug: 'twin-falls-maui-guide',
+      keyword: 'twin falls maui',
+      datePublished: '2026-12-15',
+      name: 'Twin Falls Maui',
+      h1: 'Twin Falls Maui — parking, hours, the falls and dinner after.',
+      title: 'Twin Falls Maui: Parking, Hours & Tips | myCHEF',
+      description:
+        'Twin Falls on Maui: the $10 farm parking lot, hours, first-Saturday closures, the lower and upper falls, swimming safety and how to plan the day.',
+      lede:
+        'Twin Falls is the first waterfall most people see on the Road to Hāna, a short walk from the highway near mile marker 2, past Pāʻia. It is easy to reach and lovely in the morning, with pools under the falls and a farm stand at the gate. What surprises visitors is that it is not a park. Twin Falls sits on a privately owned farm that opens its land to the public, with a small paid lot, firm rules about parking and drop-offs and one Saturday a month reserved for residents. This guide explains how Twin Falls parking works, the hours, the walk to the lower and upper falls, swimming safety and how to fit it into a Hāna Highway day so dinner is already handled. We do not sell tours; we cook dinner.',
+      photo: 'cellMakawao',
+      body: [],
+      sections: [
+        {
+          heading: 'Where Twin Falls is',
+          paras: [
+            'Twin Falls sits in Hoʻolawa Valley in Haʻikū, on the north side of East Maui. Drive east from Pāʻia on the Hāna Highway, Route 36 and then 360, for about 15 to 20 minutes. Around mile marker 2 you cross a bridge, and the large dirt parking lot with a fruit stand is on the right. That lot is the only parking for the falls.',
+            'The land belongs to Wailele Farm, a family farm that keeps trails open to visitors and runs the site through Friends of Twin Falls. The owners say plainly that it is a privately owned farm open to the public, not a state park and not publicly funded. The parking fee pays for trail upkeep, facilities and day-to-day management.',
+          ],
+        },
+        {
+          heading: 'How Twin Falls parking works',
+          paras: [
+            'There are 55 paid spaces at $10 a car, first come, first served, and no reservations. You must park in the designated lot to visit the falls. There is no parking on the Hāna Highway, on the bridge or on the far side of it, and the farm says that if you park along the road or side roads you will be denied access. Do not wait on the highway for a space, and do not stop on the road to ask the attendants questions.',
+            'Rideshare is not an option: Twin Falls does not allow Uber or Lyft drop-offs, and walk-ins from the street are not allowed. Oversized vehicles cannot be accommodated. If your group is coming in more than one car, the farm asks you to arrive between 7 and 8:15 a.m., because after that it may not be able to park everyone. Groups of more than 12 people, commercial groups and photo shoots must contact the farm for approval before visiting.',
+          ],
+        },
+        {
+          heading: 'Hours and the first Saturday of the month',
+          paras: [
+            'The farm’s site gives gate opening at 7:10 a.m., last entry at 4:30 p.m. and closing at 5 p.m., and says hours can change with weather and staffing. Trails close when the water is high, and the farm posts weather conditions and trail closures on its Instagram and Facebook pages, so check them on the morning you go.',
+            'On the first Saturday of every month, Twin Falls is closed to out-of-state visitors for Kamaʻāina Exclusive Days, when every adult needs a Hawaiʻi ID. If you are visiting this winter, those dates are Saturday 2 January and Saturday 6 February 2027. Build your Road to Hāna day around them, or simply visit Twin Falls on another morning from Pāʻia.',
+          ],
+        },
+        {
+          heading: 'The lower falls and the upper falls',
+          paras: [
+            'The lower falls are a short, easy walk from the parking lot on a farm path, and they are the stop most families make: a small waterfall dropping into a pool, with shade and the sound of the stream. Allow half an hour or so to walk in, look and walk out, longer if the children want to linger.',
+            'The upper falls are further up the valley on a longer, rougher trail with roots, rocks and stream crossings, and it is slippery after rain. The farm warns that the ground can loosen and rocks protrude from the path when it is wet. Wear shoes with grip, stay on the paths and turn back if the crossings look fast or deep.',
+            'What to bring is simple: water, shoes or sandals with grip that can get wet, a towel, insect repellent and a light rain jacket, because showers drift down the valley even on sunny mornings. Keep a bag for muddy shoes in the car and a dry change of clothes if you plan to swim before the long drive ahead.',
+          ],
+        },
+        {
+          heading: 'Swimming safety',
+          paras: [
+            'People do swim in the pools, entirely at their own risk, and there are no lifeguards. The rule that matters most is to watch the water. Rain high on Haleakalā can raise a stream quickly even when it is sunny at the falls, and brown, fast or rising water means everyone gets out and stays out. Never jump from rocks into pools whose depth you cannot see.',
+            'Fresh water in Hawaiʻi can carry leptospirosis, a bacterial infection that enters through cuts, eyes and mouth, so cover any cuts and avoid putting your head under. Do not leave valuables in the car, because break-ins are known to happen at trailheads along this road, and take all rubbish home with you.',
+          ],
+        },
+        {
+          heading: 'The farm stand',
+          paras: [
+            'The farm stand beside the lot sells fruit, drinks and snacks, which is useful at the start of a long drive with few dependable stops for the first stretch. Buying something there is also one more way to support the family that keeps the valley open to visitors.',
+            'If you are travelling with children, Twin Falls makes a good first leg-stretch: a short walk, a waterfall and a snack, then back in the car before the narrow, winding part of the highway begins.',
+          ],
+        },
+        {
+          heading: 'Fitting Twin Falls into a Road to Hāna day',
+          paras: [
+            'Because it is so close to Pāʻia, Twin Falls works either as the first stop on a Road to Hāna day or as a stand-alone morning. Arrive soon after opening, walk to the lower falls and be back on the road by about 9 a.m. If the lot is full, do not circle; drive on and try again another morning. Stopping on the way back from Hāna sounds tempting, but last entry is 4:30 p.m., and most return drives reach mile marker 2 later than that. Our [Road to Hāna guide](/blog/road-to-hana-guide) covers the rest of the route, the reservations for Waiʻānapanapa and the timing of the drive.',
+            'For breakfast before or lunch after, our [Pāʻia restaurants guide](/blog/paia-restaurants-north-shore-maui-guide) covers the town, and our [Maui hiking guide](/blog/maui-hiking-guide) compares other waterfall and forest walks around the island. Our [Pāʻia area page](/paia) and [Upcountry area page](/upcountry) cover dinners in the homes on this side of Maui.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the drive',
+          paras: [
+            'After a long day of curves, waterfalls and one-lane bridges, nobody wants to change and drive out again for a 7:30 p.m. table. A [personal chef Maui](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a reunion, a birthday or a group of ten or more, [Maui catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour, on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Maui](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Maui are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. Stay Chef starts from $1,550 a day for a chef and an assistant cooking one meal, with groceries billed at cost, and a vacation chef starts from $350 a person a day. Upcountry addresses carry a published travel line from $75.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Maui private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day is your Hāna drive and we will time dinner for your return. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How much does it cost to visit Twin Falls Maui?',
+          a: 'Parking is $10 a car in the farm’s lot, which has 55 spaces, first come, first served, with no reservations. You must park in that lot to visit; street parking, walk-ins and rideshare drop-offs are not allowed.',
+        },
+        {
+          q: 'What are the Twin Falls Maui hours?',
+          a: 'The farm gives gate opening at 7:10 a.m., last entry at 4:30 p.m. and closing at 5 p.m. Hours can change with weather and staffing, and trails close in high water.',
+        },
+        {
+          q: 'Is Twin Falls closed on some days?',
+          a: 'Yes. On the first Saturday of every month it is closed to out-of-state visitors for Kamaʻāina Exclusive Days. This winter those are 2 January and 6 February 2027.',
+        },
+        {
+          q: 'Can you swim at Twin Falls?',
+          a: 'People swim at their own risk; there are no lifeguards. Get out if the water turns brown, fast or rising, cover any cuts because of leptospirosis and never jump into pools of unknown depth.',
+        },
+        {
+          q: 'How far is Twin Falls from Paia?',
+          a: 'About 15 to 20 minutes east of Pāʻia on the Hāna Highway, near mile marker 2. The lot with the fruit stand is on the right just past the bridge.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a Road to Hana day?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Maui are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/road-to-hana-guide', label: 'Road to Hāna guide' },
+        { path: '/blog/paia-restaurants-north-shore-maui-guide', label: 'Pāʻia restaurants guide' },
+        { path: '/private-chef', label: 'Personal chef Maui' },
+        { path: '/catering', label: 'Maui catering' },
+        { path: '/pricing', label: 'Maui private chef cost' },
+        { path: '/', label: 'Private chef Maui' },
+      ],
+    },
   ],
   kauai: [
     {
@@ -7836,6 +8088,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kilauea-lighthouse-guide', label: 'Kīlauea Lighthouse guide' },
         { path: '/blog/kauai-hiking-guide', label: 'Kauaʻi hiking guide' },
         { path: '/', label: 'Private chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
@@ -10216,6 +10469,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/kilauea-lighthouse-guide', label: 'Kīlauea Lighthouse guide' },
         { path: '/blog/kauai-in-january-guide', label: 'Kauaʻi in January guide' },
         { path: '/blog/kauai-in-december-guide', label: 'Kauaʻi in December guide' },
         { path: '/blog/kauai-golf-trip-guide', label: 'Kauaʻi golf trip guide' },
@@ -11229,6 +11483,133 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       related: [
         { path: '/blog/things-to-do-in-kauai-guide', label: 'Things to do in Kauaʻi' },
         { path: '/blog/kapaa-restaurants-dining-guide', label: 'Kapaʻa restaurants guide' },
+        { path: '/private-chef', label: 'Personal chef Kauai' },
+        { path: '/catering', label: 'Kauai catering' },
+        { path: '/pricing', label: 'Kauai private chef cost' },
+        { path: '/', label: 'Private chef Kauai' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'kilauea-lighthouse-guide',
+      keyword: 'kilauea lighthouse',
+      datePublished: '2026-12-15',
+      name: 'Kīlauea Lighthouse',
+      h1: 'Kīlauea Lighthouse — tickets, hours, seabirds and dinner after.',
+      title: 'Kilauea Lighthouse Kauai: Tickets, Hours & Tips | myCHEF',
+      description:
+        'Kīlauea Lighthouse on Kauaʻi: how the timed tickets work, fees, Wednesday–Saturday hours, seabirds and whales, the refuge rules and how to plan the day.',
+      lede:
+        'The Kīlauea Lighthouse stands on a narrow point of black rock near the northern tip of Kauaʻi, with seabirds wheeling below the cliffs and, in winter, humpback whales blowing offshore. It is one of the easiest and most rewarding stops on the North Shore, and it suits every age. It is also a place you cannot simply drive up to. The lighthouse sits inside Kīlauea Point National Wildlife Refuge, which opens only four days a week, works on timed tickets booked in advance and does not let anyone walk in. This guide explains how the Kīlauea Lighthouse tickets work, the fees and hours, what you will see, the refuge rules and how to plan the day so dinner is already handled. We do not sell tickets or tours; we cook dinner.',
+      photo: 'dinHaena',
+      body: [],
+      sections: [
+        {
+          heading: 'What Kīlauea Point is',
+          paras: [
+            'Kīlauea Point is a headland on the North Shore of Kauaʻi, just outside the small town of Kīlauea and a short drive east of Princeville. The U.S. Fish and Wildlife Service manages it as Kīlauea Point National Wildlife Refuge, set aside to protect the seabirds that nest on its cliffs and slopes and the coastal plants that hold them together.',
+            'At the end of the point is the Daniel K. Inouye Kīlauea Point Lighthouse, a white tower with a red lantern room that dates from 1913 and is now restored. You walk out along a short paved path from the parking area, with ocean on three sides and the lighthouse in front of you, and the viewing areas along the path are where most people spend their time.',
+          ],
+        },
+        {
+          heading: 'How Kīlauea Lighthouse tickets work',
+          paras: [
+            'Reservations are required for every adult aged 16 and over, and the refuge has said this is a permanent system. Tickets are booked on Recreation.gov, up to 60 days ahead, by selecting Kīlauea Point National Wildlife Refuge. Each ticket is for a timed entry and is valid for 45 minutes from the start of your slot, so if you want longer, book two consecutive slots.',
+            'Book before you drive up. Cell service at the refuge is limited and there is no Wi-Fi, so you cannot make a reservation at the entrance. One reservation covers up to six adults in a vehicle; larger groups need more than one. You can cancel up to 24 hours before your entry time, and to change a time you cancel and rebook. The first slots of the day are the ones that sell out first, especially in whale season.',
+          ],
+        },
+        {
+          heading: 'Fees and passes',
+          paras: [
+            'Adult entry, for ages 16 and over, is $11, which includes a $1 non-refundable reservation fee per ticket. Children 15 and under are free and do not need a reservation. America the Beautiful passes, including the senior, annual, military, fourth grade and access passes, are accepted: pass holders book an Interagency Pass Holder entry for a $1 reservation fee and must show the physical pass and photo ID at the gate.',
+            'Hawaiʻi residents with a valid state ID can buy a site-specific annual Kamaʻāina pass for $20 by choosing to buy a pass on arrival. Parking is included, with no separate fee. The refuge has said it cannot currently take credit cards on site, which is another reason to sort everything online beforehand.',
+          ],
+        },
+        {
+          heading: 'Hours and holidays',
+          paras: [
+            'The refuge is open Wednesday to Saturday from 10 a.m. to 4 p.m. and closed Sunday to Tuesday. The gate closes for last entry at 3:30 p.m., and visitors are escorted out at 4 p.m. It closes on major federal holidays, or on the Saturday before them, so check the refuge’s events page before you pick a date.',
+            'This winter, that means Christmas Day and New Year’s Day, both Fridays, are days to plan around. Hurricane Lowell disrupted the North Shore in September 2026; the refuge has since been taking reservations on its normal schedule, but always check the current notices before you go.',
+          ],
+        },
+        {
+          heading: 'Arriving: by car or bike only',
+          paras: [
+            'You must arrive in a vehicle or on a bicycle. Walking down the steep, narrow entry road is not permitted, so there is no parking in town and strolling in. Drive to the gate at the end of Kīlauea Road, show your reservation and park inside.',
+            'From Princeville the drive takes only a few minutes; from Kapaʻa or Līhuʻe allow longer for Kūhiō Highway traffic. A morning slot leaves the rest of the day free for Hanalei and the beaches, and a mid-afternoon slot works well on the drive back east.',
+          ],
+        },
+        {
+          heading: 'Seabirds, whales and what you will see',
+          paras: [
+            'The cliffs are a nesting colony for some of the largest seabirds in Hawaiʻi. Laysan albatrosses, mōlī, court and nest on the slopes through the winter and spring, wedge-tailed shearwaters, ʻuaʻu kani, nest in burrows from spring into autumn, and red-footed boobies roost in the shrubs on the cliffs. Great frigatebirds, ʻiwa, glide high above, and nēnē, the endangered Hawaiian goose, often graze near the path.',
+            'Humpback whales are in Hawaiian waters from about November to May, with the peak from January through March, NOAA’s whale sanctuary says, and the point is one of the best places on Kauaʻi to watch them from land. Spinner dolphins sometimes move along the coast, and Hawaiian monk seals occasionally haul out on the rocks below. Bring binoculars and a zoom lens; most of the wildlife is best seen from a distance. Our [Kauaʻi whale watching guide](/blog/kauai-whale-watching-guide) covers other lookouts and the boat trips.',
+          ],
+        },
+        {
+          heading: 'The refuge rules',
+          paras: [
+            'The rules exist to protect nesting birds. Drones are federally prohibited. Pets and therapy animals are not allowed, though qualified service animals are. Keep at least 10 feet from wild birds, even the nēnē that wander close, and never feed them.',
+            'No food or drink other than water is allowed, smoking is prohibited and amplified or loud music is not allowed. Spreading ashes is also prohibited. Eat before you come or plan a picnic elsewhere afterwards, and stay on the paths so the burrows beside them are not crushed.',
+          ],
+        },
+        {
+          heading: 'Planning a North Shore day',
+          paras: [
+            'A relaxed North Shore day might start with a 10 a.m. slot at Kīlauea Point, then lunch in Kīlauea or Princeville, an afternoon on the sand at Hanalei Bay and the scenic drive toward Hāʻena if the road and parking reservations allow. Our [North Shore Kauaʻi dining guide](/blog/north-shore-kauai-dining-guide) covers lunch and dinner on that side of the island.',
+            'For the rest of the week, our [things to do in Kauaʻi guide](/blog/things-to-do-in-kauai-guide) shows how a North Shore day fits around Waimea Canyon and the Nāpali Coast. Our [Princeville area page](/princeville) and [Hanalei area page](/hanalei) cover dinners in the homes nearby.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the day',
+          paras: [
+            'North Shore restaurants are few, small and fill early, and after a day of lookouts and beach, few people want to drive out again. A [personal chef Kauai](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Fish is named as the species we actually bought that week.',
+            'For a reunion, a birthday or a group of ten or more, [Kauai catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the island, see [private chef Kauai](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Kauaʻi are published at $225–$375 a guest with groceries included, for a minimum party of six, and a simpler menu runs $190–$225 a guest. A dinner for two is $975–$1,425 per event. Princeville and Poʻipū add a published travel line of $50–$75, and the far North Shore is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Kauai private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. Tell us which day is your North Shore day and we will time dinner for your return. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'Do you need a reservation for the Kilauea Lighthouse?',
+          a: 'Yes. Every adult 16 and over needs a timed reservation from Recreation.gov, available up to 60 days ahead. Children 15 and under are free and do not need one. You cannot book at the gate.',
+        },
+        {
+          q: 'How much does it cost to visit Kilauea Point?',
+          a: 'Adult entry is $11, including a $1 reservation fee. America the Beautiful pass holders pay the $1 fee. Hawaiʻi residents can buy a $20 annual Kamaʻāina pass. Parking is included.',
+        },
+        {
+          q: 'What are the Kilauea Point hours?',
+          a: 'Wednesday to Saturday, 10 a.m. to 4 p.m., with last entry at 3:30 p.m. It is closed Sunday to Tuesday and on, or the Saturday before, major federal holidays.',
+        },
+        {
+          q: 'Can you walk into Kilauea Point National Wildlife Refuge?',
+          a: 'No. Walking down the steep, narrow entry road is not permitted. You must arrive in a vehicle or on a bicycle with your reservation.',
+        },
+        {
+          q: 'Can you see whales from the Kilauea Lighthouse?',
+          a: 'Often in winter. Humpback whales are in Hawaiian waters from about November to May, peaking January to March. Bring binoculars. Seabirds such as albatrosses, boobies and frigatebirds are there through much of the year.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a North Shore day?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Kauaʻi are $225–$375 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/kauai-whale-watching-guide', label: 'Kauaʻi whale watching guide' },
+        { path: '/blog/north-shore-kauai-dining-guide', label: 'North Shore Kauaʻi dining guide' },
         { path: '/private-chef', label: 'Personal chef Kauai' },
         { path: '/catering', label: 'Kauai catering' },
         { path: '/pricing', label: 'Kauai private chef cost' },
@@ -14561,6 +14942,7 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/green-sand-beach-guide', label: 'Green Sand Beach guide' },
         { path: '/blog/punaluu-black-sand-beach-guide', label: 'Punaluʻu Black Sand Beach guide' },
         { path: '/blog/big-island-snorkeling-guide', label: 'Big Island snorkeling guide' },
         { path: '/blog/kohala-coast-restaurants-guide', label: 'Kohala Coast restaurants guide' },
@@ -15209,7 +15591,135 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
         },
       ],
       related: [
+        { path: '/blog/green-sand-beach-guide', label: 'Green Sand Beach guide' },
         { path: '/blog/hawaii-volcanoes-national-park-guide', label: 'Hawaiʻi Volcanoes National Park guide' },
+        { path: '/blog/big-island-beaches-guide', label: 'Big Island beaches guide' },
+        { path: '/private-chef', label: 'Private chef Kona' },
+        { path: '/catering', label: 'Big Island catering' },
+        { path: '/pricing', label: 'Big Island private chef cost' },
+        { path: '/', label: 'Private chef Big Island' },
+      ],
+    },
+    {
+      feature: true,
+      slug: 'green-sand-beach-guide',
+      keyword: 'green sand beach',
+      datePublished: '2026-12-15',
+      name: 'Green Sand Beach (Papakōlea)',
+      h1: 'Green Sand Beach — the walk to Papakōlea, safety and dinner after.',
+      title: 'Green Sand Beach Hawaii: Papakolea Hike & Tips | myCHEF',
+      description:
+        'Papakōlea Green Sand Beach on the Big Island: getting to South Point, the walk in, why to skip the truck rides, swimming safety and what to bring.',
+      lede:
+        'Papakōlea, the Green Sand Beach, is one of the strangest and most beautiful places in Hawaiʻi: a small cove cut into the side of an old cinder cone near South Point, where the sand glitters olive green in the sun. It is also one of the hardest beaches on the Big Island to reach. There is no road to it, no shade, no water and no lifeguard, and the land around it belongs to the Department of Hawaiian Home Lands, which does not allow vehicles on the tracks to the beach. This guide explains where the Green Sand Beach is, how to get there on foot, why to skip the paid truck rides, what to bring, how to stay safe in the water and how to plan the day so dinner is already handled. We do not sell tours; we cook dinner.',
+      photo: 'cellKau',
+      body: [],
+      sections: [
+        {
+          heading: 'Where the Green Sand Beach is',
+          paras: [
+            'Papakōlea sits at Mahana Bay on the Kaʻū coast, a few miles northeast of Ka Lae, South Point, the southernmost point of the island and of the fifty states. Kaʻū is the quiet, dry, windswept district between Hawaiʻi Volcanoes National Park and the Kona side, with ranch land, macadamia and coffee farms and the small towns of Nāʻālehu and Waiʻōhinu along Highway 11.',
+            'From the Kona side or from Volcano, South Point is a long drive, so treat the Green Sand Beach as most of a day rather than a stop on the way somewhere else. Many visitors combine it with Ka Lae itself and with the black sand at Punaluʻu on the same trip south.',
+          ],
+        },
+        {
+          heading: 'Why the sand is green',
+          paras: [
+            'The color comes from olivine, a green mineral that forms in lava. Puʻu Mahana, the cone that wraps around the cove, is rich in olivine crystals. The ocean has broken into the cone and the surf erodes it, washing away the lighter ash and leaving the heavier green grains behind on the beach.',
+            'Up close the sand is a mix of olive-green crystals, black lava grains and shell, and the color is strongest in bright sun and at the water’s edge. Green sand beaches are rare anywhere in the world, which is why people make the long trip. Leave every grain where it is: taking sand from Hawaiʻi beaches is not allowed, and the beach only exists while the olivine stays.',
+          ],
+        },
+        {
+          heading: 'Driving to South Point',
+          paras: [
+            'Turn south off Highway 11 onto South Point Road between mile markers 69 and 70, west of Nāʻālehu. The road is paved but narrow, about 12 miles long, and runs through open pasture and past a line of wind turbines, so drive slowly and pull over for oncoming traffic. Near the end it forks: the right branch goes to the Ka Lae cliffs, and the left branch goes to the parking area near the Kaulana boat ramp, where the pavement ends and the walk to Papakōlea begins.',
+            'Check your rental agreement before you go. Many contracts restrict where cars can be driven, and none allow the rough, unpaved tracks beyond the parking area. There are no services at the end of the road beyond, at times, portable toilets, so fill up with fuel, water and food in Nāʻālehu or before.',
+          ],
+        },
+        {
+          heading: 'Walking to Papakōlea',
+          paras: [
+            'From the parking area the walk follows the coast northeast across open, rolling ground for roughly two and a half to three miles each way, so allow about an hour each way at a steady pace, plus your time at the beach. It is not steep, but it is fully exposed: there is no shade, the trade winds can be fierce and the sun is strong even on a cloudy day. Start early, before the heat builds.',
+            'You will see a braided web of dirt tracks; follow the main path nearest the coast and keep the ocean on your right on the way out. At the end, the cove opens below you inside the cone. The way down to the sand is short but steep, over loose rock and an eroded ledge, and it is the most difficult part of the walk. Take it slowly, face in on the steepest steps and skip it if anyone in the group is unsteady; the view from the rim is spectacular on its own.',
+          ],
+        },
+        {
+          heading: 'Why to skip the truck rides',
+          paras: [
+            'At the parking area you may be offered a paid ride to the beach in the back of a pickup. These rides are not a permitted shuttle. The land between the parking area and the beach is Hawaiian Home Lands, and the Department of Hawaiian Home Lands has said that Ka Lae is conservation land not suited for commercial activity and that it is working to deter illegal activity there.',
+            'The trucks have carved a wide scar of parallel tracks across the coast, eroding the soil and damaging cultural sites along the way. Walking costs nothing, does no harm and is the best part of the experience for many people: the coast, the wind and the slow reveal of the cove at the end.',
+          ],
+        },
+        {
+          heading: 'Swimming and safety',
+          paras: [
+            'There is no lifeguard at Papakōlea, and the cove faces the open ocean. Surf can surge into the bay without warning and the currents can be strong, so on most days the safe choice is to stay on the sand, paddle at the very edge only when the water is calm and never turn your back on the waves. If in doubt, stay out.',
+            'Bring at least a litre of water per person, more on hot days, plus a hat, sunglasses, mineral sunscreen and a windbreaker. Wear closed shoes for the walk, because the ground is rough and the cinder is sharp. Carry out everything you bring in, including fruit peels. Do not leave valuables in the car at the parking area.',
+          ],
+        },
+        {
+          heading: 'Ka Lae and the rest of Kaʻū',
+          paras: [
+            'Ka Lae, at the end of the right fork, is worth a stop on the way back: high, windy cliffs, old canoe mooring holes cut into the rock and a long history as a place of Hawaiian fishing and landing. People jump from the cliffs here, and rescues happen; watch, do not join in. Respect fishermen and any posted closures.',
+            'On the drive back toward Volcano, Punaluʻu Black Sand Beach is the other famous shoreline of the district; our [Punaluʻu Black Sand Beach guide](/blog/punaluu-black-sand-beach-guide) explains the current access situation there. Our [Big Island beaches guide](/blog/big-island-beaches-guide) covers the swimming beaches on the Kona and Kohala coasts, and our [Hawaiʻi Volcanoes National Park guide](/blog/hawaii-volcanoes-national-park-guide) helps if you are turning the trip into two days. Our [Kaʻū area page](/kau) and [Volcano area page](/volcano) cover dinners in the homes in this part of the island.',
+          ],
+        },
+        {
+          heading: 'Planning a South Point day',
+          paras: [
+            'From the Kona side, a simple plan is to leave early, reach the South Point parking area by mid-morning, walk to Papakōlea and back, stop at Ka Lae, eat a late lunch in Nāʻālehu and drive home in the afternoon light. From Volcano, the drive is shorter and pairs naturally with Punaluʻu. Either way, it is a long, active day.',
+            'For a group, agree a turnaround time before you set off, carry water for everyone and plan to walk at the pace of the slowest walker. Our [things to do on the Big Island guide](/blog/things-to-do-on-big-island-guide) shows how a South Point day fits around Kona, Kohala and the volcano.',
+          ],
+        },
+        {
+          heading: 'A dinner waiting after the drive',
+          paras: [
+            'A South Point day is one of the longest on the island, and you will be back sunburnt, windblown and ready to stay in. A [private chef Kona](/private-chef) dinner is planned with you before the trip, shopped that day, cooked in your kitchen and served on your lānai, and the kitchen is cleaned before we leave. Tell us which day is your South Point drive and we will time dinner for your return.',
+            'For a reunion, a birthday or a group of ten or more, [Big Island catering](/catering) adds servers and a sous-chef. Servers are $80 an hour and a sous-chef $105 an hour on four- to five-hour minimums. For dinners anywhere on the west side, start with [private chef Big Island](/).',
+          ],
+        },
+        {
+          heading: 'What a dinner costs',
+          paras: [
+            'Signature dinners on Hawaiʻi Island are published at $210–$325 a guest with groceries included, for a minimum party of six, and a simpler menu runs $165–$210 a guest. A dinner for two starts from $825 per event, and a vacation chef across several days starts from $300 a person a day. Addresses outside the Kona–Kohala corridor carry a published travel line from $75, and the east side, including Hilo, is quoted case by case.',
+            'A 20% service charge and Hawaiʻi GET of up to 4.712% are their own lines, a 50% deposit locks the date and gratuity is voluntary. The full card is on [Big Island private chef cost](/pricing).',
+          ],
+        },
+        {
+          heading: 'Getting a quote',
+          paras: [
+            'Send the address, your dates, the guest count, which nights you want cooked and any allergies through [the quote form](/quote), or message us on WhatsApp at +1 808-468-7748. We reply in writing with a menu direction and a total.',
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: 'How do you get to the Green Sand Beach in Hawaii?',
+          a: 'Drive South Point Road off Highway 11 between mile markers 69 and 70, keep left at the fork to the parking area near the Kaulana boat ramp, then walk roughly two and a half to three miles along the coast to Papakōlea.',
+        },
+        {
+          q: 'How long is the hike to Papakolea Green Sand Beach?',
+          a: 'Allow about an hour each way at a steady pace, plus time at the beach. The route is fairly flat but fully exposed to sun and wind, and the final climb down into the cove is steep and loose.',
+        },
+        {
+          q: 'Can you drive to the Green Sand Beach?',
+          a: 'No. The land is Hawaiian Home Lands and vehicles are not allowed on the tracks to the beach. Paid truck rides offered at the parking area are not a permitted service and damage the coast.',
+        },
+        {
+          q: 'Can you swim at Green Sand Beach?',
+          a: 'Only with great care. There is no lifeguard, and surf and currents from the open ocean can surge into the cove. On most days it is safer to stay on the sand.',
+        },
+        {
+          q: 'Can you take green sand home?',
+          a: 'No. Taking sand from Hawaiʻi beaches is not allowed, and the beach depends on the olivine staying where it is. Take photos instead.',
+        },
+        {
+          q: 'Can a private chef cook dinner after a South Point day?',
+          a: 'Yes. We plan the menu with you before the trip and cook at your rental that evening. Signature dinners on Hawaiʻi Island are $210–$325 a guest with groceries included, minimum six.',
+        },
+      ],
+      related: [
+        { path: '/blog/punaluu-black-sand-beach-guide', label: 'Punaluʻu Black Sand Beach guide' },
         { path: '/blog/big-island-beaches-guide', label: 'Big Island beaches guide' },
         { path: '/private-chef', label: 'Private chef Kona' },
         { path: '/catering', label: 'Big Island catering' },

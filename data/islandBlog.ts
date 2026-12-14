@@ -29,7 +29,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogOahu',
     body: [
       'For the longer notes — Gold Coast counters, convention weeks, short-stay villas — read the journal.',
-      'New this month: [the Hanauma Bay guide](/blog/hanauma-bay-guide) — the 7 a.m. reservations two days ahead, fees and parking, open days, snorkeling the reef and a [private chef Honolulu](/private-chef) dinner after the morning. Recently: [the Diamond Head hike guide](/blog/diamond-head-hike-guide), [things to do in Oʻahu](/blog/things-to-do-in-oahu-guide) and [the Oʻahu beaches guide](/blog/oahu-beaches-guide).',
+      'New this month: [the Mānoa Falls guide](/blog/manoa-falls-guide) — the 0.8-mile rainforest trail, where to park now the old lot is closed, hours, the closed pool area, mud and rain safety and a [private chef Honolulu](/private-chef) dinner after the walk. Recently: [the Hanauma Bay guide](/blog/hanauma-bay-guide), [the Diamond Head hike guide](/blog/diamond-head-hike-guide) and [things to do in Oʻahu](/blog/things-to-do-in-oahu-guide).',
     ],
   },
   maui: {
@@ -43,7 +43,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogMaui',
     body: [
       'Short posts from Wailea, Kīhei and West Maui kitchens: breakfast and lunch in the villa, cleanup, groceries at cost, and what goes on the written quote. The longer notes, including the Maui price guide, live in the journal.',
-      'New this month: [the Molokini Crater guide](/blog/molokini-crater-guide) — boat trips and harbors, the best time of day, the back wall, whales in winter, the reef rules and a [personal chef Maui](/private-chef) dinner after the boat. Recently: [the ʻĪao Valley guide](/blog/iao-valley-guide), [things to do in Maui](/blog/things-to-do-in-maui-guide) and [the Maui beaches guide](/blog/maui-beaches-guide).',
+      'New this month: [the Twin Falls Maui guide](/blog/twin-falls-maui-guide) — the $10 farm lot, hours, the first-Saturday residents days, the lower and upper falls, swimming safety and a [personal chef Maui](/private-chef) dinner after the Hāna drive. Recently: [the Molokini Crater guide](/blog/molokini-crater-guide), [the ʻĪao Valley guide](/blog/iao-valley-guide) and [things to do in Maui](/blog/things-to-do-in-maui-guide).',
     ],
   },
   kauai: {
@@ -57,7 +57,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogKauai',
     body: [
       'If you need the Hanalei-bridge weather note at length, the journal is the better page.',
-      'New this month: [the Wailua Falls guide](/blog/wailua-falls-guide) — the lookout on Maʻalo Road, the 2026 state park fees, ʻŌpaekaʻa Falls, the river and a [personal chef Kauai](/private-chef) dinner after the day. Recently: [the Kauaʻi beaches guide](/blog/kauai-beaches-guide), [things to do in Kauaʻi](/blog/things-to-do-in-kauai-guide) and [the Waimea Canyon guide](/blog/waimea-canyon-guide).',
+      'New this month: [the Kīlauea Lighthouse guide](/blog/kilauea-lighthouse-guide) — timed tickets on Recreation.gov, fees, Wednesday–Saturday hours, seabirds and whales, the refuge rules and a [personal chef Kauai](/private-chef) dinner after the North Shore. Recently: [the Wailua Falls guide](/blog/wailua-falls-guide), [the Kauaʻi beaches guide](/blog/kauai-beaches-guide) and [things to do in Kauaʻi](/blog/things-to-do-in-kauai-guide).',
     ],
   },
   bigisland: {
@@ -71,7 +71,7 @@ export const islandBlog: Record<IslandId, IslandBlogPage> = {
     photo: 'blogBigisland',
     body: [
       'West-side kitchens and Kohala travel show up in the shorter posts; the journal keeps the longer notes.',
-      'New this month: [the Punaluʻu Black Sand Beach guide](/blog/punaluu-black-sand-beach-guide) — the 2026 park closure and county purchase, beach access, sea turtles, swimming safety and a [private chef Kona](/private-chef) dinner after the drive. Recently: [the Waipiʻo Valley guide](/blog/waipio-valley-guide), [things to do on the Big Island](/blog/things-to-do-on-big-island-guide) and [things to do in Kona](/blog/things-to-do-in-kona-guide).',
+      'New this month: [the Green Sand Beach guide](/blog/green-sand-beach-guide) — South Point Road, the walk to Papakōlea, why to skip the truck rides, swimming safety and a [private chef Kona](/private-chef) dinner after the drive. Recently: [the Punaluʻu Black Sand Beach guide](/blog/punaluu-black-sand-beach-guide), [the Waipiʻo Valley guide](/blog/waipio-valley-guide) and [things to do on the Big Island](/blog/things-to-do-on-big-island-guide).',
       'Looking to book rather than read? Dinner prices, dinners from $165 a guest and signature dinners and Stay Chef days are on the [private chef Big Island](/) page, and staffed villa parties for ten to seventy-five are [Big Island catering](/catering).',
     ],
   },
