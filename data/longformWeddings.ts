@@ -262,11 +262,19 @@ export const weddingLongform: Record<IslandId, { sections: CopySection[]; faqs: 
   bigisland: {
     sections: [
       {
-        h2: 'Kohala and Kona estate weeks',
+        h2: 'Wedding catering Big Island — Kohala and Kona estate weeks',
         paras: [
-          'A wedding week on Hawaiʻi Island is a west-side estate week: Kohala Coast resort communities, Waikoloa, the Mauna Kea belt, Kailua-Kona and Keauhou. Seven luxury corridors inside about thirty minutes of each other. Welcome dinner, rehearsal, reception, recovery brunch. One team. Reception food follows the island card from $225 a guest in USD; servers and sous are hourly on top. Signature dinners $210–$325. The from-$165 dinner when the table is smaller and the kitchen is simpler.',
+          'Wedding catering Big Island, on this page, is a west-side estate week: Kohala Coast resort communities, Waikoloa, the Mauna Kea belt, Kailua-Kona and Keauhou. Seven luxury corridors inside about thirty minutes of each other. Welcome dinner, rehearsal, reception, recovery brunch. One team. Reception food follows the island card from $225 a guest in USD; servers and sous are hourly on top. Signature dinners $210–$325. The from-$165 dinner when the table is smaller and the kitchen is simpler.',
           'The island is four thousand square miles. We will not fake a same-day Kona–Hilo round trip. East side — Hilo, Volcano — is quote-only, two-and-a-half to three hours, dedicated staffing. Waimea and Hāmākua are a surcharge. Kaʻū and the south are an extended surcharge with advance notice. The zone map is on the quote before a deposit. Ironman weeks compress the west-side calendar; flag those dates early on the quote form.',
           'You inquire with myCHEF Hawaii. We assign the brigade when a west-side crew exists. No chef-name marketplace, no invented reviews. The published line is (808) 468-7748. Proof is the published card on the pricing page, a sample west-side menu, and a written week. Related pages: the catering page for a staffed villa event without vows, the in-villa dinner page for a single Kohala night, the villa bar page for the terrace pour, the Stay Chef page for Stay Chef from $1,450 a day.',
+        ],
+      },
+      {
+        h2: 'A sample Big Island wedding weekend menu',
+        paras: [
+          'No two Hawaiʻi Island wedding menus are the same, because each one is written for the house, the shore and the list. Take this as a direction, not a package. A Friday welcome on a Kohala Coast terrace often goes family-style at sunset: kanpachi crudo with citrus and chili oil — or ahi poke when the boat is in — then coffee-rubbed catch or ranch steak with Hāmākua mushrooms on platters down the table. The Saturday [rehearsal dinner](/rehearsal-dinners) stays coursed for the shorter toast list, so speeches fall between plates rather than over a buffet line.',
+          'The reception takes whatever shape the lawn and the kitchen can carry. On the lava coast a buffet is planned around the breeze: stations set out of the wind, a fish main and a meat or vegetable main side by side, island greens and rice, then lilikoi cheesecake with mac-nut brittle or coconut haupia. Plated keeps the same arc with more servers on the floor and a kitchen that can pace the courses. Next morning can be a slow [villa brunch](/events/brunch) for whoever is still in the house; [the day-after brunch](/blog/day-after-brunch) shows how that morning runs.',
+          'Vegetarian, gluten-free and allergy plates are written into the first draft and marked at the pass — see [dietary menus](/dietary) — and children can eat from the same menu or from [kids’ plates](/kids-menus). Still choosing the house or the site? The [Big Island wedding venues guide](/blog/big-island-wedding-venues-guide) walks through venue types and what each one means for the food, and a two-person day is planned in the [Big Island elopement guide](/blog/big-island-elopement-guide) and on [honeymoon dinners](/honeymoon-dinners).',
         ],
       },
       {
@@ -322,6 +330,14 @@ export const weddingLongform: Record<IslandId, { sections: CopySection[]; faqs: 
       {
         q: 'What kitchen access do Kohala and Kona wedding houses need?',
         a: 'A range the crew can use, a fridge, and either a dining room or a lawn with an indoor backup. Resort residences often cook well and still have vendor rules. Those are arranged before the first welcome pour, not discovered at a gate. Wind on a lava-coast terrace is planned into the setup. Hotel rooms without a cooktop are declined. If the lawn cannot hold ten to seventy-five, we say so. Elopements are a fixed evening from $825, not a per-guest stack for two people.',
+      },
+      {
+        q: 'What food is served at a Big Island wedding reception?',
+        a: 'Whatever the house and the list call for — the menu is written for your week, not pulled from a set package. A typical west-side reception opens with kanpachi crudo or ahi poke, moves to a fish main and a meat or vegetable main (coffee-rubbed catch, ranch steak with Hāmākua mushrooms) with island greens and rice, and closes with lilikoi cheesecake or coconut haupia. Buffet, plated or family-style changes the staffing, not the food band.',
+      },
+      {
+        q: 'Can a Big Island wedding menu cover vegetarian, gluten-free and allergy guests?',
+        a: 'Yes. Send dietary needs with the guest list and they go into the first menu draft. Vegetarian, gluten-free and allergy plates are marked on the menu and at the pass so servers know which plate goes to which seat, and children can eat from the same menu or from kids’ plates. Severe allergies are confirmed with you in writing before anyone shops.',
       },
       {
         q: 'When is a Big Island wedding menu set, and what locks the date?',
