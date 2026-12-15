@@ -6737,9 +6737,9 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       datePublished: '2026-12-02',
       name: 'Maui in January guide',
       h1: 'Maui in January — weather, whales, crowds and how to plan the week.',
-      title: 'Maui in January: Weather, Whales & What to Plan | myCHEF',
+      title: 'Maui in January 2027: Weather by Coast & Whales | myCHEF',
       description:
-        'Maui in January: 82°F highs and 64°F lows at Kahului (NOAA), rain by coast, peak whale season, winter surf, the post-holiday lull and dinners at the villa.',
+        'Maui weather in January 2027: 82°F highs, 64°F lows and 2.4 in of rain at Kahului (NOAA), drier Wailea vs wetter Hāna side, peak whales, winter surf.',
       lede:
         'Maui in January is warm by the sea, cool up the mountain and full of whales. The holiday rush fades in the first week, the humpback season moves toward its peak, and the north-facing coasts get the big winter surf. This guide covers the real January weather numbers, which side of the island to stay on, what the ocean is like, how busy it gets, and how dinners at the villa fit into a January week.',
       photo: 'wailea',
@@ -10486,9 +10486,9 @@ export const islandFeaturePosts: Record<IslandId, FeaturePost[]> = {
       datePublished: '2026-12-03',
       name: 'Kauai in January guide',
       h1: 'Kauaʻi in January — weather, winter surf, whales and how to plan the month.',
-      title: 'Kauai in January: Weather, Surf, Whales & Tips | myCHEF',
+      title: 'Kauai in January 2027: Weather by Shore & Whales | myCHEF',
       description:
-        'Kauai in January: NOAA weather for Līhuʻe, North Shore rain and surf, sunny Poʻipū, peak whales, Hāʻena and Waimea Canyon bookings, and villa dinners.',
+        'Kauaʻi weather in January 2027: 79°F highs, 66°F lows and 2.8 in of rain at Līhuʻe (NOAA), wet North Shore surf vs sunnier Poʻipū, peak whale season.',
       lede:
         'January on Kauaʻi is green, warm and quieter than the holiday weeks, with humpback whales at their peak offshore. It is also the heart of the island’s wet season and of the North Shore’s winter surf, so where you stay and how you plan each day matter more than in summer. This guide covers the weather in numbers, how the north and south shores differ, what winter surf means for swimming, the parks and lookouts that need a reservation, what is on during January 2027, and how a dinner at the house keeps the evenings easy.',
       photo: 'kauaiSouth',
